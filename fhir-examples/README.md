@@ -31,9 +31,20 @@ Command Line Runner
 The `postman_fhir.py` runner verifies the Postman collections with Newman and injects a bearer token
 without saving credentials to the collection files.
 
+Set credentials in the same terminal window before running the checks. Replace `<username>` and `<password>` with your TermHub username and password, without the angle brackets.
+
 ```bash
 export TERMHUB_USER=<username>
 export TERMHUB_PASSWORD=<password>
+python postman_fhir.py R4
+python postman_fhir.py R5
+```
+
+On Windows PowerShell:
+
+```powershell
+$env:TERMHUB_USER="<username>"
+$env:TERMHUB_PASSWORD="<password>"
 python postman_fhir.py R4
 python postman_fhir.py R5
 ```

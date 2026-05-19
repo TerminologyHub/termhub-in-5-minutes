@@ -85,6 +85,10 @@ def write_bearer_collection(collection_file, token):
     )
     with temp_file:
         json.dump(collection, temp_file)
+    try:
+        os.chmod(temp_file.name, 0o600)
+    except OSError:
+        pass
     return temp_file.name
 
 

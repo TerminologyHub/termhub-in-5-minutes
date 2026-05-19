@@ -14,7 +14,7 @@ if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
 from process_output import print_process_failure
-from termhub_auth import credentials_from_env, publish_credentials_from_args
+from termhub_auth import publish_credentials_from_args
 
 
 README_PATH = os.path.join(BASE_DIR, "README.md")
@@ -43,10 +43,6 @@ def run_gradle_test(command):
                 gradle_args[0] = "gradlew.bat" if os.path.exists(os.path.join(BASE_DIR, "gradlew.bat")) else "gradlew"
             else:
                 gradle_args[0] = "./gradlew"
-
-        username, password = credentials_from_env()
-        if username and password and not any(arg.startswith("-Pusername=") for arg in gradle_args):
-            gradle_args.extend([f"-Pusername={username}", f"-Ppassword={password}"])
 
         result = subprocess.run(gradle_args, cwd=BASE_DIR, env=gradle_env, capture_output=True, text=True)
         if result.returncode == 0:

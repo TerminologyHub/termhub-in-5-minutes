@@ -44,23 +44,23 @@ This will build the model objects and clients, while not running the tests.
 
 ### Authentication
 
-IMPORTANT: Termhub API requires a Bearer Token authentication, which you have two ways of setting up:
+IMPORTANT: Termhub API requires a Bearer Token authentication. Set credentials in the environment before running tests. This means opening a terminal, running the two commands for your operating system, and then running the Gradle test command in that same terminal window. Replace `<username>` and `<password>` with your TermHub username and password, without the angle brackets. These settings only apply to the current terminal session, so set them again if you open a new terminal.
 
-1. At the end of each `./gradlew test` run, add these two parameters `-Pusername=<username> -Ppassword=<password>`, where your termhub account username replaces <username> and your termhub account password replaces <password>.
-2. In `java-examples/build.gradle`, find the test section:
+```bash
+export TERMHUB_USER=<username>
+export TERMHUB_PASSWORD=<password>
 ```
-test {
-    useJUnitPlatform()
-    testLogging {
-        events "passed", "skipped", "failed"
-        showStandardStreams = true
-    }
-    systemProperty 'username', project.findProperty('username') ?: 'defaultUsername'
-    systemProperty 'password', project.findProperty('password') ?: 'defaultPassword'
-}
-```
-Replace 'defaultUsername` with your username, and 'defaultPassword' with your password.
 
+On Windows PowerShell:
+
+```powershell
+$env:TERMHUB_USER="<username>"
+$env:TERMHUB_PASSWORD="<password>"
+```
+
+Gradle project properties `-Pusername=... -Ppassword=...` are still accepted for ad hoc local runs so older commands keep working. Prefer the environment variables above because passwords passed as command-line arguments can be visible to local process-list tools.
+
+Do not put real credentials into `build.gradle`. The Java tests fail fast when credentials are missing instead of using editable default username/password placeholders.
 
 Note that failure to properly set up this authentication <b>will result in all calls to the Termhub API failing with a 403 error.</b>
 
@@ -69,7 +69,7 @@ Note that failure to properly set up this authentication <b>will result in all c
 To automatically run the Gradle test commands listed in this README and refresh sample output files:
 
 ```bash
-python java_check.py <username> <password>
+python java_check.py
 ```
 
 From the project root, this is also available as `make check-java` or as part of `make resample`.
@@ -78,7 +78,7 @@ The helper uses `gradlew.bat` on Windows and `./gradlew` on macOS/Linux.
 ### Sample Java tests
 -----------------
 
-The following examples can be typed into the command line of any terminal that has cURL and jq installed. It will assume that you have set your default username and password in the build.gradle (except for the login endpoint where those are explicit parameters).
+The following examples can be typed into the command line of any terminal that has Java and Gradle available. They assume credentials are set in the environment.
 
 - [Login](#login)
 - [Get terminologies](#get-terminologies)

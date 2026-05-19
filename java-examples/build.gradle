@@ -99,8 +99,8 @@ if(hasProperty('target') && target == 'android') {
 
 ext {
     swagger_annotations_version = "1.6.5"
-    jackson_version = "2.13.4"
-    jackson_databind_version = "2.13.4.2"
+    jackson_version = "2.18.6"
+    jackson_databind_version = "2.18.6"
     jackson_databind_nullable_version = "0.2.6"
     jakarta_annotation_version = "2.1.0"
     jersey_version = "3.0.4"
@@ -130,14 +130,38 @@ dependencyLocking {
     lockAllConfigurations()
 }
 
+def firstNonBlank = { values ->
+    values.find { value -> value != null && value.toString().trim() }
+}
+
+def termhubTestUsername = firstNonBlank([
+    project.findProperty('username'),
+    System.getenv('TERMHUB_USER'),
+    System.getenv('TERMHUB_USERNAME')
+])
+
+def termhubTestPassword = firstNonBlank([
+    project.findProperty('password'),
+    System.getenv('TERMHUB_PASSWORD')
+])
+
 test {
     useJUnitPlatform()
     testLogging {
         events "passed", "skipped", "failed"
         showStandardStreams = true
     }
-    systemProperty 'username', project.findProperty('username') ?: 'defaultUsername'
-    systemProperty 'password', project.findProperty('password') ?: 'defaultPassword'
+    if (termhubTestUsername) {
+        systemProperty 'username', termhubTestUsername
+    }
+    if (termhubTestPassword) {
+        systemProperty 'password', termhubTestPassword
+    }
+    doFirst {
+        if (!termhubTestUsername || !termhubTestPassword) {
+            throw new GradleException('TermHub Java tests require TERMHUB_USER and TERMHUB_PASSWORD environment variables. Gradle -Pusername/-Ppassword is still accepted for ad hoc local runs, but avoid it when possible because command-line secrets can be visible to local process-list tools.')
+        }
+    }
 }
 
 javadoc {

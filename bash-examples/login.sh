@@ -23,27 +23,32 @@ echo "username = $username"
 echo "password = ************"
 echo ""
 
+auth_file=$(mktemp)
+response_file=$(mktemp)
+trap 'rm -f "$auth_file" "$response_file"' EXIT
+chmod 600 "$auth_file"
+
 # Login
-cat > /tmp/data.$$ << EOF
+cat > "$auth_file" << EOF
 { "grant_type": "username_password", "username": "$username", "password": "$password"}
 EOF
 
-curl -v -w "\n%{http_code}" -X POST "$url/auth/token" -d "@/tmp/data.$$" -H "Content-type: application/json" 2> /dev/null > /tmp/x.$$
+curl -v -w "\n%{http_code}" -X POST "$url/auth/token" -d "@$auth_file" -H "Content-type: application/json" 2> /dev/null > "$response_file"
 if [ $? -ne 0 ]; then
   echo "ERROR: POST /auth/token failed"
   exit 1
 fi
 
 # check status
-status=`tail -1 /tmp/x.$$`
+status=`tail -1 "$response_file"`
 if [ $status -ne 200 ]; then
-  cat /tmp/x.$$ | sed 's/^/    /'
+  cat "$response_file" | sed 's/^/    /'
   echo "ERROR:  POST /auth/token returned $status, expected 200"
   exit 1
 fi
 
 # write output
-jwt=`head -1 /tmp/x.$$ | jq '.access_token' | sed 's/"//g'`
+jwt=`head -1 "$response_file" | jq '.access_token' | sed 's/"//g'`
 echo "  token=$jwt"
 echo ""
 
@@ -51,8 +56,8 @@ echo ""
 # ---------------------------------------------------------
 # Cleanup
 #
-/bin/rm -f /tmp/data.$$
-/bin/rm -f /tmp/x.$$
+rm -f "$auth_file" "$response_file"
+trap - EXIT
 
 echo "-----------------------------------------------------"
 echo "Finished ...`/bin/date`"

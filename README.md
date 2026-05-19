@@ -79,7 +79,7 @@ All of the tutorials use an environment variable for the API URL of the deployme
 The project includes a root `Makefile` for the common upkeep workflow. Run these commands from the
 `termhub-in-5-minutes` directory.
 
-Set credentials once in your shell before running checks that call authenticated TermHub endpoints:
+Set credentials once in your shell before running checks that call authenticated TermHub endpoints. This means opening a terminal, running the two commands for your operating system, and then running the `make` command in that same terminal window. Replace `<username>` and `<password>` with your TermHub username and password, without the angle brackets. These settings only apply to the current terminal session, so set them again if you open a new terminal.
 
 ```bash
 export TERMHUB_USER=<username>
