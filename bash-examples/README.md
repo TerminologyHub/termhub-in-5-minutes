@@ -19,14 +19,28 @@ token. All scripts accept a --help flag with additional examples.
 Run Checks and Samples
 ----------------------
 
-To automatically run the bash commands listed in this README and refresh the files under `samples/`:
+To automatically run the bash commands listed in this README and refresh the files under `samples/`, set credentials in the environment and run:
 
 ```bash
-python bash_check.py <username> <password>
+export TERMHUB_USER=<username>
+export TERMHUB_PASSWORD=<password>
+```
+
+On Windows PowerShell:
+
+```powershell
+$env:TERMHUB_USER="<username>"
+$env:TERMHUB_PASSWORD="<password>"
+```
+
+Replace `<username>` and `<password>` with your TermHub username and password, without the angle brackets. Run these commands in the same terminal window where you run the check command.
+
+```bash
+python bash_check.py
 ```
 
 From the project root, this is also available as `make check-bash` or as part of `make resample`.
-The helper script uses only Python standard-library modules.
+The helper script uses only Python standard-library modules. If you already have a bearer token, set `TERMHUB_TOKEN` or `TOKEN` to automate the login.
 
 Test Scripts
 ------------
@@ -57,6 +71,8 @@ Test Scripts
 - [Get specific subset](#get-subset)
 - [Export subset](#export-subset)
 - [Find project members for subset](#find-project-subset-members)
+- [Compute new codes since prior version (slow)](#compute-new-codes-since-prior-version)
+- [Compute retired codes since prior version (slow)](#compute-retired-codes-since-prior-version)
 
 The following examples can be typed into the command line of any terminal that has bash, cURL and jq installed.  Run each script with no parameters for examples of how to call each one.
 
@@ -445,5 +461,31 @@ $ ./find-members.sh sandbox map --subset SNOMEDCT_US-MODEL --token $token
 ```
 
 See sample payload data from this call in [`samples/get-members-by-subset-and-text.txt`](samples/get-members-by-subset-and-text.txt)
+
+[Back to Top](#termhub-in-5-minutes-bash-tutorial)
+
+### <a id="compute-new-codes-since-prior-version" />Compute new codes since prior version (slow) - get-terminology-history-concepts.sh
+
+Compute the set of new concept codes in a terminology since a prior version date. This
+operation can be slow for large terminologies.
+
+```bash
+$ ./get-terminology-history-concepts.sh 33c1b4dc-bab4-4194-b79b-aafe5e07fd19 20250301 --token $token
+```
+
+See sample payload data from this call in [`samples/get-terminology-history-new-concepts.txt`](samples/get-terminology-history-new-concepts.txt)
+
+[Back to Top](#termhub-in-5-minutes-bash-tutorial)
+
+### <a id="compute-retired-codes-since-prior-version" />Compute retired codes since prior version (slow) - get-terminology-history-concepts.sh
+
+Compute the set of retired concept codes in a terminology since a prior version date. This
+operation can be slow for large terminologies.
+
+```bash
+$ ./get-terminology-history-concepts.sh 33c1b4dc-bab4-4194-b79b-aafe5e07fd19 20250301 --retired --token $token
+```
+
+See sample payload data from this call in [`samples/get-terminology-history-retired-concepts.txt`](samples/get-terminology-history-retired-concepts.txt)
 
 [Back to Top](#termhub-in-5-minutes-bash-tutorial)

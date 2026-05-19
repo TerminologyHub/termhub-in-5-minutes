@@ -66,15 +66,28 @@ From the project root, this is also available as `make check-python`.
 
 ### Login [MUST BE RUN FIRST]
 
-Login and acquire an access token for a username and password.  
-You will need to set your environment variable for `USER_NAME` and `PASSWORD`, or set username and password in config.ini 
-The commands below will set a `token` variable equal to the access token. This token is used for the remaining tests.
+Login and acquire an access token for a username and password.
+Set `TERMHUB_USER` and `TERMHUB_PASSWORD` in the environment, or set username and password in `config.ini`. The test writes the token to a temporary file that later sample tests reuse.
+
+To set credentials in the environment, open a terminal and run the two commands for your operating system. Replace `<username>` and `<password>` with your TermHub username and password, without the angle brackets. Then run the pytest command in that same terminal window.
+
+```bash
+export TERMHUB_USER=<username>
+export TERMHUB_PASSWORD=<password>
+```
+
+On Windows PowerShell:
+
+```powershell
+$env:TERMHUB_USER="<username>"
+$env:TERMHUB_PASSWORD="<password>"
+```
 
 ```
 pytest tests/test_login.py::TestLogin::test_login
 ```
 
-Copy the `TOKEN` value and set this as an environment variable to run the remaining tests.
+If you already have a bearer token, set `TERMHUB_TOKEN` or `TOKEN` instead of running the login test. Otherwise, copy the `TOKEN` value and set this as an environment variable to run the remaining tests.
 
 ```
 export TOKEN=generatedTokenValueHere
@@ -397,7 +410,7 @@ pytest tests/test_mapset_api.py::TestMapsetApi::test_find_project_mapset_mapping
 Search mappings across a project using a query string and paging.
 
 ```
-pytest tests/test_mapset_api.py::TestMapsetApi::test_get_project_mapsets
+pytest tests/test_mapset_api.py::TestMapsetApi::test_find_project_mappings
 ```
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)

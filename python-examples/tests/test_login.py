@@ -54,15 +54,18 @@ class TestLogin:
         )
         
         self.logger.info(f"username = {username}")
-        self.logger.info(f"password = {password}")
         
         try:
             access_token = request_access_token(url, username, password)
         except RuntimeError as error:
             pytest.fail(str(error))
         
-        self.logger.info(f"Authorization Token = {access_token}")
+        self.logger.info("Authorization token acquired.")
 
         token_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "temp_token.txt"))
         with open(token_path, "w", encoding="utf-8") as token_file:
             token_file.write(access_token)
+        try:
+            os.chmod(token_path, 0o600)
+        except OSError:
+            pass
