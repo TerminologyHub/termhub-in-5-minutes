@@ -20,6 +20,7 @@ from typing import Optional
 
 import pytest
 
+from auth_token import load_token
 from termhub.api.subset_api import SubsetApi
 from termhub import ResultListSubset, Subset, ResultListSubsetMember
 
@@ -31,7 +32,7 @@ class TestSubsetApi(unittest.TestCase):
     def setUpClass(cls) -> None:
         cls.api = SubsetApi()
         cls.logger = logging.getLogger(__name__)
-        cls.token = os.getenv("TOKEN")
+        cls.token = load_token()
         cls.project_id = "sandbox"
         cls.project_subset = "SNOMEDCT_US-MODEL"
         cls.subset_uuid = "57d8f6ee-a79c-4dba-b831-8ff6044cdfe6"

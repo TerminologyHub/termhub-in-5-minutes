@@ -113,7 +113,9 @@ The following examples can be typed into the command line of any terminal that h
 
 ### Login
 
-Login and acquire an access token for a username and password.  
+Login and acquire an access token for a username and password. This test validates
+that authentication works, but it does not print or save the token. The other Java
+tests authenticate themselves from the same environment credentials.
 
 ```
 ./gradlew test --tests api.AuthApiTest.authTest

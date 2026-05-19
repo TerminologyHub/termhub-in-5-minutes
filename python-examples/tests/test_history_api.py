@@ -19,6 +19,7 @@ from termhub.api.history_api import HistoryApi
 import os
 import logging
 import pytest
+from auth_token import load_token
 from termhub import ResultListConcept
 
 
@@ -28,7 +29,7 @@ class TestHistoryApi(unittest.TestCase):
     def setUp(self) -> None:
         self.api = HistoryApi()
         self.logger = logging.getLogger(__name__)
-        self.token = os.getenv("TOKEN")
+        self.token = load_token()
         self.terminology_id = "33c1b4dc-bab4-4194-b79b-aafe5e07fd19"
         self.prior_version = "20250301"
 

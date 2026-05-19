@@ -40,7 +40,7 @@ python bash_check.py
 ```
 
 From the project root, this is also available as `make check-bash` or as part of `make resample`.
-The helper script uses only Python standard-library modules. If you already have a bearer token, set `TERMHUB_TOKEN` or `TOKEN` to automate the login.
+The helper script uses only Python standard-library modules. If you already have a bearer token, set `TERMHUB_TOKEN` or `TOKEN` to automate the login. Otherwise, the helper keeps the generated token in memory for the remaining bash calls.
 
 Test Scripts
 ------------
@@ -80,8 +80,8 @@ The following examples can be typed into the command line of any terminal that h
 ### <a id="login" />Login - login.sh
 
 Login to TermHub via username and password.
-When finished, copy/past the "token=..." to set a local variable that
-can be easily used for further calls.
+When finished, the script saves the token to `temp_token.env` without printing it.
+This file is ignored by git and can be loaded into your current shell for later calls.
 
 NOTE: for instances of the server that have login disabled, simply use "guest" as the token.
 
@@ -89,7 +89,13 @@ NOTE: for instances of the server that have login disabled, simply use "guest" a
 $ ./login.sh (username) (password)
 ```
 
-From the output, paste the "token=..." into your shell to set it as a variable for the following calls.
+After the login succeeds, load the saved token into your current shell:
+
+```bash
+source ./temp_token.env
+```
+
+Then run the later examples that use `--token $token`.
 
 [Back to Top](#termhub-in-5-minutes-bash-tutorial)
 

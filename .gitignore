@@ -137,6 +137,7 @@ typings/
 .gradle/
 .gradle-user-home/
 */temp_token.txt
+*/temp_token.env
 
 # IntelliJ
 .idea

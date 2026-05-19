@@ -130,6 +130,9 @@ make check API_URL=https://dev.terminologyhub.com PROJECT=sandbox PYTHON=python3
 The curl and bash checks print the `API_URL` they are using. If you see a connection refused
 error, check whether your shell has an old `API_URL` pointing at a stopped local instance.
 You can also set `TERMHUB_TOKEN` or `TOKEN` to reuse an existing bearer token.
+Login examples avoid printing bearer tokens in automated output. Python saves its login token
+to `python-examples/temp_token.txt` for later Python tests, while the manual Bash and cURL
+login examples save a sourceable `temp_token.env` file in their example directories.
 
 **[Back to top](#table-of-contents)**
 

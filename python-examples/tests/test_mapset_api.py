@@ -20,6 +20,7 @@ from typing import Optional
 
 import pytest
 
+from auth_token import load_token
 from termhub.api.mapset_api import MapsetApi
 from termhub import ResultListMapset, Mapset, ResultListMapping
 
@@ -31,7 +32,7 @@ class TestMapsetApi(unittest.TestCase):
     def setUpClass(cls) -> None:
         cls.api = MapsetApi()
         cls.logger = logging.getLogger(__name__)
-        cls.token = os.getenv("TOKEN")
+        cls.token = load_token()
         cls.project_id = "sandbox"
         cls.project_mapset = "SNOMEDCT_US-ICD10CM"
         cls.mapset_uuid = "2a545e12-04eb-48ee-b988-c17346b4e05f"

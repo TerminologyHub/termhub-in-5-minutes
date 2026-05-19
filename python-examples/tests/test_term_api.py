@@ -2,6 +2,7 @@ import pytest
 import logging
 import os
 
+from auth_token import load_token
 from termhub import ResultListTerm, TermApi
 
 
@@ -19,7 +20,7 @@ class TestTermApi:
     """
     # Create logger from pytest.ini settings
     logger = logging.getLogger(__name__)
-    token: str = os.getenv("TOKEN")
+    token: str = load_token()
     term: str = "SNOMEDCT"
     query: str = "diabetes"
     project_id: str = "sandbox"

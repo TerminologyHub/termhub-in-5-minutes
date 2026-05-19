@@ -1,6 +1,8 @@
 import logging
 import os
 import pytest
+
+from auth_token import load_token
 from termhub import ConceptApi, ResultListConcept
 
 
@@ -23,7 +25,7 @@ class TestConceptApi:
     term: str = "SNOMEDCT"
     query: str = "diabetes"
     project_id: str = "sandbox"
-    token: str = os.getenv("TOKEN")
+    token: str = load_token()
     
     def test_get_concept_by_search_term(self, concept_api):
         """
@@ -53,7 +55,7 @@ class TestConceptApi:
         results of the search
         """
         # SETUP - Using global vars unless otherwise listed below
-        token: str = os.getenv("TOKEN")
+        token: str = load_token()
         expression: str = "<<64572001"
         offset: int = 0
         limit: int = 10

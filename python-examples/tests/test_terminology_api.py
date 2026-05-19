@@ -4,6 +4,7 @@ from typing import Optional
 
 import pytest
 
+from auth_token import load_token
 from termhub import ResultListTerminology, Terminology, TerminologyApi
 
 
@@ -23,7 +24,7 @@ class TestTerminologyApi:
     # Create logger from pytest.ini settings
     logger = logging.getLogger(__name__)
 
-    token: str = os.getenv("TOKEN")
+    token: str = load_token()
     project_id: str = "sandbox"
 
     def headers(self) -> dict[str, str]:

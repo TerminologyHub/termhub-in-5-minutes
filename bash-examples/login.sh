@@ -25,6 +25,7 @@ echo ""
 
 auth_file=$(mktemp)
 response_file=$(mktemp)
+token_file="$DIR/temp_token.env"
 trap 'rm -f "$auth_file" "$response_file"' EXIT
 chmod 600 "$auth_file"
 
@@ -49,7 +50,10 @@ fi
 
 # write output
 jwt=`head -1 "$response_file" | jq '.access_token' | sed 's/"//g'`
-echo "  token=$jwt"
+printf "token='%s'\n" "$jwt" > "$token_file"
+chmod 600 "$token_file" 2> /dev/null || true
+echo "  Token saved to $token_file"
+echo "  Run this before later bash examples: source ./temp_token.env"
 echo ""
 
 

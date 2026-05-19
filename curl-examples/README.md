@@ -45,7 +45,9 @@ python curl_check.py
 From the project root, this is also available as `make check-curl` or as part of `make resample`.
 The helper script uses only Python standard-library modules. It uses `API_URL` from the environment
 when set, otherwise it defaults to `https://api.terminologyhub.com`. If you already have a bearer
-token, set `TERMHUB_TOKEN` or `TOKEN` to skip the login request.
+token, set `TERMHUB_TOKEN` or `TOKEN` to skip the login request. During automated checks, the
+helper keeps the generated token in memory for the remaining cURL calls and writes only redacted
+token values to `samples/login.txt`.
 
 
 Sample cURL Calls
@@ -87,7 +89,8 @@ The following examples can be typed into the command line of any terminal that h
 
 Login and acquire an access token for a username and password.
 Set `TERMHUB_USER` and `TERMHUB_PASSWORD` before running this command.
-The commands below will set a `token` variable equal to the access token.
+The commands below set a `token` variable for the current shell and save it to
+`temp_token.env` for later shells. The saved file is ignored by git.
 
 ```
 auth_file=$(mktemp)
@@ -96,7 +99,15 @@ cat > "$auth_file" << EOF
 { "grant_type": "username_password", "username": "$TERMHUB_USER", "password": "$TERMHUB_PASSWORD"}
 EOF
 token=`curl -X POST "$API_URL/auth/token" -d "@$auth_file" -H "Content-type: application/json" | jq -r '.access_token'`
+printf "token='%s'\n" "$token" > temp_token.env
+chmod 600 temp_token.env
 /bin/rm -f "$auth_file"
+```
+
+In a later terminal, load the saved token before running the cURL examples:
+
+```bash
+source ./temp_token.env
 ```
 
 See sample payload data from this call in [`samples/login.txt`](samples/login.txt)

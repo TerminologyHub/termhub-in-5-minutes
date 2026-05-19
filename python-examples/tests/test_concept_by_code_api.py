@@ -2,6 +2,7 @@ import os
 import logging
 import pytest
 
+from auth_token import load_token
 from termhub import Concept, ConceptByCodeApi, ResultListConceptRelationship, ResultListConceptTreePosition
 
 
@@ -21,7 +22,7 @@ class TestConceptByCodeApi:
     logger = logging.getLogger(__name__)
     terminology: str = "SNOMEDCT"
     project_id: str = "sandbox"
-    token: str = os.getenv("TOKEN")
+    token: str = load_token()
     
     def test_get_concept_trees(self, concept_by_code_api):
         """

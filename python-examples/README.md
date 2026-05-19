@@ -67,7 +67,8 @@ From the project root, this is also available as `make check-python`.
 ### Login [MUST BE RUN FIRST]
 
 Login and acquire an access token for a username and password.
-Set `TERMHUB_USER` and `TERMHUB_PASSWORD` in the environment, or set username and password in `config.ini`. The test writes the token to a temporary file that later sample tests reuse.
+Set `TERMHUB_USER` and `TERMHUB_PASSWORD` in the environment, or set username and password in `config.ini`.
+The test writes the token to `temp_token.txt` without printing it. The file is ignored by git, and later Python test commands automatically reuse it when `TERMHUB_TOKEN` or `TOKEN` is not already set.
 
 To set credentials in the environment, open a terminal and run the two commands for your operating system. Replace `<username>` and `<password>` with your TermHub username and password, without the angle brackets. Then run the pytest command in that same terminal window.
 
@@ -87,11 +88,8 @@ $env:TERMHUB_PASSWORD="<password>"
 pytest tests/test_login.py::TestLogin::test_login
 ```
 
-If you already have a bearer token, set `TERMHUB_TOKEN` or `TOKEN` instead of running the login test. Otherwise, copy the `TOKEN` value and set this as an environment variable to run the remaining tests.
-
-```
-export TOKEN=generatedTokenValueHere
-```
+If you already have a bearer token, set `TERMHUB_TOKEN` or `TOKEN` instead of running the login test.
+If you run `python python_check.py`, the helper uses `temp_token.txt` during the run and removes it when the run finishes.
 
 <a name="get-terminologies"/>
 

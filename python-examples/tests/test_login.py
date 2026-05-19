@@ -10,6 +10,7 @@ if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
 from termhub_auth import first_present, request_access_token
+from auth_token import TOKEN_PATH
 
 
 @pytest.fixture(scope="module")
@@ -27,17 +28,16 @@ def load_config():
 class TestLogin:
     """
     Test case to get the authorization token from a valid account. You will need to run this class first to get your
-    Authorization token, which is used in the other tests to pass the bearer token. Save the return authorization token
-    and pass this as an environment variable
+    Authorization token, which is saved locally for the other tests to pass as a bearer token.
     """
     
     # Create logger from pytest.ini settings
     logger = logging.getLogger(__name__)
     
-    # This tests your login credentials and return an access token in the console
+    # This tests your login credentials and saves an access token for later tests.
     def test_login(self, load_config):
         """
-        Test the login endpoint. This will call the termhub api and return the authentication token
+        Test the login endpoint and save the authentication token outside test output.
         """
         url: str = load_config.get("default", "url")
         username = first_present(
@@ -62,10 +62,9 @@ class TestLogin:
         
         self.logger.info("Authorization token acquired.")
 
-        token_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "temp_token.txt"))
-        with open(token_path, "w", encoding="utf-8") as token_file:
+        with open(TOKEN_PATH, "w", encoding="utf-8") as token_file:
             token_file.write(access_token)
         try:
-            os.chmod(token_path, 0o600)
+            os.chmod(TOKEN_PATH, 0o600)
         except OSError:
             pass
