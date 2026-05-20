@@ -4,7 +4,7 @@ from typing import Optional
 
 import pytest
 
-from auth_token import load_token
+from .auth_token import load_token
 from termhub import ResultListTerminology, Terminology, TerminologyApi
 
 

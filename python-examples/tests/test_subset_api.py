@@ -20,7 +20,7 @@ from typing import Optional
 
 import pytest
 
-from auth_token import load_token
+from .auth_token import load_token
 from termhub.api.subset_api import SubsetApi
 from termhub import ResultListSubset, Subset, ResultListSubsetMember
 

@@ -2,15 +2,26 @@ import logging
 import os
 import sys
 import configparser
+from pathlib import Path
 import pytest
 
 
-SCRIPTS_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "scripts"))
+def find_scripts_dir():
+    """Find the shared maintenance scripts from normal or sandboxed pytest paths."""
+    test_path = Path(__file__).resolve()
+    candidates = [
+        test_path.parents[2] / "scripts",
+        Path.cwd().resolve().parent / "scripts",
+    ]
+    return next((path for path in candidates if (path / "termhub_auth.py").exists()), candidates[0])
+
+
+SCRIPTS_DIR = str(find_scripts_dir())
 if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
 from termhub_auth import first_present, request_access_token
-from auth_token import TOKEN_PATH
+from .auth_token import TOKEN_PATH
 
 
 @pytest.fixture(scope="module")

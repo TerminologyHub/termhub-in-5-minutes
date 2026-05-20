@@ -2,7 +2,7 @@ import pytest
 import logging
 import os
 
-from auth_token import load_token
+from .auth_token import load_token
 from termhub import ResultListTerm, TermApi
 
 

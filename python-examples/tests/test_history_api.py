@@ -19,7 +19,7 @@ from termhub.api.history_api import HistoryApi
 import os
 import logging
 import pytest
-from auth_token import load_token
+from .auth_token import load_token
 from termhub import ResultListConcept
 
 
