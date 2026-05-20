@@ -7,7 +7,7 @@ All the operations describes here perform a GET request.
 Prerequisites
 -------------
 
-* Python 3.7+
+* Python 3.10+
 
 * The generated Python client needs the libraries in `requirements.txt`.
     * From this directory, run `python -m pip install --user -r requirements.txt`.

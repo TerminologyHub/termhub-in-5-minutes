@@ -84,7 +84,7 @@ scan-prepare-java:
 	$(PYTHON) scripts/run_gradle.py java-examples resolveAndLockAll --write-locks
 
 scan-prepare-python:
-	$(PYTHON) scripts/prepare_trivy_python.py --site-dir $(TRIVY_BUILD_DIR)/python-site --output-dir $(TRIVY_BUILD_DIR)/python --requirements python-examples/requirements.txt --requirements python-examples/test-requirements.txt
+	$(PYTHON) scripts/prepare_trivy_python.py --site-dir $(TRIVY_BUILD_DIR)/python/site-packages --output-dir $(TRIVY_BUILD_DIR)/python --requirements python-examples/requirements.txt --requirements python-examples/test-requirements.txt
 
 scan-java: scan-prepare-java
 	trivy fs $(TRIVY_FLAGS) --scanners vuln java-examples
