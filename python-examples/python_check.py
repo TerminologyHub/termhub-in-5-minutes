@@ -9,12 +9,15 @@ import sys
 healthy_scripts = []
 unhealthy_scripts = []
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
 SCRIPTS_DIR = os.path.abspath(os.path.join(BASE_DIR, "..", "scripts"))
 if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
 from process_output import print_process_failure, redact_secrets
 from termhub_auth import publish_credentials_from_args
+from tests.sample_output import SAMPLE_OUTPUT_BEGIN, SAMPLE_OUTPUT_END
 
 
 README_PATH = os.path.join(BASE_DIR, "README.md")
@@ -51,6 +54,10 @@ def run_pytest_command(command):
         args = shlex.split(command)
         if args and args[0] == "pytest":
             args = [sys.executable, "-m", "pytest"] + args[1:]
+        if "-q" not in args and "--quiet" not in args:
+            args.append("-q")
+        if "-s" not in args and not any(arg.startswith("--capture") for arg in args):
+            args.append("-s")
         result = subprocess.run(args, cwd=BASE_DIR, capture_output=True, text=True)
         if result.returncode == 0:
             mark_healthy(command)
@@ -64,6 +71,27 @@ def run_pytest_command(command):
         print(f"Exception running pytest: {e}", file=sys.stderr)
         mark_unhealthy(command)
         return None
+
+def extract_sample_output(output):
+    """Return only structured sample blocks from pytest output."""
+    blocks = []
+    current_block = None
+
+    for line in output.splitlines():
+        if line.startswith(SAMPLE_OUTPUT_BEGIN):
+            label = line.removeprefix(SAMPLE_OUTPUT_BEGIN).strip()
+            current_block = [f"{label} sample output:"] if label else ["Sample output:"]
+            continue
+
+        if line.startswith(SAMPLE_OUTPUT_END) and current_block is not None:
+            blocks.append("\n".join(current_block).rstrip())
+            current_block = None
+            continue
+
+        if current_block is not None:
+            current_block.append(line)
+
+    return "\n\n".join(blocks)
 
 def process_markdown():
     """Parses README.md, extracts pytest commands and corresponding sample files."""
@@ -130,7 +158,7 @@ def run_sections(sections):
                 print(f"No sample file configured in README for {pytest_command}.", file=sys.stderr)
                 continue
             if response is not None:
-                sample_output = redact_secrets(response)
+                sample_output = redact_secrets(extract_sample_output(response))
                 if not sample_output.strip():
                     mark_unhealthy(pytest_command)
                     print(f"No sample output captured for {pytest_command}.", file=sys.stderr)

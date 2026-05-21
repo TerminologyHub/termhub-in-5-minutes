@@ -1,0 +1,2 @@
+Export project subset sample output:
+SNOMEDCT_US-MODEL.zip (198 bytes)

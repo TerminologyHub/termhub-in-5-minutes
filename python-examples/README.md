@@ -63,7 +63,7 @@ python python_check.py
 ```
 
 From the project root, this is also available as `make check-python`.
-The helper writes each test run to the named file under `samples/` linked below that test.
+The helper writes the sample output emitted by each test to the named file under `samples/` linked below that test.
 
 ### Login [MUST BE RUN FIRST]
 

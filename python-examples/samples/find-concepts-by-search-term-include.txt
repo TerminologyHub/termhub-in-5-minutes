@@ -1,0 +1,167 @@
+Concept search for diabetes with parents included sample output:
+{
+  "total": 8,
+  "parameters": {
+    "query": "diabetes",
+    "limit": 5,
+    "offset": 0
+  },
+  "items": [
+    {
+      "id": "ff74189a-22bc-4b08-aa5e-78ee43ed16b2",
+      "confidence": 11.279184341430664,
+      "modified": "2002-01-31 00:00:00+00:00",
+      "created": "2002-01-31 00:00:00+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "name": "Diabetes mellitus",
+      "code": "73211009",
+      "terminology": "SNOMEDCT",
+      "version": "20240101",
+      "publisher": "SANDBOX",
+      "leaf": true,
+      "defined": false,
+      "parents": [
+        {
+          "local": false,
+          "active": true,
+          "name": "Disorder of endocrine system",
+          "code": "362969004",
+          "terminology": "SNOMEDCT",
+          "version": "20240101",
+          "publisher": "SANDBOX",
+          "leaf": false,
+          "defined": true
+        },
+        {
+          "local": false,
+          "active": true,
+          "name": "Disorder of glucose metabolism",
+          "code": "126877002",
+          "terminology": "SNOMEDCT",
+          "version": "20240101",
+          "publisher": "SANDBOX",
+          "leaf": false,
+          "defined": false
+        }
+      ]
+    },
+    {
+      "id": "7d287509-979f-4507-8ef0-cf4910515810",
+      "confidence": 6.666303634643555,
+      "modified": "2002-01-31 00:00:00+00:00",
+      "created": "2002-01-31 00:00:00+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "name": "Disorder of glucose metabolism",
+      "code": "126877002",
+      "terminology": "SNOMEDCT",
+      "version": "20240101",
+      "publisher": "SANDBOX",
+      "leaf": false,
+      "defined": false,
+      "parents": [
+        {
+          "local": false,
+          "active": true,
+          "name": "Disorder of carbohydrate metabolism",
+          "code": "20957000",
+          "terminology": "SNOMEDCT",
+          "version": "20240101",
+          "publisher": "SANDBOX",
+          "leaf": false,
+          "defined": false
+        }
+      ]
+    },
+    {
+      "id": "a0912f56-6cb7-4daa-98b7-047263b27c4e",
+      "confidence": 6.666303634643555,
+      "modified": "2002-01-31 00:00:00+00:00",
+      "created": "2002-01-31 00:00:00+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "name": "Disorder of endocrine system",
+      "code": "362969004",
+      "terminology": "SNOMEDCT",
+      "version": "20240101",
+      "publisher": "SANDBOX",
+      "leaf": false,
+      "defined": true,
+      "parents": [
+        {
+          "local": false,
+          "active": true,
+          "name": "Disorder of body system",
+          "code": "362965005",
+          "terminology": "SNOMEDCT",
+          "version": "20240101",
+          "publisher": "SANDBOX",
+          "leaf": false,
+          "defined": true
+        }
+      ]
+    },
+    {
+      "id": "46b69fd9-85d6-4d66-8a39-7ba9ccb21e39",
+      "confidence": 5.631630897521973,
+      "modified": "2002-01-31 00:00:00+00:00",
+      "created": "2002-01-31 00:00:00+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "name": "Disorder of carbohydrate metabolism",
+      "code": "20957000",
+      "terminology": "SNOMEDCT",
+      "version": "20240101",
+      "publisher": "SANDBOX",
+      "leaf": false,
+      "defined": false,
+      "parents": [
+        {
+          "local": false,
+          "active": true,
+          "name": "Metabolic disease",
+          "code": "75934005",
+          "terminology": "SNOMEDCT",
+          "version": "20240101",
+          "publisher": "SANDBOX",
+          "leaf": false,
+          "defined": false
+        }
+      ]
+    },
+    {
+      "id": "8569d332-4a0f-422b-80b0-a7e175a6a268",
+      "confidence": 5.317342758178711,
+      "modified": "2002-01-31 00:00:00+00:00",
+      "created": "2002-01-31 00:00:00+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "name": "Metabolic disease",
+      "code": "75934005",
+      "terminology": "SNOMEDCT",
+      "version": "20240101",
+      "publisher": "SANDBOX",
+      "leaf": false,
+      "defined": false,
+      "parents": [
+        {
+          "local": false,
+          "active": true,
+          "name": "Disease",
+          "code": "64572001",
+          "terminology": "SNOMEDCT",
+          "version": "20240101",
+          "publisher": "SANDBOX",
+          "leaf": false,
+          "defined": false
+        }
+      ]
+    }
+  ]
+}
