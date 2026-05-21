@@ -22,6 +22,20 @@ GRADLE_USER_HOME = os.path.join(BASE_DIR, ".gradle-user-home")
 COMMANDS = "commands"
 FILES = "files"
 
+def mark_healthy(command):
+    """Track a successful Gradle command without duplicating summary entries."""
+    if command not in healthy_scripts:
+        healthy_scripts.append(command)
+
+
+def mark_unhealthy(command):
+    """Track a failed Gradle command and remove any earlier healthy entry."""
+    if command in healthy_scripts:
+        healthy_scripts.remove(command)
+    if command not in unhealthy_scripts:
+        unhealthy_scripts.append(command)
+
+
 def check_java_installation():
     """Verify Java is available before running Gradle sample tests."""
     try:
@@ -43,18 +57,21 @@ def run_gradle_test(command):
                 gradle_args[0] = "gradlew.bat" if os.path.exists(os.path.join(BASE_DIR, "gradlew.bat")) else "gradlew"
             else:
                 gradle_args[0] = "./gradlew"
+        if "--rerun-tasks" not in gradle_args:
+            gradle_args.append("--rerun-tasks")
 
         result = subprocess.run(gradle_args, cwd=BASE_DIR, env=gradle_env, capture_output=True, text=True)
         if result.returncode == 0:
-            healthy_scripts.append(command)
-            return result.stdout
+            mark_healthy(command)
+            return result.stdout + result.stderr
         else:
-            unhealthy_scripts.append(command)
+            mark_unhealthy(command)
             print(f"Error executing: {command}", file=sys.stderr)
             print_process_failure("gradlew", result)
             return None
     except Exception as e:
         print(f"Exception running gradlew: {e}", file=sys.stderr)
+        mark_unhealthy(command)
         return None
 
 def process_markdown():
@@ -111,9 +128,18 @@ def run_sections(sections):
             print(f"Running: {gradle_command}")
             response = run_gradle_test(gradle_command)
             if response and sample_index < len(section[FILES]):
+                sample_output = extract_standard_output(response)
+                if not sample_output.strip():
+                    mark_unhealthy(gradle_command)
+                    print(
+                        f"No sample output captured for {gradle_command}; "
+                        f"not updating {section[FILES][sample_index]}.",
+                        file=sys.stderr,
+                    )
+                    continue
                 sample_path = os.path.join(BASE_DIR, section[FILES][sample_index])
                 with open(sample_path, 'w', encoding='utf-8') as f:
-                   f.write(extract_standard_output(response))
+                   f.write(sample_output)
                 print(f"Updated: {section[FILES][sample_index]}")
                 sample_index += 1
 
@@ -135,3 +161,4 @@ if __name__ == "__main__":
     sections = process_markdown()
     run_sections(sections)
     report_script_health()
+    sys.exit(1 if unhealthy_scripts else 0)
