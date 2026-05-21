@@ -5,6 +5,7 @@ from typing import Optional
 import pytest
 
 from .auth_token import load_token
+from .sample_output import log_sample
 from termhub import ResultListTerminology, Terminology, TerminologyApi
 
 
@@ -65,7 +66,7 @@ class TestTerminologyApi:
         assert response is not None, "ERROR: Response is None"
         assert response.total >= 69
 
-        self.logger.info(f"Terminologies: {response}")
+        log_sample(self.logger, "Terminologies", response)
 
     # Test getting a terminology from a term id. NOTE: MAKE SURE TO UPDATE YOUR AUTH TOKE BY RUNNING `test_login.py`
     def test_get_specific_terminology(self, terminology_api):
@@ -84,7 +85,7 @@ class TestTerminologyApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
 
-        self.logger.info(f"Terminology results for {term_id}: {response}")
+        log_sample(self.logger, f"Terminology results for {term_id}", response)
 
     def test_get_project_terminologies(self, terminology_api):
         """
@@ -101,7 +102,7 @@ class TestTerminologyApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
 
-        self.logger.info(f"Project Terminologies: {response}")
+        log_sample(self.logger, "Project terminologies", response)
 
     def test_export_terminologies(self, terminology_api):
         """
@@ -123,6 +124,7 @@ class TestTerminologyApi:
                 with open(file_path, "wb") as file:
                     file.write(response)
                 self.logger.info(f"  Exported terminology {terminology} save to {file_path}")
+                log_sample(self.logger, "Export terminology", f"{file_path} ({len(response)} bytes)")
             else:
                 self.logger.info("  Failed to export terminology. No data returned")
         except Exception as e:

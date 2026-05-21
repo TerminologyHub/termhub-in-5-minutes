@@ -63,6 +63,7 @@ python python_check.py
 ```
 
 From the project root, this is also available as `make check-python`.
+The helper writes each test run to the named file under `samples/` linked below that test.
 
 ### Login [MUST BE RUN FIRST]
 
@@ -88,6 +89,8 @@ $env:TERMHUB_PASSWORD="<password>"
 pytest tests/test_login.py::TestLogin::test_login
 ```
 
+See sample output from this test in [`samples/login.txt`](samples/login.txt).
+
 If you already have a bearer token, set `TERMHUB_TOKEN` or `TOKEN` instead of running the login test.
 If you run `python python_check.py`, the helper uses `temp_token.txt` during the run and removes it when the run finishes.
 
@@ -103,6 +106,8 @@ across available terminologies.
 pytest tests/test_terminology_api.py::TestTerminologyApi::test_get_terminologies
 ```
 
+See sample output from this test in [`samples/get-terminologies.txt`](samples/get-terminologies.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 <a name="get-project-terminologies"/>
@@ -115,6 +120,8 @@ Return all terminologies for the specified project identified by either projectI
 pytest tests/test_terminology_api.py::TestTerminologyApi::test_get_project_terminologies
 ```
 
+See sample output from this test in [`samples/get-terminologies-sandbox.txt`](samples/get-terminologies-sandbox.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 <a name="get-terminology"/>
@@ -126,6 +133,8 @@ Return a specific terminology by its terminologyId.
 ```
 pytest tests/test_terminology_api.py::TestTerminologyApi::test_get_specific_terminology
 ```
+
+See sample output from this test in [`samples/get-terminology.txt`](samples/get-terminology.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -140,6 +149,8 @@ supported.
 pytest tests/test_terminology_api.py::TestTerminologyApi::test_export_terminologies
 ```
 
+See sample output from this test in [`samples/export-terminology.txt`](samples/export-terminology.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 <a name="get-concept-by-code"/>
@@ -151,6 +162,8 @@ Look up concept information for a given terminology and code.
 ```
 pytest tests/test_concept_by_code_api.py::TestConceptByCodeApi::test_get_concept_by_code
 ```
+
+See sample output from this test in [`samples/get-concept-by-code.txt`](samples/get-concept-by-code.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -167,6 +180,8 @@ that you are interested in. For more information see [INCLUDE.md](../doc/INCLUDE
 pytest tests/test_concept_by_code_api.py::TestConceptByCodeApi::test_get_concept_by_code_with_include_param
 ```
 
+See sample output from this test in [`samples/get-concept-by-code-with-include.txt`](samples/get-concept-by-code-with-include.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 <a name="get-concept-relationships"/>
@@ -181,6 +196,8 @@ concept pointing to its parent.
 ```
 pytest tests/test_concept_by_code_api.py::TestConceptByCodeApi::test_get_concept_relationships_by_code
 ```
+
+See sample output from this test in [`samples/get-concept-relationships.txt`](samples/get-concept-relationships.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -197,6 +214,8 @@ being pointed to from a child.
 pytest tests/test_concept_by_code_api.py::TestConceptByCodeApi::test_get_concept_inverse_relationships_by_code
 ```
 
+See sample output from this test in [`samples/get-concept-inverse-relationships.txt`](samples/get-concept-inverse-relationships.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 <a name="get-treepos"/>
@@ -212,6 +231,8 @@ each one with a different path to the root concept.
 pytest tests/test_concept_by_code_api.py::TestConceptByCodeApi::test_get_concept_trees
 ```
 
+See sample output from this test in [`samples/get-concept-treepos.txt`](samples/get-concept-treepos.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 <a name="find-concepts"/>
@@ -225,6 +246,8 @@ example uses paging to get only the first 5 results.
 pytest tests/test_concept_api.py::TestConceptApi::test_get_concept_by_search_term
 ```
 
+See sample output from this test in [`samples/find-concepts-by-search-term.txt`](samples/find-concepts-by-search-term.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 <a name="find-concepts"/>
@@ -237,6 +260,8 @@ parameter to show that additional data can be loaded with searches.
 ```
 pytest tests/test_concept_api.py::TestConceptApi::test_get_concept_by_query_and_include_param
 ```
+
+See sample output from this test in [`samples/find-concepts-by-search-term-include.txt`](samples/find-concepts-by-search-term-include.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -255,6 +280,8 @@ concept in SNOMED).
 pytest tests/test_concept_api.py::TestConceptApi::test_get_concept_from_query_and_expression
 ```
 
+See sample output from this test in [`samples/find-concepts-by-search-term-expr.txt`](samples/find-concepts-by-search-term-expr.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 <a name="find-terms"/>
@@ -269,6 +296,8 @@ users to isolate exactly those terms that resolve from a search.
 ```
 pytest tests/test_term_api.py::TestTermApi::test_find_terms_by_search_term
 ```
+
+See sample output from this test in [`samples/find-terms-by-search-term.txt`](samples/find-terms-by-search-term.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -285,6 +314,8 @@ algorithm is based on edge ngrams.
 pytest tests/test_term_api.py::TestTermApi::test_autocomplete_and_typeahead
 ```
 
+See sample output from this test in [`samples/autocomplete-search-term.txt`](samples/autocomplete-search-term.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 ### Get mapsets
@@ -296,6 +327,8 @@ across available mapsets.
 ```
 pytest tests/test_mapset_api.py::TestMapsetApi::test_find_mapsets
 ```
+
+See sample output from this test in [`samples/get-mapsets.txt`](samples/get-mapsets.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -309,6 +342,8 @@ across available subsets.
 pytest tests/test_subset_api.py::TestSubsetApi::test_find_subsets
 ```
 
+See sample output from this test in [`samples/get-subsets.txt`](samples/get-subsets.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 ### Get project mapsets
@@ -318,6 +353,8 @@ Return all mapsets for the specified project identified by either projectId or p
 ```
 pytest tests/test_mapset_api.py::TestMapsetApi::test_get_project_mapsets
 ```
+
+See sample output from this test in [`samples/get-mapsets-sandbox.txt`](samples/get-mapsets-sandbox.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -329,6 +366,8 @@ Return all subsets for the specified project identified by either projectId or p
 pytest tests/test_subset_api.py::TestSubsetApi::test_get_project_subsets
 ```
 
+See sample output from this test in [`samples/get-subsets-sandbox.txt`](samples/get-subsets-sandbox.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 ### Get specific mapset
@@ -339,6 +378,8 @@ Return a specific mapset by its mapsetId (UUID) obtained from a previous call.
 pytest tests/test_mapset_api.py::TestMapsetApi::test_get_mapset
 ```
 
+See sample output from this test in [`samples/get-mapset-snomedct_us-icd10cm.txt`](samples/get-mapset-snomedct_us-icd10cm.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 ### Get specific subset
@@ -348,6 +389,8 @@ Return a specific subset by its subsetId (UUID) obtained from a previous call.
 ```
 pytest tests/test_subset_api.py::TestSubsetApi::test_get_subset
 ```
+
+See sample output from this test in [`samples/get-subset.txt`](samples/get-subset.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -360,6 +403,8 @@ supported.
 pytest tests/test_mapset_api.py::TestMapsetApi::test_export_project_mapset
 ```
 
+See sample output from this test in [`samples/export-mapset.txt`](samples/export-mapset.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 ### Export subset
@@ -371,6 +416,8 @@ supported.
 pytest tests/test_subset_api.py::TestSubsetApi::test_export_project_subset
 ```
 
+See sample output from this test in [`samples/export-subset.txt`](samples/export-subset.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 ### Get concept mappings by terminology and code
@@ -380,6 +427,8 @@ Get mappings for a specific concept identified by terminology and code.
 ```
 pytest tests/test_concept_by_code_api.py::TestConceptByCodeApi::test_get_concept_mappings
 ```
+
+See sample output from this test in [`samples/get-concept-mappings.txt`](samples/get-concept-mappings.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -391,6 +440,8 @@ Return members for a specified project subset.
 pytest tests/test_subset_api.py::TestSubsetApi::test_find_project_subset_members
 ```
 
+See sample output from this test in [`samples/get-subset-members-for-project-subset.txt`](samples/get-subset-members-for-project-subset.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 ### Find project mappings for mapset
@@ -400,6 +451,8 @@ Search mappings within a project-scoped mapset using a query string and paging.
 ```
 pytest tests/test_mapset_api.py::TestMapsetApi::test_find_project_mapset_mappings
 ```
+
+See sample output from this test in [`samples/find-mapset-mappings-by-query.txt`](samples/find-mapset-mappings-by-query.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -411,6 +464,8 @@ Search mappings across a project using a query string and paging.
 pytest tests/test_mapset_api.py::TestMapsetApi::test_find_project_mappings
 ```
 
+See sample output from this test in [`samples/find-mappings-by-query.txt`](samples/find-mappings-by-query.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 ### Find project subset members
@@ -420,6 +475,8 @@ Search members within a project subset using a query string and paging.
 ```
 pytest tests/test_subset_api.py::TestSubsetApi::test_find_project_subset_members
 ```
+
+See sample output from this test in [`samples/find-project-subset-members.txt`](samples/find-project-subset-members.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
@@ -434,6 +491,8 @@ operation can be slow for large terminologies.
 pytest tests/test_history_api.py::TestHistoryApi::test_get_terminology_history_new_concepts
 ```
 
+See sample output from this test in [`samples/get-terminology-history-new-concepts.txt`](samples/get-terminology-history-new-concepts.txt).
+
 [Back to Top](#termhub-in-5-minutes-python-tutorial)
 
 ### Compute retired codes since prior version (slow)
@@ -446,5 +505,7 @@ operation can be slow for large terminologies.
 ```
 pytest tests/test_history_api.py::TestHistoryApi::test_get_terminology_history_retired_concepts
 ```
+
+See sample output from this test in [`samples/get-terminology-history-retired-concepts.txt`](samples/get-terminology-history-retired-concepts.txt).
 
 [Back to Top](#termhub-in-5-minutes-python-tutorial)

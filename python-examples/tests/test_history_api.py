@@ -20,6 +20,7 @@ import os
 import logging
 import pytest
 from .auth_token import load_token
+from .sample_output import log_sample
 from termhub import ResultListConcept
 
 
@@ -50,6 +51,7 @@ class TestHistoryApi(unittest.TestCase):
                 with open(path, "wb") as fh:
                     fh.write(response)
                 self.logger.info(f"  Wrote exported new concepts to {path}")
+                log_sample(self.logger, "Export new terminology history concepts", f"{path} ({len(response)} bytes)")
             else:
                 self.logger.info("  No data returned from export_terminology_history_new_concepts")
         except Exception as e:
@@ -69,6 +71,7 @@ class TestHistoryApi(unittest.TestCase):
                 with open(path, "wb") as fh:
                     fh.write(response)
                 self.logger.info(f"  Wrote exported retired concepts to {path}")
+                log_sample(self.logger, "Export retired terminology history concepts", f"{path} ({len(response)} bytes)")
             else:
                 self.logger.info("  No data returned from export_terminology_history_retired_concepts")
         except Exception as e:
@@ -86,6 +89,7 @@ class TestHistoryApi(unittest.TestCase):
             self.logger.info(f"  Retrieved {len(response)} new concepts.")
             assert response is not None
             assert len(response) > 0
+            log_sample(self.logger, "New terminology history concepts", response)
         except Exception as e:
             pytest.fail(f"Get terminology history new concepts failed: {e}")
         pass
@@ -102,6 +106,7 @@ class TestHistoryApi(unittest.TestCase):
             assert response is not None
             assert len(response) > 0
             self.logger.info(f"  Retrieved {len(response)} retired concepts.")
+            log_sample(self.logger, "Retired terminology history concepts", response)
         except Exception as e:
             pytest.fail(f"Get terminology history retired concepts failed: {e}")
         pass

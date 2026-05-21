@@ -3,6 +3,7 @@ import os
 import pytest
 
 from .auth_token import load_token
+from .sample_output import log_sample
 from termhub import ConceptApi, ResultListConcept
 
 
@@ -46,7 +47,7 @@ class TestConceptApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
         
-        self.logger.info(f"Concept from search for {self.query}: {response}")
+        log_sample(self.logger, f"Concept search for {self.query}", response)
     
     def test_get_concept_from_query_and_expression(self, concept_api):
         """
@@ -70,7 +71,7 @@ class TestConceptApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
         
-        self.logger.info(f"Concept from search for {self.query}: {response}")
+        log_sample(self.logger, f"Concept search for {self.query} with expression", response)
     
     def test_get_concept_by_query_and_include_param(self, concept_api):
         """
@@ -92,5 +93,4 @@ class TestConceptApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
         
-        self.logger.info(
-            f"Concept from search for {self.query} with parents included: ")
+        log_sample(self.logger, f"Concept search for {self.query} with parents included", response)

@@ -3,6 +3,7 @@ import logging
 import os
 
 from .auth_token import load_token
+from .sample_output import log_sample
 from termhub import ResultListTerm, TermApi
 
 
@@ -42,7 +43,7 @@ class TestTermApi:
         
         # ASSERT
         assert response is not None
-        self.logger.info(f"Found term from search for {self.query}: {response}")
+        log_sample(self.logger, f"Term search for {self.query}", response)
     
     def test_autocomplete_and_typeahead(self, term_api):
         """
@@ -69,4 +70,4 @@ class TestTermApi:
                 break
         assert contains_expected is True
         
-        self.logger.info(f"Autocomplete Results: {response}")
+        log_sample(self.logger, "Autocomplete results", response)

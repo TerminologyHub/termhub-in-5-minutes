@@ -20,7 +20,7 @@ export TOKEN
 
 help:
 	@echo "TermHub in 5 Minutes maintenance targets"
-	@echo "  make resample          Recreate curl, bash, and Java sample outputs"
+	@echo "  make resample          Recreate curl, bash, Python, and Java sample outputs"
 	@echo "  make check             Run curl, bash, Python, Java, and FHIR checks"
 	@echo "  make fhir              Run both FHIR Postman collections with Newman"
 	@echo "  make scan              Run Trivy source and dependency scans"
@@ -34,7 +34,7 @@ help:
 all: check
 
 # Generate updated samples.
-resample: check-curl check-bash check-java
+resample: check-curl check-bash check-python check-java
 
 samples: resample
 

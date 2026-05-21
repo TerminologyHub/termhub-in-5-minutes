@@ -22,6 +22,7 @@ if SCRIPTS_DIR not in sys.path:
 
 from termhub_auth import first_present, request_access_token
 from .auth_token import TOKEN_PATH
+from .sample_output import log_sample
 
 
 @pytest.fixture(scope="module")
@@ -64,7 +65,7 @@ class TestLogin:
             load_config.get("default", "password"),
         )
         
-        self.logger.info(f"username = {username}")
+        self.logger.info("username = <configured>")
         
         try:
             access_token = request_access_token(url, username, password)
@@ -79,3 +80,4 @@ class TestLogin:
             os.chmod(TOKEN_PATH, 0o600)
         except OSError:
             pass
+        log_sample(self.logger, "Login", f"token saved to {TOKEN_PATH.name}")

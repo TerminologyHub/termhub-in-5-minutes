@@ -13,14 +13,28 @@ SCRIPTS_DIR = os.path.abspath(os.path.join(BASE_DIR, "..", "scripts"))
 if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
-from process_output import print_process_failure
+from process_output import print_process_failure, redact_secrets
 from termhub_auth import publish_credentials_from_args
 
 
 README_PATH = os.path.join(BASE_DIR, "README.md")
+SAMPLES_DIR = os.path.join(BASE_DIR, "samples")
 TOKEN_PATH = os.path.join(BASE_DIR, "temp_token.txt")
 COMMANDS = "commands"
 FILES = "files"
+
+def mark_healthy(command):
+    """Track a successful pytest command without duplicating summary entries."""
+    if command not in healthy_scripts:
+        healthy_scripts.append(command)
+
+
+def mark_unhealthy(command):
+    """Track a failed pytest command and remove any earlier healthy entry."""
+    if command in healthy_scripts:
+        healthy_scripts.remove(command)
+    if command not in unhealthy_scripts:
+        unhealthy_scripts.append(command)
 
 def check_pytest_installation():
     """Verify pytest is available through the current Python interpreter."""
@@ -39,15 +53,16 @@ def run_pytest_command(command):
             args = [sys.executable, "-m", "pytest"] + args[1:]
         result = subprocess.run(args, cwd=BASE_DIR, capture_output=True, text=True)
         if result.returncode == 0:
-            healthy_scripts.append(command)
-            return result.stdout
+            mark_healthy(command)
+            return result.stdout + result.stderr
         else:
-            unhealthy_scripts.append(command)
+            mark_unhealthy(command)
             print(f"Error executing: {command}", file=sys.stderr)
             print_process_failure("pytest", result)
             return None
     except Exception as e:
         print(f"Exception running pytest: {e}", file=sys.stderr)
+        mark_unhealthy(command)
         return None
 
 def process_markdown():
@@ -106,17 +121,25 @@ def remove_saved_token():
 def run_sections(sections):
     """Executes pytest commands and updates corresponding sample files."""
     for section in sections:
-        sample_index = 0
-        for pytest_command in section[COMMANDS]:
+        for sample_index, pytest_command in enumerate(section[COMMANDS]):
             print(f"Running: {pytest_command}")
             load_saved_token()
             response = run_pytest_command(pytest_command)
-            if response and sample_index < len(section[FILES]):
+            if response is not None and sample_index >= len(section[FILES]):
+                mark_unhealthy(pytest_command)
+                print(f"No sample file configured in README for {pytest_command}.", file=sys.stderr)
+                continue
+            if response is not None:
+                sample_output = redact_secrets(response)
+                if not sample_output.strip():
+                    mark_unhealthy(pytest_command)
+                    print(f"No sample output captured for {pytest_command}.", file=sys.stderr)
+                    continue
+                os.makedirs(SAMPLES_DIR, exist_ok=True)
                 sample_path = os.path.join(BASE_DIR, section[FILES][sample_index])
                 with open(sample_path, 'w', encoding='utf-8') as f:
-                   f.write(response)
+                    f.write(sample_output)
                 print(f"Updated: {section[FILES][sample_index]}")
-                sample_index += 1
     remove_saved_token()
 
 def report_script_health():
@@ -137,3 +160,4 @@ if __name__ == "__main__":
     sections = process_markdown()
     run_sections(sections)
     report_script_health()
+    sys.exit(1 if unhealthy_scripts else 0)

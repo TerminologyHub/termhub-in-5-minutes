@@ -104,7 +104,7 @@ $env:BASH="C:\Program Files\Git\bin\bash.exe"
 Common targets:
 
 ```bash
-make resample       # recreate curl, bash, and Java sample files
+make resample       # recreate curl, bash, Python, and Java sample files
 make check          # run curl, bash, Python, Java, and FHIR checks
 make fhir           # run both FHIR Postman collections with Newman
 make scan           # run Trivy source and resolved dependency scans
