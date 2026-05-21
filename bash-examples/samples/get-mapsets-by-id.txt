@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Thu, May 14, 2026  3:10:49 PM
+Starting ...Thu, May 21, 2026 12:54:16 PM
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 query = 
@@ -7,63 +7,55 @@ offset = 0
 limit = 10
 sort = 
 ascending = 
-id = 4c446b2a-92d5-46af-a82b-e7f81961e60c
+id = df25a75a-f808-4b10-9cf9-370c159a468d
 
   Performing mapsets lookup
     {
-      "id": "4c446b2a-92d5-46af-a82b-e7f81961e60c",
+      "id": "df25a75a-f808-4b10-9cf9-370c159a468d",
       "confidence": 1.0,
-      "modified": "2026-03-18T23:43:41.583+00:00",
-      "created": "2026-03-18T23:43:41.583+00:00",
+      "modified": "2025-10-20T21:36:11.570+00:00",
+      "created": "2025-10-20T21:36:11.570+00:00",
       "modifiedBy": "loader",
       "local": false,
       "active": true,
-      "abbreviation": "CVX-NDC",
-      "name": "Mapset from CVX 20240515 to NDC 20240503",
-      "version": "20240515",
-      "publisher": "CDC",
+      "abbreviation": "CMS-HCC-ICD10CM-Model_Category_V24",
+      "name": "Mapset from CMS-HCC v24 to ICD10CM 2025",
+      "version": "2025",
+      "publisher": "CMS",
       "license": "TERMHUB",
-      "releaseDate": "2024-05-15",
-      "latest": false,
+      "releaseDate": "2025-01-01",
+      "latest": true,
       "loaded": true,
-      "code": "CVX-NDC",
-      "fromPublisher": "CDC",
-      "fromTerminology": "CVX",
-      "fromVersion": "20240515",
-      "toPublisher": "FDA",
-      "toTerminology": "NDC",
-      "toVersion": "20240503",
-      "terminology": "CVX",
-      "description": "Mapset from CVX 20240515 to NDC 20240503",
+      "code": "CMS-HCC-ICD10CM-Model_Category_V24",
+      "fromPublisher": "CMS",
+      "fromTerminology": "CMS-HCC",
+      "fromVersion": "v24",
+      "toPublisher": "NLM",
+      "toTerminology": "ICD10CM",
+      "toVersion": "2025",
+      "terminology": "CMS-HCC",
+      "description": "Mapset from CMS-HCC v24 to ICD10CM 2025",
       "attributes": {
         "complexity": "simple",
-        "fhirFromTerminologyUri": "http://hl7.org/fhir/sid/cvx",
-        "origin-version": "20240515",
-        "fhirToTerminologyUri": "http://hl7.org/fhir/sid/ndc",
-        "fhirFromTerminologyVersion": "20240515",
-        "fhir-r4-md5hash": "6c2af3f3e84d0dc528a746da9edb227b",
-        "origin-terminology": "CVX",
-        "fhir-r5-md5hash": "b2ce3a1e4f513519b2d5d15b9bc83116",
-        "content-native-length": "106043",
+        "fhirUri": "http://terminology.hl7.org/CodeSystem/cmshcc?fhir_cm=CMS-HCC-ICD10CM-Model_Category_V24",
+        "fhirFromTerminologyUri": "http://terminology.hl7.org/CodeSystem/cmshcc",
+        "fhirToTerminologyUri": "http://hl7.org/fhir/sid/icd-10-cm",
+        "fhirToTerminologyVersion": "2025",
+        "fhirVersion": "2025",
+        "fhirFromTerminologyVersion": "v24",
         "cardinality": "1-N",
-        "fhirUri": "http://hl7.org/fhir/sid/cvx?fhir_cm=CVX-NDC",
-        "fhirToTerminologyVersion": "20240503",
-        "fhirVersion": "20240515",
-        "content-native-md5hash": "3ee6ebb0ff1385d6f5d1294004266267",
-        "fhir-r5-length": "99353",
-        "fhir-r4-length": "98836",
-        "fhirId": "cdc_cvx-ndc_20240515"
+        "fhirId": "cms_cms-hcc-icd10cm-model_category_v24_2025"
       },
       "statistics": {
-        "mappings": 167,
-        "uniqueFromCodes": 83,
+        "mappings": 10211,
+        "uniqueFromCodes": 86,
         "mappingsEmptyTarget": 0,
-        "mappingsActive": 167,
-        "uniqueToCodes": 167
+        "mappingsActive": 10211,
+        "uniqueToCodes": 9927
       }
     }
 
 -----------------------------------------------------
-Finished ...Thu, May 14, 2026  3:10:49 PM
+Finished ...Thu, May 21, 2026 12:54:16 PM
 -----------------------------------------------------
 
