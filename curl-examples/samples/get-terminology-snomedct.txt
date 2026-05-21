@@ -1,8 +1,0 @@
-{
-  "timestamp": "2026-05-14T22:02:03.199+00:00",
-  "local": false,
-  "status": 404,
-  "error": "Not Found",
-  "message": "Unable to find terminology for a1d1e426-26a6-4326-b18b-c54c154079b5"
-}
-

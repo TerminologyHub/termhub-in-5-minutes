@@ -148,10 +148,10 @@ by the previous call and you can then look up terminology info specifically for 
 UUID.
 
 ```
-curl -H "Authorization: Bearer $token" "$API_URL/terminology/a1d1e426-26a6-4326-b18b-c54c154079b5" | jq
+curl -H "Authorization: Bearer $token" "$API_URL/terminology/cea50844-dfc4-4baf-98fe-04a9af7d81cc" | jq
 ```
 
-See sample payload data from this call in [`samples/get-terminology-snomedct.txt`](samples/get-terminology-snomedct.txt)
+See sample payload data from this call in [`samples/get-terminology-hl7fhir.txt`](samples/get-terminology-hl7fhir.txt)
 
 [Back to Top](#termhub-in-5-minutes-curl-tutorial)
 
@@ -388,7 +388,7 @@ Find mappings matching a query within a specified project and specified mapset. 
 example uses paging to get only the first 5 results.
 
 ```
-curl -s -H "Authorization: Bearer $token" "$API_URL/project/sandbox/mapset/SNOMEDCT_US-ICD10CM/mappings?query=to.name:diabetes&limit=5" | jq
+curl -s -H "Authorization: Bearer $token" "$API_URL/project/sandbox/mapset/SNOMEDCT_US-ICD10CM/mapping?query=to.name:diabetes&limit=5" | jq
 ```
 
 See sample payload data from this call in [`samples/find-mapset-mappings-by-query.txt`](samples/find-mapset-mappings-by-query.txt)
@@ -472,7 +472,7 @@ by the previous call and you can then look up subset info specifically for that
 UUID.
 
 ```
-curl -H "Authorization: Bearer $token" "$API_URL/project/sandbox/subset/2a545e12-04eb-48ee-b988-c17346b4e05f/member" | jq
+curl -H "Authorization: Bearer $token" "$API_URL/project/sandbox/subset/SNOMEDCT_US-723264001/member" | jq
 ```
 
 See sample payload data from this call in [`samples/get-subset-members-for-project-subset.txt`](samples/get-subset-members-for-project-subset.txt)

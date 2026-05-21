@@ -86,6 +86,13 @@ def get_auth_token():
     return token
 
 
+def command_for_shell(command):
+    """Adapt README shell variables for Python's platform-default shell."""
+    if sys.platform == "win32":
+        return command.replace("$token", "%token%").replace("$API_URL", "%API_URL%")
+    return command
+
+
 def run_curl_command(command, endpoint, token):
     """Runs a curl command and returns the raw output."""
     try:
@@ -99,7 +106,14 @@ def run_curl_command(command, endpoint, token):
         curl_env = os.environ.copy()
         curl_env["API_URL"] = API_URL
         curl_env["token"] = token
-        result = subprocess.run(command, shell = True, cwd=BASE_DIR, env=curl_env, capture_output = True, text = True)
+        result = subprocess.run(
+            command_for_shell(command),
+            shell=True,
+            cwd=BASE_DIR,
+            env=curl_env,
+            capture_output=True,
+            text=True,
+        )
         if result.returncode == 0:
             healthy_endpoints.append(endpoint)
             return result.stdout

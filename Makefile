@@ -39,7 +39,8 @@ resample: check-curl check-bash check-java
 samples: resample
 
 # Re-run tests across runnable examples.
-check: check-curl check-bash check-python check-java fhir
+check:
+	$(PYTHON) scripts/run_make_targets.py --make "$(MAKE)" --label "check" --summary-title "Check summary" --success-message "All checks passed." --failure-label "Failed checks" check-curl check-bash check-python check-java check-fhir-r4 check-fhir-r5
 
 test: check
 

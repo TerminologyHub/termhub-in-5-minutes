@@ -1,0 +1,52 @@
+{
+  "id": "cea50844-dfc4-4baf-98fe-04a9af7d81cc",
+  "confidence": 1.0,
+  "modified": "2025-01-25T18:00:18.652+00:00",
+  "created": "2025-01-25T18:00:18.652+00:00",
+  "modifiedBy": "loader",
+  "local": false,
+  "active": true,
+  "abbreviation": "HL7FHIR",
+  "name": "HL7 FHIR Code Systems and Value Sets",
+  "version": "R5",
+  "publisher": "HL7",
+  "license": "TERMHUB",
+  "releaseDate": "2023-03-26",
+  "latest": true,
+  "loaded": true,
+  "family": "HL7",
+  "attributes": {
+    "copyright": "Copyright Â© 2011+ HL7",
+    "autocomplete": "true",
+    "unidirectionalRels": "true",
+    "tree-positions": "true",
+    "content-native-length": "8971400",
+    "ecl": "true",
+    "hierarchical": "true",
+    "fhirVersion": "R5",
+    "content-native-md5hash": "70376e656ff14a8418dd18b38b565cf5",
+    "region-us": "true",
+    "label-clinical": "true",
+    "fhirId": "hl7fhir_R5",
+    "fhirCompositional": "false"
+  },
+  "roots": [
+    "root"
+  ],
+  "statistics": {
+    "parentsInactive": 0,
+    "parentsActive": 4240,
+    "treePositions": 4241,
+    "termsInactive": 0,
+    "childrenInactive": 0,
+    "relationships": 4240,
+    "concepts": 4241,
+    "terms": 5857,
+    "conceptsInactive": 11,
+    "termsActive": 5857,
+    "definitions": 4022,
+    "conceptsActive": 4230,
+    "childrenActive": 4240
+  }
+}
+

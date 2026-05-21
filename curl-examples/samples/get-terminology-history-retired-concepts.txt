@@ -1,7 +1,6627 @@
-{
-  "timestamp": "2026-05-20T23:26:36.548+00:00",
-  "local": false,
-  "status": 401,
-  "error": "Unauthorized"
-}
+[
+  {
+    "local": false,
+    "active": true,
+    "name": "Abnormal patient reaction",
+    "code": "102476007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Straining",
+    "code": "102548001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pyogenic bacterium",
+    "code": "103424003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Keratopathy medicamentosa",
+    "code": "104521000119108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient counseling by chaplain",
+    "code": "105394006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Outpatient counseling by chaplain",
+    "code": "105395007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Visit of patient by chaplain",
+    "code": "105396008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Routine visit of patient by chaplain",
+    "code": "105397004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Emergency visit of patient by chaplain",
+    "code": "105398009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Visit of patient by chaplain prior to surgery",
+    "code": "105399001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Visit of patient by chaplain in intensive care",
+    "code": "105400008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Visit of patient by chaplain in emergency room",
+    "code": "105401007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Visit of patient by chaplain during palliative care",
+    "code": "105402000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Visit of dying patient by chaplain",
+    "code": "105403005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Administration by chaplain of last rites to dying patient",
+    "code": "105404004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Referral of patient to parish chaplain for follow-up care",
+    "code": "105407006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "True yeast",
+    "code": "10541008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Abuses volatile solvents",
+    "code": "105549004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cardiovascular pressure AND/OR pulse finding",
+    "code": "106064001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of right knee caused by Streptococcus",
+    "code": "1073161000119109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of left knee caused by Streptococcus",
+    "code": "1073171000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Acquired hammer toe of right foot",
+    "code": "1075111000119105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Small intestine endoscopy",
+    "code": "107940005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Abnormally formed tooth",
+    "code": "1082371000119104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Closed fracture of proximal epiphysis of left femur",
+    "code": "10923601000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Gingival abscess",
+    "code": "109610001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Indication for modification of patient status",
+    "code": "109896009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Indication for modification of patient behavior status",
+    "code": "109897000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Indication for modification of patient cognitive status",
+    "code": "109898005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Indication for modification of patient emotional status",
+    "code": "109899002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Indication for modification of patient physical status",
+    "code": "109900007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Indication for modification of patient psychological status",
+    "code": "109901006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Refetoff syndrome",
+    "code": "111567006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Complication of inhalation therapy",
+    "code": "111753000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Keratodermia tylodes palmaris progressiva",
+    "code": "1119297005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Microsporum gypseum",
+    "code": "112404001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial dilation of female urethra",
+    "code": "11245005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pathological fracture of right tibia due to neoplasm",
+    "code": "11304841000119108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pathological fracture of left tibia due to neoplastic disease",
+    "code": "11304881000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pathological fracture of bone of right hand due to neoplastic disease",
+    "code": "11312321000119101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pathological fracture of left hand due to neoplastic disease",
+    "code": "11312361000119106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pathological fracture of right ulna due to neoplastic disease",
+    "code": "11312801000119104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pathological fracture of left ulna due to neoplasm",
+    "code": "11312841000119102"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pathological fracture of right radius due to neoplasm",
+    "code": "11312881000119107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pathological fracture of left radius due to neoplastic disease",
+    "code": "11312921000119100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bifidobacterium pseudolongum ss globosum",
+    "code": "113491008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bifidobacterium pseudolongum ss pseudolongum",
+    "code": "113492001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Lactobacillus parakefir",
+    "code": "113795003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pseudomonas pseudoalcaligenes ss pseudoalcaligenes",
+    "code": "113934008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Streptomyces coelicolor",
+    "code": "114002007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ineffective community coping",
+    "code": "1144524002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ready for enhanced community coping",
+    "code": "1144525001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Effective community coping",
+    "code": "1144526000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Poisoning caused by Digitalis",
+    "code": "1148730006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Etelcalcetide calcium",
+    "code": "1149563006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Past pregnancy history of complication of puerperium",
+    "code": "1156097001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Hereditary disease in family possibly affecting fetus",
+    "code": "11599001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Postoperative paralytic ileus",
+    "code": "1162567000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Long acting metabolite of methadone",
+    "code": "116728002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Insertion of catheter into esophagus, permanent tube type",
+    "code": "11675009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Desmethylparamethadione",
+    "code": "117154007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Assisted living facility patient",
+    "code": "11762561000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Structure of Brodmann area 22, superior temporal",
+    "code": "1179101007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Sleep finding",
+    "code": "118190003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Infestation by Neotrombicula",
+    "code": "11822007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacillus pumilus",
+    "code": "1187455002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Frostbite of finger of left hand",
+    "code": "11993691000119105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Excision from mesentery",
+    "code": "120176001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Augmented betamethasone dipropionate",
+    "code": "120619002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Frostbite of finger of right hand",
+    "code": "12105191000119100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Desmethylparamethadione measurement",
+    "code": "121525003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bilateral open-angle glaucoma",
+    "code": "12239301000119102"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial assessment of newborn",
+    "code": "1230238001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Symptomatic form of fragile X syndrome in female carrier",
+    "code": "1237344003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tendonitis of right hip",
+    "code": "12400001000004103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Deficiency of urate oxidase",
+    "code": "124193005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Deficiency of retinyl-palmitate esterase",
+    "code": "124423008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Deficiency of hydroxymethylglutaryl-CoA lyase",
+    "code": "124611007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Partner unable to care for subject",
+    "code": "1252664001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Primary carcinoma of ribs and/or sternum and/or clavicle",
+    "code": "1259543006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Epilepsy due to Rasmussen syndrome",
+    "code": "1260368003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Route of medication administration not appropriate for patient",
+    "code": "1264475006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Vasculitis of systemic vasculature",
+    "code": "1268294009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cacao",
+    "code": "1268856000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Open transcervical fracture of femur",
+    "code": "12746007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Suspected elder abuse",
+    "code": "1285090000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inverse Klippel TrÃ©naunay syndrome",
+    "code": "1285323003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Endoscopic retrograde cholangiopancreatography with insertion of nasobiliary drainage tube",
+    "code": "1287766009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Grafting procedure of heart",
+    "code": "129212008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chondrosarcoma grade 1",
+    "code": "1293032009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Structure of Brodmann area 20 of inferior temporal gyrus",
+    "code": "1295354001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Plateau iris of left eye",
+    "code": "1296744006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Plateau iris of right eye",
+    "code": "1296745007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Plateau iris of bilateral eyes",
+    "code": "1296746008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of nasal sinus surgery",
+    "code": "129851000119108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cellulitis of nasal mucous membrane",
+    "code": "130021000119100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Insertion of drainage tube into anterior chamber of left eye",
+    "code": "1304238007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Insertion of drainage tube into anterior chamber of right eye",
+    "code": "1304239004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bilateral insertion of drainage tube into anterior chambers",
+    "code": "1304241003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Oculomotor nerve accessory autonomic nucleus",
+    "code": "13312002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cilastatin (as cilastatin sodium) 500 mg and imipenem 500 mg powder for solution for infusion and/or injection vial",
+    "code": "1331956004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Glaucoma due to plateau iris",
+    "code": "1336042003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of joint of wrist region due to and following immunization",
+    "code": "1343679005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of knee joint due to and following immunization",
+    "code": "1343680008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Deep vein thrombosis of leg related to air travel",
+    "code": "134399007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Autosomal recessive combined immunodeficiency with multiple intestinal atresias",
+    "code": "1351644009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Protein secretory trypsin inhibitor",
+    "code": "13787003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Complication of ultrasound therapy",
+    "code": "1395008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ampulla coli",
+    "code": "14274002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Lysinibacillus manganicus",
+    "code": "14431000146108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bilateral primary open angle glaucoma",
+    "code": "15633281000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Excess skin of bilateral eyelids",
+    "code": "15635251000119106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Congenital absence of entire right hand",
+    "code": "15669441000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tendinitis of finger of left hand",
+    "code": "15676281000119108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tendonitis of finger of right hand",
+    "code": "15676321000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Non-traumatic rupture of tendon of left foot",
+    "code": "15702921000119101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Non-traumatic rupture of tendon of right foot",
+    "code": "15703241000119105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Narrow-angle glaucoma of right eye",
+    "code": "15736681000119100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Selective estrogen receptor modulator given",
+    "code": "15759031000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Intersexuality",
+    "code": "15867007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Congenital absence of left external ear",
+    "code": "15983111000119107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Congenital absence of right external ear",
+    "code": "15983191000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bilateral glaucoma of eyes due to plateau iris",
+    "code": "15995551000119104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Glaucoma of left eye due to plateau iris",
+    "code": "15995591000119109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Glaucoma of right eye due to plateau iris",
+    "code": "15995631000119109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Infection of nail of finger of right hand",
+    "code": "16003031000119105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Infection of fingernail of left hand",
+    "code": "16003111000119101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of right knee joint due to and following immunization",
+    "code": "16050111000119101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of bilateral knee joints due to and following immunization",
+    "code": "16050391000119107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of joint of bilateral wrist regions due to and following immunization",
+    "code": "16050471000119104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of joint of right wrist region due to and following immunization",
+    "code": "16050591000119104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of intervertebral joint due to and following immunization",
+    "code": "16050831000119100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of joint of left wrist region due to and following immunization",
+    "code": "16050951000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis of left knee joint due to and following immunization",
+    "code": "16051111000119106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Spouse unable to care for patient",
+    "code": "160748000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Multiple liveborn in hospital by vaginal delivery",
+    "code": "16089691000119102"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Virgo intacta",
+    "code": "161815000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Dropping sensation- pelvic floor",
+    "code": "161820000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Meningococcus B vaccination given",
+    "code": "16300571000119105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Metabolic function tested",
+    "code": "165103008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Structure of transverse peduncular tract nucleus",
+    "code": "1655000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Urine: dark/concentrated",
+    "code": "167232003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Thrombosis of left peroneal vein",
+    "code": "16730001000004104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cerebrospinal fluid: protein - increased +",
+    "code": "167734003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cerebrospinal fluid: protein - increased ++",
+    "code": "167735002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Eye swab sent for C/S",
+    "code": "168286009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Eye swab for virology",
+    "code": "168287000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bronchography requested",
+    "code": "168806001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Colostomy enema",
+    "code": "168843004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Sodium-n-methyl dithiocarbamate",
+    "code": "16927001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Virgo intacta - contraception unnecessary",
+    "code": "169446008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Private home delivery booking",
+    "code": "169624005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chronic disease initial assessment",
+    "code": "170557005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chronic disease - follow-up assessment",
+    "code": "170558000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chronic disease - uncooperative patient",
+    "code": "170562006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial cardiac assessment",
+    "code": "170571002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up cardiac assessment",
+    "code": "170572009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial respiratory assessment",
+    "code": "170608002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up respiratory assessment",
+    "code": "170609005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial gastrointestinal tract assessment",
+    "code": "170669007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up gastrointestinal tract assessment",
+    "code": "170670008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial psychiatric assessment",
+    "code": "170679009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up psychiatric assessment",
+    "code": "170680007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial neurological assessment",
+    "code": "170692007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up neurological assessment",
+    "code": "170693002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial epilepsy assessment",
+    "code": "170703000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up epilepsy assessment",
+    "code": "170704006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial ophthalmological assessment",
+    "code": "170719007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up ophthalmological assessment",
+    "code": "170720001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial gout assessment",
+    "code": "170731009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up gout assessment",
+    "code": "170732002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial diabetic assessment",
+    "code": "170743005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up diabetic assessment",
+    "code": "170744004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Diabetic - cooperative patient",
+    "code": "170769004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Diabetic-uncooperative patient",
+    "code": "170770003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial thyroid assessment",
+    "code": "170781000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up thyroid assessment",
+    "code": "170782007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial obesity assessment",
+    "code": "170794003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up obesity assessment",
+    "code": "170795002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial endocrine assessment",
+    "code": "170810003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up endocrine assessment",
+    "code": "170811004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "B12 deficiency initial assessment",
+    "code": "170819002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "B12 deficiency follow-up assessment",
+    "code": "170820008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Blood disorder - initial assessment",
+    "code": "170829009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Blood disorder - follow-up assessment",
+    "code": "170830004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Allergic disorder initial assessment",
+    "code": "170837001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Allergic disorder follow-up assessment",
+    "code": "170838006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Rheumatology initial assessment",
+    "code": "170846007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Rheumatology follow-up assessment",
+    "code": "170847003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial skin assessment",
+    "code": "170857002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up skin assessment",
+    "code": "170858007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Gynecological disorder: initial assessment",
+    "code": "170866003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Gynecological follow-up assessment",
+    "code": "170867007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Urinary: initial assessment",
+    "code": "170875001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up urinary assessment",
+    "code": "170876000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "ENT: initial assessment",
+    "code": "170888003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "ENT: follow-up assessment",
+    "code": "170889006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial ostomy assessment",
+    "code": "170899001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up ostomy assessment",
+    "code": "170900006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ostomy patient problem",
+    "code": "170901005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial risk drug assessment",
+    "code": "170907009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up risk drug assessment",
+    "code": "170908004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial warfarin assessment",
+    "code": "170915007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up warfarin assessment",
+    "code": "170916008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Repeat prescription - initial assessment",
+    "code": "170923009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Repeat prescription - follow-up assessment",
+    "code": "170924003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Menopause initial assessment",
+    "code": "170949004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Menopause follow-up assessment",
+    "code": "170950004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Influenza immunization advised at home",
+    "code": "171282003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "New patient screening requested",
+    "code": "171325001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "New patient screening - no abnormality detected",
+    "code": "171327009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "New patient screening - problem identified",
+    "code": "171328004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Drainage of paravesical abscess",
+    "code": "176388000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Thigh reduction",
+    "code": "177256000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Excision of skin and soft tissue of hand",
+    "code": "177259007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Excision of base of skull in posterior cranial fossa",
+    "code": "178389001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Primary open reduction of fracture and internal fixation with tension band wiring",
+    "code": "179034003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Replantation of whole arm",
+    "code": "179988005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on numerous drugs",
+    "code": "182848008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on self-medication",
+    "code": "182881009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient requests alternative treatment",
+    "code": "182890002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient misunderstood treatment instructions",
+    "code": "182891003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up in outpatient clinic",
+    "code": "183654001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay longer than 12 hours",
+    "code": "183798007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 1 day",
+    "code": "183799004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 2 days",
+    "code": "183800000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 3 days",
+    "code": "183801001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 4 days",
+    "code": "183802008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 5 days",
+    "code": "183803003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 6 days",
+    "code": "183804009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 7 days",
+    "code": "183805005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 8 days",
+    "code": "183806006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 9 days",
+    "code": "183807002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 10 days",
+    "code": "183808007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 11 days",
+    "code": "183809004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 12 days",
+    "code": "183810009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 13 days",
+    "code": "183811008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inpatient stay 14 days",
+    "code": "183812001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registration-form used",
+    "code": "184048005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient not registered",
+    "code": "184062003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient signed registration form",
+    "code": "184063008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient re-registered",
+    "code": "184073005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient may not register",
+    "code": "184076002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient has moved away",
+    "code": "184081006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient has gone abroad",
+    "code": "184082004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient away at school",
+    "code": "184088000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient away at college or university",
+    "code": "184089008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient works away",
+    "code": "184090004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registration data unknown",
+    "code": "184109007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient forename unknown",
+    "code": "184110002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient surname unknown",
+    "code": "184111003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient address unknown",
+    "code": "184112005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient title unknown",
+    "code": "184113000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient DOB unknown",
+    "code": "184114006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient sex unknown",
+    "code": "184115007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient marital status unknown",
+    "code": "184116008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient post-code unknown",
+    "code": "184117004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient telephone number unknown",
+    "code": "184118009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient occupation unknown",
+    "code": "184119001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient distance to surgery unknown",
+    "code": "184121006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient hospital number unknown",
+    "code": "184122004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registration - data queries",
+    "code": "184124003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if first name of patient correct",
+    "code": "184125002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if last name of patient correct",
+    "code": "184126001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if patient address correct",
+    "code": "184127005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if patient title correct",
+    "code": "184128000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if patient date of birth correct",
+    "code": "184129008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if patient sex correct",
+    "code": "184130003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if patient marital status correct",
+    "code": "184131004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if patient postal code correct",
+    "code": "184132006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if patient telephone number correct",
+    "code": "184133001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if patient occupation correct",
+    "code": "184134007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if patient hospital number correct",
+    "code": "184137000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "New patient questionnaire completed",
+    "code": "184147002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Registered in deprived area",
+    "code": "184165003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Registered in deprived area - high",
+    "code": "184166002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Registered in deprived area - medium",
+    "code": "184167006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Registered in deprived area - low",
+    "code": "184168001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient deregistered by GP",
+    "code": "184172002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient told by GP deregistered",
+    "code": "184173007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "GP responsibility to patient stopped",
+    "code": "184176004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient says leaving list",
+    "code": "184179006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Asked to sign med card - done",
+    "code": "184180009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Hepaticostomy with removal of calculus",
+    "code": "184687006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Appointment canceled by patient",
+    "code": "185332005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient \"re-called\"-prevention",
+    "code": "185380008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Asked to come in - investigation result",
+    "code": "185383005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Asked to come in - assessment of progress",
+    "code": "185384004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Asked to come in - on drug trial",
+    "code": "185385003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Asked to come in - research",
+    "code": "185386002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient never seen",
+    "code": "185392008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient seen only once",
+    "code": "185393003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient not seen for more than five years",
+    "code": "185394009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient not seen for more than one year",
+    "code": "185395005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient comes yearly",
+    "code": "185396006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient comes 6 monthly",
+    "code": "185397002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient comes 3 monthly",
+    "code": "185398007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient comes 2 monthly",
+    "code": "185399004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient comes monthly",
+    "code": "185400006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient comes more than once a month",
+    "code": "185401005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient comes more than once a week",
+    "code": "185402003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Home visit canceled by patient",
+    "code": "185472002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Breast screening abnormal - told patient",
+    "code": "185710003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "New patient screening default",
+    "code": "185891006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "New patient screening deleted",
+    "code": "185897005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient entered into trial",
+    "code": "185923000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient withdrawn from trial",
+    "code": "185924006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient in local study",
+    "code": "185939007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient in asthma study",
+    "code": "185940009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient awaiting domiciliary",
+    "code": "185968008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient awaiting outpatient department appointment",
+    "code": "185969000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient awaiting medical adm",
+    "code": "185970004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient awaiting surgical adm",
+    "code": "185971000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient awaiting investigation",
+    "code": "185973002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Acute hepatitis B with delta-agent (coinfection) without hepatic coma",
+    "code": "186626002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Malignant neoplasm of upper lip, lipstick area",
+    "code": "187601000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Malignant neoplasm of ribs and/or sternum and/or clavicle",
+    "code": "187920001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Malignant neoplasm of cerebrum (excluding lobes and ventricles)",
+    "code": "188280007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Metastatic malignant neoplasm to skin of shoulder and arm",
+    "code": "188458007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Diencephalic syndrome secondary to tumor",
+    "code": "190492009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tyrosinemia",
+    "code": "190694001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Thrombocytopenia due to extracorporeal circulation of blood",
+    "code": "191323001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Familial methemoglobinemia",
+    "code": "191388008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Complication of implant",
+    "code": "19220005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Post-immunization encephalitis",
+    "code": "192704009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Post paratyphoid vaccination encephalitis",
+    "code": "192707002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Congenital cerebral cyst",
+    "code": "19276002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Thrombosis transverse sinus",
+    "code": "192761004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Myoclonic encephalopathy",
+    "code": "192845009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Legal blindness USA",
+    "code": "193731001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Operative endoscopy of biliary tract",
+    "code": "194091003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Varicose veins of the leg with rupture",
+    "code": "195448005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chronic atrophic rhinitis",
+    "code": "195769008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Upper respiratory inflammation caused by chemical fumes",
+    "code": "196023007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Sialoangiitis",
+    "code": "196487003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Regional enteritis of the jejunum",
+    "code": "196976000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Nephrotic syndrome associated with another disorder",
+    "code": "197603000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Membranous pregnancy",
+    "code": "198624007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fetus with radiation damage",
+    "code": "199553006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Carbuncle of leg (excluding foot)",
+    "code": "200594006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Exuberant cicatrix",
+    "code": "201308009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthropathy associated with dermatological disorder",
+    "code": "201732000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthropathy associated with respiratory disorder",
+    "code": "201733005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fibrositis arm",
+    "code": "203105008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Acquired unequal leg length",
+    "code": "203601000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Single congenital cerebral cyst",
+    "code": "204067005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Multiple congenital cerebral cysts",
+    "code": "204068000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Congenital ridge ear",
+    "code": "204258003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Birth dislocation of the shoulder",
+    "code": "206216003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Whale",
+    "code": "20689007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Goodal-Power operation on vagina",
+    "code": "20705006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Candida stellatoidea",
+    "code": "20849004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Closed fracture proximal femur, transcervical",
+    "code": "208521006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire transcervical section of neck of femur",
+    "code": "208765001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Digital blood vessel injury",
+    "code": "210848009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Closed injury, digital artery",
+    "code": "210849001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Open injury, digital artery",
+    "code": "210850001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Closed injury of digital vein",
+    "code": "210851002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Open injury, digital vein",
+    "code": "210852009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Closed injury, digital vessel, multiple",
+    "code": "210853004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Open injury, digital vessel, multiple",
+    "code": "210854005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of face, without major open wound",
+    "code": "211015001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of neck, without major open wound",
+    "code": "211016000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of scalp, without major open wound",
+    "code": "211017009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of head, without major open wound, infected",
+    "code": "211019007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of face, without major open wound, infected",
+    "code": "211020001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of neck, without major open wound, infected",
+    "code": "211021002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of scalp, without major open wound, infected",
+    "code": "211022009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of interscapular region, without major open wound",
+    "code": "211122007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of chest wall, without major open wound",
+    "code": "211123002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of breast, without major open wound",
+    "code": "211124008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of abdominal wall, without major open wound",
+    "code": "211125009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of back, without major open wound",
+    "code": "211126005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of buttock, without major open wound",
+    "code": "211127001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of anus, without major open wound",
+    "code": "211128006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of flank, without major open wound",
+    "code": "211129003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of groin, without major open wound",
+    "code": "211130008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of perineum, without major open wound",
+    "code": "211131007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of penis, without major open wound",
+    "code": "211132000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of vulva, without major open wound",
+    "code": "211134004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of vagina, without major open wound",
+    "code": "211135003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of trunk without major open wound, infected",
+    "code": "211137006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of interscapular region without major open wound, infected",
+    "code": "211138001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of chest wall without major open wound, infected",
+    "code": "211139009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of breast without major open wound, infected",
+    "code": "211140006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of abdominal wall without major open wound, infected",
+    "code": "211141005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of back without major open wound, infected",
+    "code": "211142003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of buttock without major open wound, infected",
+    "code": "211143008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of flank without major open wound, infected",
+    "code": "211145001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of groin without major open wound, infected",
+    "code": "211146000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of perineum without major open wound, infected",
+    "code": "211147009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of penis without major open wound, infected",
+    "code": "211148004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of vulva without major open wound, infected",
+    "code": "211150007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of vagina without major open wound, infected",
+    "code": "211151006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of shoulder, without major open wound",
+    "code": "211224001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of scapular region, without major open wound",
+    "code": "211225000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of axilla, without major open wound",
+    "code": "211226004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of upper arm, without major open wound",
+    "code": "211227008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of shoulder and upper arm, without major wound, infected",
+    "code": "211229006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of shoulder, without major open wound, infected",
+    "code": "211230001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of scapular region, without major open wound, infected",
+    "code": "211231002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of axilla, without major open wound, infected",
+    "code": "211232009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of upper arm, without major open wound, infected",
+    "code": "211233004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of elbow, without major open wound",
+    "code": "211279009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of forearm, without major open wound",
+    "code": "211280007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of wrist, without major open wound",
+    "code": "211281006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of lower arm, without major open wound, infected",
+    "code": "211285002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of elbow, without major open wound, infected",
+    "code": "211286001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of wrist, without major open wound, infected",
+    "code": "211288000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of hand, without major open wound, infected",
+    "code": "211312005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of finger, without major open wound, infected",
+    "code": "211325002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of hip, without major open wound",
+    "code": "211368001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of thigh, without major open wound",
+    "code": "211369009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of knee, without major open wound",
+    "code": "211370005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of lower leg, without major open wound",
+    "code": "211371009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of lower limb, without major open wound, infected",
+    "code": "211375000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of hip, without major open wound, infected",
+    "code": "211376004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of thigh, without major open wound, infected",
+    "code": "211377008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of knee, without major open wound, infected",
+    "code": "211379006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of lower leg, without major open wound, infected",
+    "code": "211380009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of ankle, without major open wound, infected",
+    "code": "211381008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of foot, without major open wound",
+    "code": "211426002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of toe, without major open wound",
+    "code": "211427006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of foot, without major open wound, infected",
+    "code": "211432007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of toe, without major open wound, infected",
+    "code": "211433002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cardiac arrest as a complication of care",
+    "code": "213213007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cardiorespiratory failure as a complication of care",
+    "code": "213215000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Phlebitis as a complication of care",
+    "code": "213218003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Hepatic failure as a complication of care",
+    "code": "213230009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Hepatorenal syndrome as a complication of care",
+    "code": "213231008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Oliguria as a complication of care",
+    "code": "213238002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Anuria as a complication of care",
+    "code": "213239005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Air embolism as a complication of medical care",
+    "code": "213304008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tinea profunda",
+    "code": "214600002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Accidental poisoning by disinfectant",
+    "code": "216661004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Failure in dose in insulin-shock therapy",
+    "code": "216962009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Shock therapy as the cause of abnormal reaction of patient, or of later complication, without mention of misadventure at the time of procedure",
+    "code": "217063006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Electroshock therapy as the cause of abnormal reaction of patient, or of later complication, without mention of misadventure at the time of procedure",
+    "code": "217064000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Adverse reaction to paratyphoid vaccine",
+    "code": "219079000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Hereditary neuraxial edema",
+    "code": "22126005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Postpartum state, 8 weeks",
+    "code": "22178008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Lives with friends",
+    "code": "224131009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Relatives unable to care for patient",
+    "code": "224483009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "First postoperative examination and eye dressing",
+    "code": "225685001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cerebral hydatid cyst",
+    "code": "230214005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Benign non-familial neonatal convulsions",
+    "code": "230411000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cryptogenic West syndrome",
+    "code": "230416005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Symptomatic West syndrome",
+    "code": "230417001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cryptogenic Lennox-Gastaut syndrome",
+    "code": "230419003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Symptomatic Lennox-Gastaut syndrome",
+    "code": "230420009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cerebrovascular and spinal vascular disorders",
+    "code": "230689003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Isolated angiitis of central nervous system",
+    "code": "230733004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Granulomatous angiitis of central nervous system",
+    "code": "230734005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Creation of external subdural drain",
+    "code": "230819009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Revision of external subdural drain",
+    "code": "230823001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Renewal of external subdural drain",
+    "code": "230827000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Destruction of cranial nerve or ganglion",
+    "code": "230951006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Neurostimulation procedures of cranial nerve or ganglion",
+    "code": "231116009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Radiofrequency destruction of nerves and ganglia",
+    "code": "231396000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Plateau iris",
+    "code": "232080006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fractured nasal septum",
+    "code": "232375005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Reduction of nasal turbinate",
+    "code": "232482008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Reduction of Reinke's edema",
+    "code": "232569002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Heart failure as a complication of care",
+    "code": "233924009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Allogeneic imperfect T-cell depleted allogeneic bone marrow transplant",
+    "code": "234333005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Abnormal cation transport syndrome",
+    "code": "234412000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Hemolytic erythrophagocytic syndrome",
+    "code": "234436001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Vascormone",
+    "code": "2346005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Operative choledochoscopy",
+    "code": "235550002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Endoscopic operation on ureteric orifice",
+    "code": "236159000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Obstetric pelvic ligament damage",
+    "code": "237327008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Obstetric pelvic joint damage",
+    "code": "237328003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fibrinolysis - postpartum",
+    "code": "237336007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Malignant hypertension complicating AND/OR reason for care during puerperium",
+    "code": "23786008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Aromatic amino acid decarboxylase deficiency",
+    "code": "237922009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chronic folliculitis of legs",
+    "code": "238394005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Mixed arteriovenous leg ulcer",
+    "code": "238792006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Degos-Touraine syndrome",
+    "code": "238838004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Drug-induced toxic pustuloderma",
+    "code": "238996003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Schoepf-Schulz-Passage syndrome",
+    "code": "239018005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Post-immunization arthritis",
+    "code": "239789002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chronic hypertension complicating AND/OR reason for care during puerperium",
+    "code": "24042004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Echocardiography for determining posterior left ventricular wall thickness",
+    "code": "24058001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Distal loop enema",
+    "code": "241166001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "US scan of joints of foot",
+    "code": "241506006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Operative endoscopy of rectum",
+    "code": "241674004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Disinfectant causing toxic effect",
+    "code": "241849000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient not on medication",
+    "code": "242571000000102"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Damage to pelvic joints AND/OR ligaments during delivery",
+    "code": "24258008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Reduction of batwing arms",
+    "code": "24298005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Retinyl-palmitate esterase",
+    "code": "24307008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pasteurella lymphangitidis",
+    "code": "243319001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Rhodotorula pilimanae",
+    "code": "243470006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cardiac catheter without angiogram",
+    "code": "243782003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "New patient screening status",
+    "code": "243882008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Relative afferent pupil defect",
+    "code": "247015002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pyogenic bacterial arthritis",
+    "code": "24761000119107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Complexion",
+    "code": "248210003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Failure of orgasm",
+    "code": "248790001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Integrity of hymen",
+    "code": "248850008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "A sore at urethral meatus",
+    "code": "249304005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Frequency of bowel action",
+    "code": "249521002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Monoparesis - arm",
+    "code": "249944006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Rh negative Du positive",
+    "code": "250376006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Intravenous feeding of patient",
+    "code": "25156005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "False hermaphrodite",
+    "code": "253857001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Congenital leg bone bowing",
+    "code": "253947001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Barbiturate analog",
+    "code": "25401000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Benign tumor of head and neck",
+    "code": "255057000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Malignant tumor of esophagus, stomach and duodenum",
+    "code": "255078002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Auditory canaloplasty",
+    "code": "255098007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Movement",
+    "code": "255324009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fiberlight anesthetic laryngoscope",
+    "code": "257228005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Otoplasty of auditory canal or meatus",
+    "code": "257627006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Alpha-1-antitrypsin isoform null",
+    "code": "259592005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Classical",
+    "code": "260997001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arterial line",
+    "code": "261241001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Eltor",
+    "code": "261780008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Preston",
+    "code": "262070002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Acute inflammatory demyelinating polyneuropathy",
+    "code": "26261000119109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Irritant",
+    "code": "263789000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Left sided atrium",
+    "code": "264069002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Right sided atrium",
+    "code": "264181001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Franklinic taste",
+    "code": "26440003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Insertion of drainage tube into anterior chamber",
+    "code": "265291005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Nephrotic syndrome with minimal change glomerulonephritis",
+    "code": "266549004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Trauma to perineum and/or vulva during delivery",
+    "code": "267268007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pelvic joint/ligament damage",
+    "code": "267348004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Stromal pigmentation",
+    "code": "267638009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Influenza immunization advised in surgery",
+    "code": "268561003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of scrotum and testis, without major open wound",
+    "code": "269198003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of scrotum and testis without major open wound, infected",
+    "code": "269199006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Splinter of foot and toe, without major wound, infected",
+    "code": "269208002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cardiac insufficiency as a complication of care",
+    "code": "269299003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Renal failure as a complication of care",
+    "code": "269301005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Eye swab taken",
+    "code": "269941009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered - FP4",
+    "code": "270054009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered - FP4/4B",
+    "code": "270055005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered - FP1",
+    "code": "270056006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered - FP58",
+    "code": "270057002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered - FP19",
+    "code": "270058007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered - FP32",
+    "code": "270059004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered - FP106",
+    "code": "270060009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "FP13 - ex HM forces registrat",
+    "code": "270061008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered GMS1",
+    "code": "270062001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered by FPC",
+    "code": "270071005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "FPC told patient deregistered",
+    "code": "270074002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "FPC acknowledge patient deregistration",
+    "code": "270075001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient in heart disease study",
+    "code": "270455004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on waiting list",
+    "code": "270459005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient reg. form sent to HB",
+    "code": "270564006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Benign neoplasm of ribs and/or sternum and/or clavicle",
+    "code": "271475004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered - GPR",
+    "code": "271555006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient position for tracheal intubation",
+    "code": "272584004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient position with extension of head",
+    "code": "272585003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient position with flexion of neck",
+    "code": "272586002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Structure of layer of uterine wall",
+    "code": "272666005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Mortality prediction model",
+    "code": "273630004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Standardized assessment of personality",
+    "code": "273835007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthritis/arthrosis",
+    "code": "274135002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Operative endoscopy of ileum",
+    "code": "2743004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Operative enteroscopy",
+    "code": "274382000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Howarth's operation",
+    "code": "274968008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Alcoholic offspring",
+    "code": "275114006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arm length inequality",
+    "code": "275355002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Malignant tumor of lipstick area of lip",
+    "code": "275399006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient awaiting procedure",
+    "code": "275585008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient in heart study",
+    "code": "275631003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered - FP13",
+    "code": "275652006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient defaulted from follow-up",
+    "code": "275694009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Varicose veins of the leg with eczema",
+    "code": "275700003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Conjunctival swab taken",
+    "code": "275892006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "H/O: procidentia",
+    "code": "275907005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Influenza immunization advised",
+    "code": "275983007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "No caregiver",
+    "code": "276039008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Looks after someone",
+    "code": "276040005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Biogroup",
+    "code": "277347005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Glaucoma associated with tumors AND/OR cysts",
+    "code": "27735002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "TUR syndrome",
+    "code": "277365009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Crandall's syndrome",
+    "code": "278098005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Mortality prediction model score",
+    "code": "278303002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unable to eat with denture",
+    "code": "278622002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unable to chew with denture",
+    "code": "278623007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unable to bite with denture",
+    "code": "278624001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unable to wear maxillofacial prosthesis",
+    "code": "278625000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unable to wear denture",
+    "code": "278626004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unable to eat with orthodontic appliance",
+    "code": "278643001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unable to chew with orthodontic appliance",
+    "code": "278644007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unable to wear orthodontic appliance",
+    "code": "278645008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tumor of nasopharyngeal floor",
+    "code": "280356005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "West syndrome",
+    "code": "28055006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "No patient sex given",
+    "code": "281335003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "No patient name given",
+    "code": "281336002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Abrasion of pelvic region",
+    "code": "283060001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Butter yaws",
+    "code": "28343007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Exploration of oral alveolus",
+    "code": "284072004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ability to sit on toilet",
+    "code": "284937000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Able to sit on toilet",
+    "code": "284938005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Unable to sit on toilet",
+    "code": "284939002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Does sit on toilet",
+    "code": "284940000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Does not sit on toilet",
+    "code": "284941001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Difficulty sitting on toilet",
+    "code": "284942008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Hospital environment",
+    "code": "285201006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Injury of digital vein",
+    "code": "285759003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Infection of cardiac graft",
+    "code": "285781000119100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Male prosthetic urinary bladder outlet collar procedure",
+    "code": "286612005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Female prosthetic urinary bladder outlet collar procedure",
+    "code": "286868004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Insect bite to arm - nonvenomous",
+    "code": "287112003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Insect bite to leg - nonvenomous",
+    "code": "287118004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Disarticulation at wrist",
+    "code": "287647007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Operation abandoned before onset",
+    "code": "288120003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire alveolus dentalis",
+    "code": "288323008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Opioid-induced mood disorder due to opioid abuse",
+    "code": "288851000119106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Opioid-induced mood disorder due to opioid dependence",
+    "code": "288861000119108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Finding of duration of menstrual period",
+    "code": "289893003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Surgical reduction",
+    "code": "289928003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Methadone analog poisoning",
+    "code": "290157008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Trichophyton ajelloi var. ajelloi",
+    "code": "29101000087101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Acute nontraumatic subdural hemorrhage",
+    "code": "291581000119109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entrapment neuropathy of left genitofemoral nerve",
+    "code": "292001000119101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Methadone analog adverse reaction",
+    "code": "292048006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Adult victim of non-domestic physical abuse",
+    "code": "29221000119106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Operative endoscopy of small intestine",
+    "code": "29224002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Disinfectants and cleansers adverse reaction",
+    "code": "292863008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Amidine disinfectant adverse reaction",
+    "code": "292887005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Allergy to methadone analog",
+    "code": "293590004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of domestic physical abuse of adult",
+    "code": "293611000119101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Adenocarcinoma in villous adenoma",
+    "code": "29431000119108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Methadone analog overdose",
+    "code": "295148000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bottle-nosed whale",
+    "code": "29645003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Flap laceration of leg",
+    "code": "298056000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Appendiceal colic",
+    "code": "29874009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Decerebrate rigidity",
+    "code": "30155000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "On treatment for hypertension",
+    "code": "302192008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cystoscopic insertion of indwelling catheter of ureter",
+    "code": "302362005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Anterior chamber drainage tube",
+    "code": "303276004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Caregiver aware of patient's feelings about dying",
+    "code": "304244004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Shoulder joint cavity",
+    "code": "304999001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Periarticular bone structure of shoulder joint",
+    "code": "305015000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Extended left hemihepatectomy",
+    "code": "307615003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Histiocytic medullary reticulosis",
+    "code": "307650006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registration data status",
+    "code": "307825005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient registered",
+    "code": "307927003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Syntocinon induction of labor",
+    "code": "308037008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient deregistration status",
+    "code": "308641006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient asked to attend",
+    "code": "308722001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pseudomonas pseudoalcaligenes",
+    "code": "30955004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow-up orthopedic assessment",
+    "code": "310249008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Immunization advised",
+    "code": "310373003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Primary open reduction of fracture of patella and fixation with tension band wiring",
+    "code": "310865004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Gasoline fumes",
+    "code": "311435008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Disinfectant",
+    "code": "311942001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Uses intrauterine contraception",
+    "code": "312079003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bone structure of rib, sternum and/or clavicle",
+    "code": "312563005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bone structure of clavicle and/or scapula and/or humerus",
+    "code": "312776002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of abuse",
+    "code": "313214000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of physical abuse",
+    "code": "313215004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of sexual abuse",
+    "code": "313216003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of emotional abuse",
+    "code": "313217007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Feminizing syndrome of adrenal origin",
+    "code": "31337009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "No cardiac failure",
+    "code": "313389004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Presence of interpreter",
+    "code": "314430004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient given choice of treatment",
+    "code": "314846003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient has private medical insurance",
+    "code": "314847007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Borderline blood pressure",
+    "code": "314956000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial patient assessment",
+    "code": "315639002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacillus cellulosilyticus",
+    "code": "3171000146103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacillus chagannorensis",
+    "code": "3181000146101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacillus mannanilyticus",
+    "code": "3221000146105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Endoscopic catheterization of pancreatic duct and bile duct systems",
+    "code": "326919008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Primary spontaneous pneumothorax",
+    "code": "328561000119107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Secondary spontaneous pneumothorax",
+    "code": "328571000119101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Floppy infant syndrome",
+    "code": "33010005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tendinitis of elbow or forearm",
+    "code": "331000119106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ectopic beats",
+    "code": "33413000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire squamous suture",
+    "code": "334174000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Catheterization for bronchography",
+    "code": "33501008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ulcer of cornea of right eye",
+    "code": "335591000119108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Dolphin",
+    "code": "33612001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Non-adherent dressing",
+    "code": "336167007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ulcer of cornea of left eye",
+    "code": "341201000119100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Miscarriage with complication",
+    "code": "34614007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ulcer of cornea of bilateral eyes",
+    "code": "346451000119107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Prophylactic chemotherapy given",
+    "code": "34651000119104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Methadone analog-containing product",
+    "code": "350294001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ligation, division and complete stripping of long saphenous veins",
+    "code": "35276003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Benign essential hypertension complicating AND/OR reason for care during puerperium",
+    "code": "35303009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Left conductive hearing loss",
+    "code": "3541000119107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Porpoise",
+    "code": "35657007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Echocardiography for determining ventricular contraction",
+    "code": "35757004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Urban operation, extended radical mastectomy",
+    "code": "359731002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "External ear and external auditory canal operations",
+    "code": "359739000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "External ear and external auditory canal procedure",
+    "code": "359741004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tuffier operation for vaginal hysterectomy",
+    "code": "359974005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Mesonephric cyst",
+    "code": "360447009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Olivary nucleus structure",
+    "code": "360476007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Reduction of ciliary body",
+    "code": "3605001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Deficiency of pectin methylesterase",
+    "code": "360642008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Deficiency of pectin methoxylase",
+    "code": "360664004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Deficiency of long-chain fatty-acyl-CoA hydrolase",
+    "code": "360745000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Deficiency of lipophosphodiesterase II",
+    "code": "360800009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Deficiency of lecithinase D",
+    "code": "360804000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Deficiency of inosinase",
+    "code": "360866000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Sarcoid arthropathy",
+    "code": "361197009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Spasmodic dysmenorrhea",
+    "code": "361280008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire basal ganglia and capsules",
+    "code": "362359001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire spinal cord, roots and ganglia",
+    "code": "362426000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Mucocele of bronchus",
+    "code": "36363000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "General appearance of patient",
+    "code": "363674000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Duration of menstrual period",
+    "code": "364311000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Component of Apgar score",
+    "code": "364592005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fresh water dolphin",
+    "code": "36515004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Finding related to ability to sit on toilet",
+    "code": "365210009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Venous measurement - finding",
+    "code": "366159008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ortolani's test finding",
+    "code": "366582000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Structure of transcervical section of neck of femur",
+    "code": "367584006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire transverse peduncular tract nucleus",
+    "code": "369150006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Diffusely infiltrative (linitis plastica) tumor configuration",
+    "code": "369748008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tumor invasion into muscle layer",
+    "code": "370061007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ultrasound scan - multiple fetus",
+    "code": "370386005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Forced feeding of patient",
+    "code": "37041007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Confirming patient identity before operative/invasive procedure",
+    "code": "370786008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Congenital leg length discrepancy",
+    "code": "371080001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Reduction of buttocks",
+    "code": "37158000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on intra-aortic balloon pump assist",
+    "code": "371818002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on circulatory assist",
+    "code": "371819005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient ventilated",
+    "code": "371820004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on oxygen",
+    "code": "371825009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient identification",
+    "code": "372039005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Confirming patient identity prior to procedure",
+    "code": "372040007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Primary malignant neoplasm of ribs and/or sternum and/or clavicle",
+    "code": "372107001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Carcinoma of ribs and/or sternum and/or clavicle",
+    "code": "372121004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Carbazepine antiepileptic",
+    "code": "372619005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Device applied to patient",
+    "code": "373061006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Disinfectants and cleansers",
+    "code": "373222005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Topical anesthetic",
+    "code": "373520001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Basal anesthetic",
+    "code": "373745000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire Brodmann area 20",
+    "code": "384775007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire Brodmann area 22",
+    "code": "384777004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Substance use prevention",
+    "code": "386448003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Endoscopic retrograde cholangiopancreatography",
+    "code": "386718000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Prophyllin",
+    "code": "387060001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Schistosoma chestermani",
+    "code": "3871007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Digitalis",
+    "code": "387521006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Peritoneal lavage, initial",
+    "code": "387716006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Partial excision",
+    "code": "38829003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Congenital dystrophia brevicollis",
+    "code": "388981000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient breast aware",
+    "code": "390987000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cardiac markers",
+    "code": "391485008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Asthma follow-up",
+    "code": "394701000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chronic obstructive pulmonary disease follow-up",
+    "code": "394702007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Values (community)",
+    "code": "394839000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unhappy with medication regime",
+    "code": "395023004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Guyon amputation",
+    "code": "397219003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient position for regional block",
+    "code": "397779007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient in supine position with hip support",
+    "code": "397888006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Infantile paralysis",
+    "code": "397928009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient in head down position",
+    "code": "398043006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient in head up position",
+    "code": "398065006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient in lateral position for intubation",
+    "code": "398131008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Epidemic acute poliomyelitis",
+    "code": "398256009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient in room",
+    "code": "398284004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient in semi-recumbent position",
+    "code": "398285003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Anterior acute poliomyelitis",
+    "code": "398327006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient consented to clinical trial",
+    "code": "399174000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient eligible for clinical trial",
+    "code": "399223003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Rheumatoid vasculitis",
+    "code": "400054000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient concerned about eyesight",
+    "code": "401010000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Aluminum hydroxychloride",
+    "code": "40115000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Postpartum state, 7 weeks",
+    "code": "40156002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Progressive sensory ataxia of Charolais",
+    "code": "40259002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Genetic disorder of lipid storage",
+    "code": "402788005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arteritic leg ulcer",
+    "code": "402862000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Erythema multiforme due to mycoplasma infection",
+    "code": "402971008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Callosity caused by prosthesis and/or appliance",
+    "code": "403171003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Retrograde urography without KUB",
+    "code": "405251001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inadequate preoperative communication with patient",
+    "code": "405499004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Zygomatic salivary gland",
+    "code": "405732006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cardiac enzyme or marker above reference range",
+    "code": "405740000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Augmentative communication",
+    "code": "406154009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cerebral cyst",
+    "code": "40720005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on maximum tolerated dose",
+    "code": "407566003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on maximal tolerated antihypertensive therapy",
+    "code": "407567007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on maximal tolerated lipid lowering therapy",
+    "code": "407568002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on maximal tolerated therapy for diabetes",
+    "code": "407569005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on maximal tolerated anticonvulsant therapy",
+    "code": "407570006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Hyposphagma",
+    "code": "40788000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tuberculosis treatment completed",
+    "code": "4081000175109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Thick film for malarial parasites",
+    "code": "408195004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient not on self-medication",
+    "code": "408350003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Drug side effect - acceptable to patient",
+    "code": "408357000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient understands why taking all medication",
+    "code": "408363009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient does not understand why taking all medication",
+    "code": "408364003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient forgets to take medication",
+    "code": "408367005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Regular monitoring discussed with patient",
+    "code": "408378002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient awaiting equipment",
+    "code": "408510000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Valved ophthalmic drainage device",
+    "code": "410443005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Nonvalved ophthalmic drainage device",
+    "code": "410444004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of domestic violence",
+    "code": "412732008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient asked to make an appointment",
+    "code": "413129005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient not registered with dentist",
+    "code": "413314002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacillus weihenstephanensis",
+    "code": "413622000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Collagen glaucoma drainage device",
+    "code": "413882000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "First outpatient appointment date",
+    "code": "414260005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Follow up substance misuse assessment",
+    "code": "414283008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial substance misuse assessment",
+    "code": "414501008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "On suspended waiting list",
+    "code": "414939007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Confirming patient identity by direct questioning",
+    "code": "416115001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Confirming patient identity by guardian interview",
+    "code": "416287007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on maximal tolerated angiotensin II receptor antagonist therapy",
+    "code": "417144005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on maximal tolerated beta blocker therapy",
+    "code": "417172003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient on maximal tolerated angiotensin converting enzyme inhibitor therapy",
+    "code": "417281001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Confirming patient identity by wristband",
+    "code": "417336003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Diabetic patient unsuitable for digital retinal photography",
+    "code": "417681008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Methadone analog",
+    "code": "418000008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Height below average",
+    "code": "418519005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Sinus",
+    "code": "419351001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Biguanide oral hypoglycemic agent",
+    "code": "420100005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bimanual phacoemulsification",
+    "code": "420260004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Coaxial phacoemulsfication",
+    "code": "420526005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Lower extremity or both lower extremities",
+    "code": "421480009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Refractory infantile spasms",
+    "code": "422527005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bismuth biskalcitrate",
+    "code": "422988009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Acinetobacter grimontii",
+    "code": "423329001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Human rubella immunoglobulin",
+    "code": "424000002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Surgical approach",
+    "code": "424876005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Torsional phacoemulsification",
+    "code": "424945000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Failed induction of labor",
+    "code": "42571002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Aeromonas salmonicida pectinolytica",
+    "code": "425833004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Riley-Shwachman syndrome",
+    "code": "42649002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Diabetes mellitus associated with cystic fibrosis",
+    "code": "426705001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pseudopropionibacterium propionicum",
+    "code": "427413007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tropical phagedenic ulcer of leg",
+    "code": "427830002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Standardized adult depression screening tool completed",
+    "code": "428151000124107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Standardized adolescent depression screening tool completed",
+    "code": "428161000124109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Late effect of subdural hematoma due to trauma",
+    "code": "428213008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of subdural hematoma",
+    "code": "428275008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacillus funiculus",
+    "code": "428387004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Rhodococcus baikonurensis",
+    "code": "428478007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Paratyphoid vaccine",
+    "code": "428601009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Complication of breast implant surgery",
+    "code": "428772007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacillus humi",
+    "code": "429139006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Post-immunization myelitis",
+    "code": "429436007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacillus luciferensis",
+    "code": "429675009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of domestic abuse",
+    "code": "429746005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Adverse reaction to antidiabetic drug",
+    "code": "430400006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Paenibacillus jamilae",
+    "code": "430467006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Streptomyces limosus",
+    "code": "430965006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Streptomyces odorifer",
+    "code": "430966007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Oceanibulbus",
+    "code": "431008001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fluoroscopy of heart for checking of permanent cardiac pacemaker position",
+    "code": "431306005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacillus pasteurii",
+    "code": "43131009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bilateral intra-abdominal testes",
+    "code": "431781000124107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Infection of biventricular cardiac pacemaker",
+    "code": "432263000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fluoroscopy of heart for checking of cardiac pacemaker electrode position",
+    "code": "432953000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ultrasonography of cardiac ventricle for resynchronization",
+    "code": "433033007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arteriovenous graft removed",
+    "code": "434001000124104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arteriovenous fistula removed",
+    "code": "434051000124100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Three dimensional conformal radiotherapy",
+    "code": "434131000124108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Antibiotic given for suspected neonatal sepsis",
+    "code": "434621000124103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Antibacterial administered during labor",
+    "code": "434691000124101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Medication administered during labor",
+    "code": "435261000124105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Percutaneous transluminal septal myocardial ablation",
+    "code": "437746009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Rhodococcus percolatus",
+    "code": "437758009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Streptomyces felleus",
+    "code": "437921000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Streptomyces champavatii",
+    "code": "438174008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Streptomyces griseus solvifaciens",
+    "code": "438182008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Streptomyces canescens",
+    "code": "438244005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Conjunctival swab taken for virology",
+    "code": "438556007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Elderly Assessment System",
+    "code": "438621004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Streptomyces globisporus subspecies caucasicus",
+    "code": "438739002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Questionable if distance from patient home to site of care correct",
+    "code": "439203001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Attach identification bracelet to subject",
+    "code": "439473004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Streptomyces sampsonii",
+    "code": "439646006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Xanthomonas cynarae",
+    "code": "439716002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Reduction and reconstruction of craniomegalic skull with craniotomy",
+    "code": "439844007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Reduction and reconstruction of craniomegalic skull",
+    "code": "439902000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Nonsurgical reduction of cardiac septum for hypertrophic obstructive cardiomyopathy with angiography of coronary artery",
+    "code": "440074009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Squamous suture structure",
+    "code": "44072000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Easy care weighted disability assessment",
+    "code": "441221004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Adult child of alcoholic",
+    "code": "44241000119103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Dietzia cinnamea",
+    "code": "443020004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Radionuclide cardiac study for detection of right to left lung shunt",
+    "code": "443340003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial assessment for clinical trial",
+    "code": "444061006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Early myoclonic encephalopathy",
+    "code": "44423001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fluoroscopy of heart for checking of position of cardiac monitoring implant position",
+    "code": "446696009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Endoscopic ultrasonography of mediastinum",
+    "code": "447793000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient dissatisfied with nutrition regime",
+    "code": "447951000124108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Recoarctation of aorta",
+    "code": "448067003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Absent pulmonary trunk",
+    "code": "448084009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Localized supravalvar aortic stenosis at sinutubular junction",
+    "code": "448104005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Below normal",
+    "code": "448791000124103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Endoscopic retrograde cholangiopancreatography with removal of calculus from bile duct",
+    "code": "449387003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Abdominal aortic aneurysm screening done",
+    "code": "451071000124106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Medication care plan discussed with patient",
+    "code": "451721000124107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Sample of medication administered",
+    "code": "451831000124102"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ayurvedic medicine",
+    "code": "452091000124101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Recurrent malignant neoplastic disease",
+    "code": "452241000124100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Assessment of barriers to meet care plan goals performed",
+    "code": "452341000124107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Peripartum period",
+    "code": "453341000124102"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Does not use caffeine",
+    "code": "453501000124109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Failed external cephalic version",
+    "code": "455471000124103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Successful external cephalic version",
+    "code": "455481000124100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Silver diamine fluoride",
+    "code": "455521000124100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Don't know",
+    "code": "456791000124100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Examination for alleged rape done",
+    "code": "457701000124109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Examination for sexual abuse done",
+    "code": "458571000124108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Complication of internal fixation device",
+    "code": "4586000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Left ventricular assist device for destination therapy",
+    "code": "459251000124109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Leg length inequality",
+    "code": "45939007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Victim of elder physical abuse",
+    "code": "459601000124108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Forensic examination done",
+    "code": "459641000124105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Preprocedural cardiovascular examination done",
+    "code": "460581000124104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Screening for malignant neoplasm of colon done",
+    "code": "460591000124101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Change of nonsurgical wound dressing done",
+    "code": "460601000124109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Change of surgical wound dressing done",
+    "code": "460611000124107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Structure of alveolus dentalis",
+    "code": "46141003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Suicide safety plan given to patient",
+    "code": "461521000124109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Review of prescription drug monitoring program record done",
+    "code": "461651000124104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bedding support",
+    "code": "466471009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cotton ball",
+    "code": "468159004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Lipid disorder follow up assessment",
+    "code": "473211005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Lipid disorder initial assessment",
+    "code": "473212003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Anastomosis of intestine, large-to-anus",
+    "code": "47696003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fluoroscopic monitoring and radiography for cardiac pacemaker insertion",
+    "code": "48564003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Sperm whale",
+    "code": "48768003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Echocardiography for determining interventricular septal thickness",
+    "code": "49276007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Simple repair of hypospadias complications",
+    "code": "49304007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Postpartum state, 9 weeks",
+    "code": "50404009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Trichophyton ajelloi",
+    "code": "50775005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Prolapse of gravid uterus",
+    "code": "54844002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Charleyhorse",
+    "code": "54981004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Croats",
+    "code": "551021000124103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Karen",
+    "code": "551031000124100"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Victim of elder sexual abuse",
+    "code": "551471000124107"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Oromo",
+    "code": "551671000124105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tibetan",
+    "code": "551681000124108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Construction of ear meatus, osseous, skin-lined",
+    "code": "56061001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Blunderbuss pelvis",
+    "code": "56643009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ligation, division and complete stripping of long and short saphenous veins",
+    "code": "5821007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Piriform sclerosis of ilium",
+    "code": "59692002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Evacuation of subdural hematoma",
+    "code": "59712006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Reduction of size of abdominal wall",
+    "code": "59716009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Drug addiction counseling",
+    "code": "60112009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Excision of skin for graft",
+    "code": "60709001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Suspected fetal damage from radiation",
+    "code": "609422004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Smallpox vaccination given",
+    "code": "621601000124106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Insulin shock therapy",
+    "code": "63105004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Toothed whale",
+    "code": "63159001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Inguinosuperficial hernia",
+    "code": "63425006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cutis anserina",
+    "code": "64457002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Williams-Richardson operation for construction of vagina",
+    "code": "64853007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Sphingobium japonicum",
+    "code": "6591000146103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Legal blindness",
+    "code": "65956007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Banding of bone",
+    "code": "66321009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Open reduction of fracture of zygoma or zygomatic arch",
+    "code": "66531001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Removal of foreign body from alveolus",
+    "code": "6658002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Navicular disease",
+    "code": "67419006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Rhodococcus imtechensis",
+    "code": "6781000146106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Disarticulation of left ankle",
+    "code": "680991000124106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Foul smelling urine",
+    "code": "690701000119101"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Noxious fumes",
+    "code": "69526002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Lymphedema follow up assessment",
+    "code": "698998005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Increase in velocity of coronary artery of fetus",
+    "code": "699257002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arthrotomy of joint of shoulder girdle",
+    "code": "699454007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient requests non-blood medical management",
+    "code": "700362008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unsuitable for procedure",
+    "code": "702370009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unsuitable for procedure due to medical condition",
+    "code": "702371008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Initial prescription of oral contraception",
+    "code": "703096006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unsuitable for procedure due to psychological condition",
+    "code": "703473004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient unsuitable for procedure due to age",
+    "code": "703474005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Intubation laryngoscope",
+    "code": "706013009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Allo-tetrahydrocortisol",
+    "code": "707191002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacillus coagulans",
+    "code": "709048001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Mid frequency deafness",
+    "code": "71055004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Assessment of family coping behavior",
+    "code": "710851008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Checking patient identity",
+    "code": "710958003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Microwave ablation system probe",
+    "code": "711606003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Clostridium butyricum",
+    "code": "712696008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Trichurus",
+    "code": "713003000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ligation, division and complete stripping of short saphenous veins",
+    "code": "71329008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Heide syndrome",
+    "code": "716189005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bacteroides buccae or Bacteroides oris",
+    "code": "717198004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Hereditary palmoplantar keratoderma Gamborg Nielsen type",
+    "code": "717228004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Multiple liveborn other than twins born in hospital",
+    "code": "717807001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Diverticulum of duodenum without complication",
+    "code": "717870000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Rhodococcus qingshengii",
+    "code": "718818003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Assessment using Elderly Assessment System",
+    "code": "719342004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Elderly Assessment System score",
+    "code": "719344003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Autosomal dominant Charcot-Marie-Tooth disease type 2G",
+    "code": "719511005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Autosomal dominant limb girdle muscular dystrophy type 1A",
+    "code": "719985001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Registered for access to online patient education",
+    "code": "720376002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of domestic physical abuse",
+    "code": "720411002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of domestic emotional abuse",
+    "code": "720428004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Arrhinia with choanal atresia and microphthalmia syndrome",
+    "code": "720511000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "History of domestic sexual abuse",
+    "code": "720741001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Dependent for rising to feet",
+    "code": "722181009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Ability to rise to feet",
+    "code": "722422007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Duane anomaly, myopathy, scoliosis syndrome",
+    "code": "722432000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Benign chondrogenic neoplasm of bone and articular cartilage of limb",
+    "code": "723174009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "House allergic alveolitis",
+    "code": "725415009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "X-linked intellectual disability Brooks type",
+    "code": "725912001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire oculomotor nerve accessory autonomic nucleus",
+    "code": "726859004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire ampulla coli",
+    "code": "726865004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Gronblad-Strandberg syndrome",
+    "code": "72744008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Spasmus nictitans",
+    "code": "72847009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire left sided atrium",
+    "code": "728641008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire right sided atrium",
+    "code": "728663004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Operative esophagogastroscopy",
+    "code": "72953005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire shoulder joint cavity",
+    "code": "729785005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire tricuspid valve sub-part",
+    "code": "730141004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire zygomatic salivary gland",
+    "code": "730626003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Mycobacterium orygis",
+    "code": "731111000124105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire bone of rib, sternum and clavicle",
+    "code": "731813007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire bone of clavicle and scapula and humerus",
+    "code": "731835004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire olivary nucleus",
+    "code": "732116003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Postinfective arthropathy caused by fungus",
+    "code": "733177005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Epilepsy of infancy with migrating focal seizures",
+    "code": "733195008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Tsukamurella sunchonensis",
+    "code": "734211000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient identity verified",
+    "code": "736728004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Dimozide",
+    "code": "74090008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Painful ophthalmoplegia",
+    "code": "75111000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Gordon-Taylor hindquarter operation",
+    "code": "76017008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Allergic contact dermatitis caused by disinfectant",
+    "code": "762384006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Occupational allergic contact dermatitis caused by disinfectant",
+    "code": "762562007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Fibrinolysin",
+    "code": "764170006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Finding related to ability to rise to feet",
+    "code": "767359002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bone structure of clavicle and/or sternum",
+    "code": "767367005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Mineralocorticoid derivative",
+    "code": "767719002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "PPP2R5D-related intellectual disability",
+    "code": "768677000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "First encounter by subject",
+    "code": "769681006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Subsequent encounter by subject",
+    "code": "769686001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Benign partial epilepsy of infancy with complex partial seizures",
+    "code": "770624005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "3q27.3 microdeletion syndrome",
+    "code": "770719004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Benign partial epilepsy with secondarily generalized seizures in infancy",
+    "code": "771141002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Oligodontia and cancer predisposition syndrome",
+    "code": "773345007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pentamidine diisothionate",
+    "code": "77481000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Digitalis only product",
+    "code": "775588000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Embolism of abdominal aorta",
+    "code": "77731000119106"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "3q26q27 microdeletion syndrome",
+    "code": "778000002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Familial cervical artery dissection",
+    "code": "778061001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Failed medical induction of labor",
+    "code": "77854008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "SYNGAP1-related intellectual disability",
+    "code": "780827006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Suspected mental condition not found",
+    "code": "78241000119105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Dysplastic cortical hyperostosis",
+    "code": "783165001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Clothes washer",
+    "code": "78412001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Familial mesial temporal lobe epilepsy with febrile seizures",
+    "code": "784372002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pseudopropionibacterium",
+    "code": "785720003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Patient treated with medication",
+    "code": "788167006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Healed venous leg ulcer",
+    "code": "788949000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Spinal epiphysiopathy",
+    "code": "789049006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Dihydroxyaluminum aminoacetate",
+    "code": "79428004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Closed transcervical fracture of femur",
+    "code": "79484004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Muller-Weiss disease",
+    "code": "79534009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Capreocaulus",
+    "code": "80008006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Complication of the puerperium",
+    "code": "80113008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Radioulnar synostosis of left upper limb",
+    "code": "801131000124108"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Congenital radioulnar synostosis of left upper limb",
+    "code": "801141000124103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Beck-Jianu operation, permanent gastrostomy",
+    "code": "80345007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Allescheriosis",
+    "code": "80936003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chemical fumes",
+    "code": "81419006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Lactation tetany",
+    "code": "81677009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Plaster",
+    "code": "831000161105"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Operative duodenoscopy",
+    "code": "83226002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Paratyphoid fever vaccination",
+    "code": "83798008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Correction of atresia of external meatus of ear",
+    "code": "84088001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Beaked whale",
+    "code": "84366005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chronic respiratory condition caused by chemical fumes",
+    "code": "846636003"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Bowen's disease",
+    "code": "84999002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Finding related to digital literacy",
+    "code": "851231000124109"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Finding related to digital access",
+    "code": "851241000124104"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pattee operation on auditory canal",
+    "code": "85349004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Operative endoscopy of jejunum",
+    "code": "85534006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Crag herbicide",
+    "code": "85977002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Idiopathic non-arteritic ischemic optic neuropathy",
+    "code": "860808008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Adverse reaction to biguanide oral hypoglycemic agent",
+    "code": "870715006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Alcoholic husband",
+    "code": "878802007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Alcoholic spouse",
+    "code": "878803002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Alcoholic parent",
+    "code": "878804008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Phoma eupyvera",
+    "code": "8798004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "14q32 deletion syndrome",
+    "code": "879939002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Infection by Schistosoma chestermani",
+    "code": "8841001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "5-azacytidine",
+    "code": "88551000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Autosomal dominant polycystic liver disease",
+    "code": "890229002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Endoscopic catheterization of pancreatic duct system",
+    "code": "89438004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Infection by Capreocaulus",
+    "code": "89533005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Structure of nuchal region of neck",
+    "code": "895519005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Entire nuchal region of neck",
+    "code": "895520004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Xiphodynia",
+    "code": "89638008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Laparoscopic extended left hemihepatectomy",
+    "code": "897702006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Failed mechanical induction",
+    "code": "90188009"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Cicatricial lagophthalmos",
+    "code": "9042000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Pseudallescheria boydii",
+    "code": "91088000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Digitalis-containing product",
+    "code": "91307002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Failure of induction of labor by oxytocic drugs",
+    "code": "91484005"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Basal ganglia and capsules structure",
+    "code": "91712004"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Spinal cord, roots and ganglia structure",
+    "code": "91715002"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Primary glaucoma due to combination of mechanisms",
+    "code": "95213001"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Localized cranial lesion",
+    "code": "95638000"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Enteroscopy with video capsule",
+    "code": "96161000146103"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Desdoxepin",
+    "code": "96205008"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Chenodeoxycholylglycine, conjugated",
+    "code": "96313007"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Presentation of prolapsed arm of fetus",
+    "code": "9780006"
+  },
+  {
+    "local": false,
+    "active": true,
+    "name": "Essential hypertension complicating AND/OR reason for care during puerperium",
+    "code": "9901000"
+  }
+]
 
