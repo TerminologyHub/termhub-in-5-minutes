@@ -1,0 +1,2 @@
+Login sample output:
+token saved to temp_token.txt

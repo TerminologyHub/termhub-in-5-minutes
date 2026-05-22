@@ -3,7 +3,7 @@ Termhub in 5 Minutes: Curl Tutorial
 
 
 This tutorial shows how to use raw cURL commands to access content from the TermHub Terminology API.
-All the operations described here perform a GET request.
+Most operations described here perform a GET request; login uses POST and export calls save files.
 
 Prerequisites
 -------------
@@ -18,6 +18,36 @@ Run this command before the sample curl calls below as they expect $API_URL to b
 
 When using an API_URL that points to an instance (such as https://api.terminologyhub.com) that
 requires authentication, the login call must first be used to obtain an access token.   
+
+Run Checks and Samples
+----------------------
+
+To automatically run the cURL commands listed in this README and refresh the files under `samples/`, set credentials in the environment and run:
+
+```bash
+export TERMHUB_USER=<username>
+export TERMHUB_PASSWORD=<password>
+```
+
+On Windows PowerShell:
+
+```powershell
+$env:TERMHUB_USER="<username>"
+$env:TERMHUB_PASSWORD="<password>"
+```
+
+Replace `<username>` and `<password>` with your TermHub username and password, without the angle brackets. Run these commands in the same terminal window where you run the check command.
+
+```bash
+python curl_check.py
+```
+
+From the project root, this is also available as `make check-curl` or as part of `make resample`.
+The helper script uses only Python standard-library modules. It uses `API_URL` from the environment
+when set, otherwise it defaults to `https://api.terminologyhub.com`. If you already have a bearer
+token, set `TERMHUB_TOKEN` or `TOKEN` to skip the login request. During automated checks, the
+helper keeps the generated token in memory for the remaining cURL calls and writes only redacted
+token values to `samples/login.txt`.
 
 
 Sample cURL Calls
@@ -52,22 +82,37 @@ The following examples can be typed into the command line of any terminal that h
 - [Get specific subset](#get-subset)
 - [Export subset](#export-subset)
 - [Get subset members for project subset](#get-subset-members-for-project-subset)
+- [Compute new codes since prior version (slow)](#compute-new-codes-since-prior-version-slow)
+- [Compute retired codes since prior version (slow)](#compute-retired-codes-since-prior-version-slow)
 
 ### Login
 
-Login and acquire an access token for a username and password.  
-Replace <username> with your username and <password> with your password.  
-The commands below will set a `token` variable equal to the access token.
+Login and acquire an access token for a username and password.
+Set `TERMHUB_USER` and `TERMHUB_PASSWORD` before running this command.
+The commands below set a `token` variable for the current shell and save it to
+`temp_token.env` for later shells. The saved file is ignored by git.
 
 ```
-cat > /tmp/auth.txt << EOF
-{ "grant_type": "username_password", "username": "<username>", "password": "<password>"}
+auth_file=$(mktemp)
+chmod 600 "$auth_file"
+cat > "$auth_file" << EOF
+{ "grant_type": "username_password", "username": "$TERMHUB_USER", "password": "$TERMHUB_PASSWORD"}
 EOF
-token=`curl -X POST "$API_URL/auth/token" -d "@/tmp/auth.txt" -H "Content-type: application/json" | jq -r '.access_token'`
-/bin/rm -f /tmp/auth.txt
+token=`curl -X POST "$API_URL/auth/token" -d "@$auth_file" -H "Content-type: application/json" | jq -r '.access_token'`
+printf "token='%s'\n" "$token" > temp_token.env
+chmod 600 temp_token.env
+/bin/rm -f "$auth_file"
+```
+
+In a later terminal, load the saved token before running the cURL examples:
+
+```bash
+source ./temp_token.env
 ```
 
 See sample payload data from this call in [`samples/login.txt`](samples/login.txt)
+
+[Back to Top](#termhub-in-5-minutes-curl-tutorial)
 
 ### Get terminologies
 
@@ -103,10 +148,10 @@ by the previous call and you can then look up terminology info specifically for 
 UUID.
 
 ```
-curl -H "Authorization: Bearer $token" "$API_URL/terminology/a1d1e426-26a6-4326-b18b-c54c154079b5" | jq
+curl -H "Authorization: Bearer $token" "$API_URL/terminology/cea50844-dfc4-4baf-98fe-04a9af7d81cc" | jq
 ```
 
-See sample payload data from this call in [`samples/get-terminology-snomedct.txt`](samples/get-terminology-snomedct.txt)
+See sample payload data from this call in [`samples/get-terminology-hl7fhir.txt`](samples/get-terminology-hl7fhir.txt)
 
 [Back to Top](#termhub-in-5-minutes-curl-tutorial)
 
@@ -343,7 +388,7 @@ Find mappings matching a query within a specified project and specified mapset. 
 example uses paging to get only the first 5 results.
 
 ```
-curl -s -H "Authorization: Bearer $token" "$API_URL/project/sandbox/mapset/SNOMEDCT_US-ICD10CM/mappings?query=to.name:diabetes&limit=5" | jq
+curl -s -H "Authorization: Bearer $token" "$API_URL/project/sandbox/mapset/SNOMEDCT_US-ICD10CM/mapping?query=to.name:diabetes&limit=5" | jq
 ```
 
 See sample payload data from this call in [`samples/find-mapset-mappings-by-query.txt`](samples/find-mapset-mappings-by-query.txt)
@@ -417,6 +462,7 @@ curl -o SNOMEDCT_US-MODEL.zip -H "Authorization: Bearer $token" "$API_URL/projec
 
 No payload sample as the output is a .zip file.
 
+[Back to Top](#termhub-in-5-minutes-curl-tutorial)
 
 ### Get subset members for project subset
 
@@ -426,12 +472,35 @@ by the previous call and you can then look up subset info specifically for that
 UUID.
 
 ```
-curl -H "Authorization: Bearer $token" "$API_URL/project/sandbox/subset/2a545e12-04eb-48ee-b988-c17346b4e05f/member" | jq
+curl -H "Authorization: Bearer $token" "$API_URL/project/sandbox/subset/SNOMEDCT_US-723264001/member" | jq
 ```
 
 See sample payload data from this call in [`samples/get-subset-members-for-project-subset.txt`](samples/get-subset-members-for-project-subset.txt)
 
 [Back to Top](#termhub-in-5-minutes-curl-tutorial)
 
+### Compute new codes since prior version (slow)
 
+Compute the set of new concept codes in a terminology since a prior version date. This
+operation can be slow for large terminologies.
 
+```
+curl -H "Authorization: Bearer $token" "$API_URL/terminology/33c1b4dc-bab4-4194-b79b-aafe5e07fd19/history/20250301/concepts/new" | jq
+```
+
+See sample payload data from this call in [`samples/get-terminology-history-new-concepts.txt`](samples/get-terminology-history-new-concepts.txt)
+
+[Back to Top](#termhub-in-5-minutes-curl-tutorial)
+
+### Compute retired codes since prior version (slow)
+
+Compute the set of retired concept codes in a terminology since a prior version date. This
+operation can be slow for large terminologies.
+
+```
+curl -H "Authorization: Bearer $token" "$API_URL/terminology/33c1b4dc-bab4-4194-b79b-aafe5e07fd19/history/20250301/concepts/retired" | jq
+```
+
+See sample payload data from this call in [`samples/get-terminology-history-retired-concepts.txt`](samples/get-terminology-history-retired-concepts.txt)
+
+[Back to Top](#termhub-in-5-minutes-curl-tutorial)

@@ -1122,12 +1122,12 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "{{baseUrl}}/r4/{{idOrUriLabel}}/fhir/ConceptMap?url=http://snomed.info/sct?fhir_cm=6011000124106",
+							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/ConceptMap?url=http://snomed.info/sct?fhir_cm=6011000124106",
 							"host": [
 								"{{baseUrl}}"
 							],
 							"path": [
-								"r4",
+								"r5",
 								"{{idOrUriLabel}}",
 								"fhir",
 								"ConceptMap"

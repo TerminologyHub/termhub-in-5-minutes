@@ -20,6 +20,8 @@ from typing import Optional
 
 import pytest
 
+from .auth_token import load_token
+from .sample_output import log_sample
 from termhub.api.mapset_api import MapsetApi
 from termhub import ResultListMapset, Mapset, ResultListMapping
 
@@ -31,7 +33,7 @@ class TestMapsetApi(unittest.TestCase):
     def setUpClass(cls) -> None:
         cls.api = MapsetApi()
         cls.logger = logging.getLogger(__name__)
-        cls.token = os.getenv("TOKEN")
+        cls.token = load_token()
         cls.project_id = "sandbox"
         cls.project_mapset = "SNOMEDCT_US-ICD10CM"
         cls.mapset_uuid = "2a545e12-04eb-48ee-b988-c17346b4e05f"
@@ -54,6 +56,7 @@ class TestMapsetApi(unittest.TestCase):
                 with open(path, "wb") as fh:
                     fh.write(response)
                 self.logger.info(f"  Wrote exported mappings to {path}")
+                log_sample(self.logger, "Export mapset mappings", f"{path} ({len(response)} bytes)")
             else:
                 self.logger.info("  No data returned from export_mapset_mappings")
         except Exception as e:
@@ -75,6 +78,7 @@ class TestMapsetApi(unittest.TestCase):
                 with open(path, "wb") as fh:
                     fh.write(response)
                 self.logger.info(f"  Wrote exported project mapset to {path}")
+                log_sample(self.logger, "Export project mapset", f"{path} ({len(response)} bytes)")
             else:
                 self.logger.info("  No data returned from export_project_mapset")
         except Exception as e:
@@ -95,6 +99,7 @@ class TestMapsetApi(unittest.TestCase):
                 with open(path, "wb") as fh:
                     fh.write(response)
                 self.logger.info(f"  Wrote exported project mapset mappings to {path}")
+                log_sample(self.logger, "Export project mapset mappings", f"{path} ({len(response)} bytes)")
             else:
                 self.logger.info("  No data returned from export_project_mapset_mappings")
         except Exception as e:
@@ -113,7 +118,7 @@ class TestMapsetApi(unittest.TestCase):
             response: ResultListMapping = self.api.find_mapset_mappings(self.mapset_uuid, query, None, limit, None,
                                                                          None, None, _headers=headers)
             assert response is not None
-            self.logger.info(f"  Found mappings: {response}")
+            log_sample(self.logger, "Mapset mappings", response)
         except Exception as e:
             pytest.fail(f"Find mapset mappings failed: {e}")
 
@@ -127,7 +132,7 @@ class TestMapsetApi(unittest.TestCase):
             self.logger.info("  Finding mapsets...")
             response: ResultListMapset = self.api.find_mapsets(None, None, 10, None, None, _headers=headers)
             assert response is not None
-            self.logger.info(f"  Mapsets: {response}")
+            log_sample(self.logger, "Mapsets", response)
         except Exception as e:
             pytest.fail(f"Find mapsets failed: {e}")
 
@@ -145,7 +150,7 @@ class TestMapsetApi(unittest.TestCase):
                                                                           query, None, limit, None, None, None,
                                                                           _headers=headers)
             assert response is not None
-            self.logger.info(f"  Project mappings: {response}")
+            log_sample(self.logger, "Project mappings", response)
         except Exception as e:
             pytest.fail(f"Find project mappings failed: {e}")
 
@@ -163,7 +168,7 @@ class TestMapsetApi(unittest.TestCase):
                                                                                   query, None, limit, None, None, None,
                                                                                   _headers=headers)
             assert response is not None
-            self.logger.info(f"  Project mapset mappings: {response}")
+            log_sample(self.logger, "Project mapset mappings", response)
         except Exception as e:
             pytest.fail(f"Find project mapset mappings failed: {e}")
 
@@ -177,7 +182,7 @@ class TestMapsetApi(unittest.TestCase):
             self.logger.info(f"  Getting mapset {self.mapset_uuid}...")
             response: Mapset = self.api.get_mapset(self.mapset_uuid, _headers=headers)
             assert response is not None
-            self.logger.info(f"  Mapset: {response}")
+            log_sample(self.logger, "Mapset", response)
         except Exception as e:
             pytest.fail(f"Get mapset failed: {e}")
 
@@ -191,7 +196,7 @@ class TestMapsetApi(unittest.TestCase):
             self.logger.info(f"  Getting project mapsets for {self.project_id}...")
             response = self.api.get_project_mapsets(self.project_id, _headers=headers)
             assert response is not None
-            self.logger.info(f"  Project mapsets: {response}")
+            log_sample(self.logger, "Project mapsets", response)
         except Exception as e:
             pytest.fail(f"Get project mapsets failed: {e}")
 

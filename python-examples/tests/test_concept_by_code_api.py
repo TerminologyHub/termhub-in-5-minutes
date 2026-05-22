@@ -2,6 +2,8 @@ import os
 import logging
 import pytest
 
+from .auth_token import load_token
+from .sample_output import log_sample
 from termhub import Concept, ConceptByCodeApi, ResultListConceptRelationship, ResultListConceptTreePosition
 
 
@@ -21,7 +23,7 @@ class TestConceptByCodeApi:
     logger = logging.getLogger(__name__)
     terminology: str = "SNOMEDCT"
     project_id: str = "sandbox"
-    token: str = os.getenv("TOKEN")
+    token: str = load_token()
     
     def test_get_concept_trees(self, concept_by_code_api):
         """
@@ -42,7 +44,7 @@ class TestConceptByCodeApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
         
-        self.logger.info(f"Concepts Trees: {response}")
+        log_sample(self.logger, "Concept trees", response)
     
     def test_get_concept_by_code(self, concept_by_code_api):
         """
@@ -61,7 +63,7 @@ class TestConceptByCodeApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
         
-        self.logger.info(f"Concept: {response} ")
+        log_sample(self.logger, "Concept", response)
     
     def test_get_concept_by_code_with_include_param(self, concept_by_code_api):
         """
@@ -81,7 +83,7 @@ class TestConceptByCodeApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
         
-        self.logger.info(f"Concept with include set to full: {response}")
+        log_sample(self.logger, "Concept with include set to full", response)
     
     def test_get_concept_inverse_relationships_by_code(self, concept_by_code_api):
         """
@@ -103,7 +105,7 @@ class TestConceptByCodeApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
         
-        self.logger.info(f"Concepts Inverse Relationships: {response}")
+        log_sample(self.logger, "Concept inverse relationships", response)
     
     def test_get_concept_relationships_by_code(self, concept_by_code_api):
         """
@@ -122,7 +124,7 @@ class TestConceptByCodeApi:
         
         # ASSERT
         assert response is not None, "ERROR: Response is None"
-        self.logger.info(f"Concept Relationships: ")
+        log_sample(self.logger, "Concept relationships", response)
 
     def test_get_concept_mappings(self, concept_by_code_api):
         """
@@ -147,4 +149,4 @@ class TestConceptByCodeApi:
 
         # ASSERT
         assert response is not None, "ERROR: Response is None"
-        self.logger.info(f"Concept Mappings: {response}")
+        log_sample(self.logger, "Concept mappings", response)

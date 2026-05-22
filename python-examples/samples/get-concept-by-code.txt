@@ -1,0 +1,127 @@
+Concept sample output:
+{
+  "id": "ff74189a-22bc-4b08-aa5e-78ee43ed16b2",
+  "confidence": 5.673330783843994,
+  "modified": "2002-01-31 00:00:00+00:00",
+  "created": "2002-01-31 00:00:00+00:00",
+  "modifiedBy": "loader",
+  "local": false,
+  "active": true,
+  "name": "Diabetes mellitus",
+  "code": "73211009",
+  "terminology": "SNOMEDCT",
+  "version": "20240101",
+  "publisher": "SANDBOX",
+  "leaf": true,
+  "defined": false,
+  "terms": [
+    {
+      "id": "9854500b-dec0-4ede-9b0b-6cc4f9f1df3d",
+      "modified": "2017-07-31 00:00:00+00:00",
+      "created": "2017-07-31 00:00:00+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "name": "Diabetes mellitus",
+      "terminology": "SNOMEDCT",
+      "version": "20240101",
+      "publisher": "SANDBOX",
+      "componentId": "121589010",
+      "code": "73211009",
+      "conceptId": "73211009",
+      "localeMap": {
+        "en_GB": true,
+        "en": true
+      },
+      "type": "900000000000013009",
+      "attributes": {
+        "caseSignificanceId": "900000000000448009",
+        "moduleId": "900000000000207008"
+      }
+    },
+    {
+      "id": "1b3d9685-f8f3-49ac-8995-4369e5732835",
+      "modified": "2002-01-31 00:00:00+00:00",
+      "created": "2002-01-31 00:00:00+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": false,
+      "name": "Diabetes mellitus, NOS",
+      "terminology": "SNOMEDCT",
+      "version": "20240101",
+      "publisher": "SANDBOX",
+      "componentId": "121590018",
+      "code": "73211009",
+      "conceptId": "73211009",
+      "localeMap": {
+        "en": false
+      },
+      "type": "900000000000013009",
+      "attributes": {
+        "caseSignificanceId": "900000000000020002",
+        "moduleId": "900000000000207008"
+      }
+    },
+    {
+      "id": "107bbc60-0f41-43a1-9951-cb4910058499",
+      "modified": "2002-01-31 00:00:00+00:00",
+      "created": "2002-01-31 00:00:00+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "name": "DM - Diabetes mellitus",
+      "terminology": "SNOMEDCT",
+      "version": "20240101",
+      "publisher": "SANDBOX",
+      "componentId": "502372015",
+      "code": "73211009",
+      "conceptId": "73211009",
+      "localeMap": {
+        "en_GB": false,
+        "en": false
+      },
+      "type": "900000000000013009",
+      "attributes": {
+        "caseSignificanceId": "900000000000017005",
+        "moduleId": "900000000000207008"
+      }
+    },
+    {
+      "id": "44afa8c2-22ae-468f-91b7-8b0208e2abcd",
+      "modified": "2017-07-31 00:00:00+00:00",
+      "created": "2017-07-31 00:00:00+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "name": "Diabetes mellitus (disorder)",
+      "terminology": "SNOMEDCT",
+      "version": "20240101",
+      "publisher": "SANDBOX",
+      "componentId": "813575016",
+      "code": "73211009",
+      "conceptId": "73211009",
+      "localeMap": {
+        "en_GB": true,
+        "en": true
+      },
+      "type": "900000000000003001",
+      "attributes": {
+        "caseSignificanceId": "900000000000448009",
+        "moduleId": "900000000000207008"
+      }
+    }
+  ],
+  "identifiers": [
+    {
+      "id": "201820",
+      "label": "OMOP"
+    }
+  ],
+  "attributes": {
+    "definitionStatusId": "900000000000074008",
+    "moduleId": "900000000000207008"
+  },
+  "semanticTypes": [
+    "disorder"
+  ]
+}

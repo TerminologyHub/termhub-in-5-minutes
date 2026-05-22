@@ -1,6 +1,9 @@
 import logging
 import os
 import pytest
+
+from .auth_token import load_token
+from .sample_output import log_sample
 from termhub import ConceptApi, ResultListConcept
 
 
@@ -23,7 +26,7 @@ class TestConceptApi:
     term: str = "SNOMEDCT"
     query: str = "diabetes"
     project_id: str = "sandbox"
-    token: str = os.getenv("TOKEN")
+    token: str = load_token()
     
     def test_get_concept_by_search_term(self, concept_api):
         """
@@ -44,7 +47,7 @@ class TestConceptApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
         
-        self.logger.info(f"Concept from search for {self.query}: {response}")
+        log_sample(self.logger, f"Concept search for {self.query}", response)
     
     def test_get_concept_from_query_and_expression(self, concept_api):
         """
@@ -53,7 +56,7 @@ class TestConceptApi:
         results of the search
         """
         # SETUP - Using global vars unless otherwise listed below
-        token: str = os.getenv("TOKEN")
+        token: str = load_token()
         expression: str = "<<64572001"
         offset: int = 0
         limit: int = 10
@@ -68,7 +71,7 @@ class TestConceptApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
         
-        self.logger.info(f"Concept from search for {self.query}: {response}")
+        log_sample(self.logger, f"Concept search for {self.query} with expression", response)
     
     def test_get_concept_by_query_and_include_param(self, concept_api):
         """
@@ -90,5 +93,4 @@ class TestConceptApi:
         # ASSERT
         assert response is not None, "ERROR: Response is None"
         
-        self.logger.info(
-            f"Concept from search for {self.query} with parents included: ")
+        log_sample(self.logger, f"Concept search for {self.query} with parents included", response)
