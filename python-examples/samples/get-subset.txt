@@ -1,0 +1,39 @@
+Subset sample output:
+{
+  "id": "57d8f6ee-a79c-4dba-b831-8ff6044cdfe6",
+  "confidence": 1.0,
+  "modified": "2025-07-24 05:59:17.505000+00:00",
+  "created": "2025-07-24 05:59:17.505000+00:00",
+  "modifiedBy": "loader",
+  "local": false,
+  "active": true,
+  "abbreviation": "SNOMEDCT_US-MODEL",
+  "name": "SNOMEDCT model concepts",
+  "version": "20240301",
+  "publisher": "SANDBOX",
+  "license": "TERMHUB",
+  "releaseDate": "2024-03-01",
+  "latest": true,
+  "loaded": true,
+  "code": "900000000000012004",
+  "fromPublisher": "SANDBOX",
+  "fromTerminology": "SNOMEDCT_US",
+  "fromVersion": "20240301",
+  "terminology": "SNOMEDCT_US",
+  "description": "SNOMED CT model component",
+  "attributes": {
+    "fhirUri": "http://snomed.info/sct?fhir_vs=900000000000012004",
+    "fhirVersion": "20240301",
+    "content-native-md5hash": "69012a94b02175856d9529532024f541",
+    "fhir-r4-md5hash": "50609e7bb3b2504e3cd46feed00811f1",
+    "fhir-r5-length": "11973",
+    "fhir-r5-md5hash": "50609e7bb3b2504e3cd46feed00811f1",
+    "content-native-length": "198",
+    "fhir-r4-length": "11973",
+    "fhirId": "sandbox_900000000000012004_20240301"
+  },
+  "statistics": {
+    "members": 129,
+    "membersActive": 129
+  }
+}

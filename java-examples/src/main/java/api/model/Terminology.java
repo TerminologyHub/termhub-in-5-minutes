@@ -47,6 +47,7 @@ import api.invoker.JSON;
   Terminology.JSON_PROPERTY_NAME,
   Terminology.JSON_PROPERTY_VERSION,
   Terminology.JSON_PROPERTY_PUBLISHER,
+  Terminology.JSON_PROPERTY_LICENSE,
   Terminology.JSON_PROPERTY_RELEASE_DATE,
   Terminology.JSON_PROPERTY_URI,
   Terminology.JSON_PROPERTY_LATEST,
@@ -59,7 +60,7 @@ import api.invoker.JSON;
   Terminology.JSON_PROPERTY_TREE_POSITION_CT,
   Terminology.JSON_PROPERTY_STATISTICS
 })
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2025-08-12T13:13:49.637811500-07:00[America/Los_Angeles]", comments = "Generator version: 7.5.0")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-05-14T14:37:22.308097300-07:00[America/Los_Angeles]", comments = "Generator version: 7.5.0")
 public class Terminology {
   public static final String JSON_PROPERTY_ID = "id";
   private UUID id;
@@ -93,6 +94,9 @@ public class Terminology {
 
   public static final String JSON_PROPERTY_PUBLISHER = "publisher";
   private String publisher;
+
+  public static final String JSON_PROPERTY_LICENSE = "license";
+  private String license;
 
   public static final String JSON_PROPERTY_RELEASE_DATE = "releaseDate";
   private String releaseDate;
@@ -402,6 +406,31 @@ public class Terminology {
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
   public void setPublisher(String publisher) {
     this.publisher = publisher;
+  }
+
+
+  public Terminology license(String license) {
+    this.license = license;
+    return this;
+  }
+
+   /**
+   * Terminology license, e.g. \&quot;UMLS\&quot;
+   * @return license
+  **/
+  @jakarta.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_LICENSE)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public String getLicense() {
+    return license;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_LICENSE)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setLicense(String license) {
+    this.license = license;
   }
 
 
@@ -727,6 +756,7 @@ public class Terminology {
         Objects.equals(this.name, terminology.name) &&
         Objects.equals(this.version, terminology.version) &&
         Objects.equals(this.publisher, terminology.publisher) &&
+        Objects.equals(this.license, terminology.license) &&
         Objects.equals(this.releaseDate, terminology.releaseDate) &&
         Objects.equals(this.uri, terminology.uri) &&
         Objects.equals(this.latest, terminology.latest) &&
@@ -742,7 +772,7 @@ public class Terminology {
 
   @Override
   public int hashCode() {
-    return Objects.hash(id, confidence, modified, created, modifiedBy, local, active, abbreviation, name, version, publisher, releaseDate, uri, latest, loaded, family, attributes, roots, conceptCt, relationshipCt, treePositionCt, statistics);
+    return Objects.hash(id, confidence, modified, created, modifiedBy, local, active, abbreviation, name, version, publisher, license, releaseDate, uri, latest, loaded, family, attributes, roots, conceptCt, relationshipCt, treePositionCt, statistics);
   }
 
   @Override
@@ -760,6 +790,7 @@ public class Terminology {
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    version: ").append(toIndentedString(version)).append("\n");
     sb.append("    publisher: ").append(toIndentedString(publisher)).append("\n");
+    sb.append("    license: ").append(toIndentedString(license)).append("\n");
     sb.append("    releaseDate: ").append(toIndentedString(releaseDate)).append("\n");
     sb.append("    uri: ").append(toIndentedString(uri)).append("\n");
     sb.append("    latest: ").append(toIndentedString(latest)).append("\n");

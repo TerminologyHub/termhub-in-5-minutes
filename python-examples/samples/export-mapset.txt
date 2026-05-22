@@ -1,0 +1,2 @@
+Export project mapset sample output:
+SNOMEDCT_US-ICD10CM.zip (3735 bytes)

@@ -112,6 +112,7 @@ public class ConceptApiTest {
         String include = "summary";
         ResultListConcept response = api.findProjectConcepts(idOrUriLabel, terminology, query, expression, offset, limit, sort, ascending, active, leaf, include);
         assertNotNull(response);
+        System.out.println("Response: " + response);
         assertTrue(response.getItems().size() <= 5);
         for (Concept concept : response.getItems()) {
             assertNotNull(concept.getId());
@@ -142,6 +143,7 @@ public class ConceptApiTest {
         String include = "parents";
         ResultListConcept response = api.findProjectConcepts(idOrUriLabel, terminology, query, expression, offset, limit, sort, ascending, active, leaf, include);
         assertNotNull(response);
+        System.out.println("Response: " + response);
         assertTrue(response.getItems().size() <= 5);
         for (Concept concept : response.getItems()) {
             assertNotNull(concept.getId());

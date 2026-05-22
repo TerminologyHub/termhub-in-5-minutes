@@ -7,13 +7,40 @@ Prerequisites
 -------------
 * curl must be installed ([Download cURL](https://curl.haxx.se/dlwiz/))
 * jq must be installed ([Download jq](https://stedolan.github.io/jq/download/))
-* bash must be installed
+* bash must be installed. On Windows, Git Bash is recommended; if it is not on `PATH`, set
+  `BASH` to the full `bash.exe` path, such as `C:\Program Files\Git\bin\bash.exe`.
 
 The various scripts make use of the local `url.env` file to define the API URL.
 
 When using a url.env that points to an instance (such as https://api.terminologyhub.com) that
 requires authentication, the login.sh script must first be used to obtain an access
 token. All scripts accept a --help flag with additional examples.
+
+Run Checks and Samples
+----------------------
+
+To automatically run the bash commands listed in this README and refresh the files under `samples/`, set credentials in the environment and run:
+
+```bash
+export TERMHUB_USER=<username>
+export TERMHUB_PASSWORD=<password>
+```
+
+On Windows PowerShell:
+
+```powershell
+$env:TERMHUB_USER="<username>"
+$env:TERMHUB_PASSWORD="<password>"
+```
+
+Replace `<username>` and `<password>` with your TermHub username and password, without the angle brackets. Run these commands in the same terminal window where you run the check command.
+
+```bash
+python bash_check.py
+```
+
+From the project root, this is also available as `make check-bash` or as part of `make resample`.
+The helper script uses only Python standard-library modules. If you already have a bearer token, set `TERMHUB_TOKEN` or `TOKEN` to automate the login. Otherwise, the helper keeps the generated token in memory for the remaining bash calls.
 
 Test Scripts
 ------------
@@ -44,6 +71,8 @@ Test Scripts
 - [Get specific subset](#get-subset)
 - [Export subset](#export-subset)
 - [Find project members for subset](#find-project-subset-members)
+- [Compute new codes since prior version (slow)](#compute-new-codes-since-prior-version)
+- [Compute retired codes since prior version (slow)](#compute-retired-codes-since-prior-version)
 
 The following examples can be typed into the command line of any terminal that has bash, cURL and jq installed.  Run each script with no parameters for examples of how to call each one.
 
@@ -51,8 +80,8 @@ The following examples can be typed into the command line of any terminal that h
 ### <a id="login" />Login - login.sh
 
 Login to TermHub via username and password.
-When finished, copy/past the "token=..." to set a local variable that
-can be easily used for further calls.
+When finished, the script saves the token to `temp_token.env` without printing it.
+This file is ignored by git and can be loaded into your current shell for later calls.
 
 NOTE: for instances of the server that have login disabled, simply use "guest" as the token.
 
@@ -60,7 +89,13 @@ NOTE: for instances of the server that have login disabled, simply use "guest" a
 $ ./login.sh (username) (password)
 ```
 
-From the output, paste the "token=..." into your shell to set it as a variable for the following calls.
+After the login succeeds, load the saved token into your current shell:
+
+```bash
+source ./temp_token.env
+```
+
+Then run the later examples that use `--token $token`.
 
 [Back to Top](#termhub-in-5-minutes-bash-tutorial)
 
@@ -90,13 +125,11 @@ See sample payload data from this call in [`samples/find-terminologies-by-projec
 
 ### <a id="get-terminology" />Get specific terminology - find-terminologies.sh
 
-Return a specific terminology by its terminology id.  The UUID below is an example
-that may or may not work.  The idea is to take one of the terminology ids returned
-by one of the previous calls and you can then look up terminology info for specifically that
-UUID.
+Return a specific terminology by its terminology id. Use `sample` to have the helper script
+resolve a currently available terminology id before making the lookup.
 
 ```bash
-$ ./find-terminologies.sh --token $token --id a1d1e426-26a6-4326-b18b-c54c154079b5
+$ ./find-terminologies.sh --token $token --id sample
 ```
 
 See sample payload data from this call in [`samples/find-terminologies-by-id.txt`](samples/find-terminologies-by-id.txt)
@@ -292,13 +325,11 @@ See sample payload data from this call in [`samples/get-mapsets-by-project.txt`]
 
 ### <a id="get-mapset" />Get specific mapset - find-mapsets.sh
 
-Return a specific mapset by its mapset id.  The UUID below is an example
-that may or may not work.  The idea is to take one of the mapset ids returned
-by one of the previous calls and you can then look up mapset info for specifically that
-UUID.
+Return a specific mapset by its mapset id. Use `sample` to have the helper script
+resolve a currently available mapset id before making the lookup.
 
 ```bash
-$ ./find-mapsets.sh --token $token --id 2a545e12-04eb-48ee-b988-c17346b4e05f
+$ ./find-mapsets.sh --token $token --id sample
 ```
 
 See sample payload data from this call in [`samples/get-mapsets-by-id.txt`](samples/get-mapsets-by-id.txt)
@@ -402,13 +433,11 @@ See sample payload data from this call in [`samples/get-subsets-by-project.txt`]
 
 ### <a id="get-subset" />Get specific subset - find-subsets.sh
 
-Return a specific subset by its subset id.  The UUID below is an example
-that may or may not work.  The idea is to take one of the subset ids returned
-by one of the previous calls and you can then look up subset info for specifically that
-UUID.
+Return a specific subset by its subset id. Use `sample` to have the helper script
+resolve a currently available subset id before making the lookup.
 
 ```bash
-$ ./find-subsets.sh --token $token --id 2a545e12-04eb-48ee-b988-c17346b4e05f
+$ ./find-subsets.sh --token $token --id sample
 ```
 
 See sample payload data from this call in [`samples/get-subsets-by-id.txt`](samples/get-subsets-by-id.txt)
@@ -420,7 +449,7 @@ See sample payload data from this call in [`samples/get-subsets-by-id.txt`](samp
 Export a subset for the given project id (or uriLabel) and subset abbreviation or id.
 
 ```bash
-$ ./export-subset.sh --token $token sandbox SNOMEDCT_US-ICD10CM
+$ ./export-subset.sh --token $token sandbox SNOMEDCT_US-MODEL
 ```
 
 No payload sample as the output is a .zip file.
@@ -438,5 +467,31 @@ $ ./find-members.sh sandbox map --subset SNOMEDCT_US-MODEL --token $token
 ```
 
 See sample payload data from this call in [`samples/get-members-by-subset-and-text.txt`](samples/get-members-by-subset-and-text.txt)
+
+[Back to Top](#termhub-in-5-minutes-bash-tutorial)
+
+### <a id="compute-new-codes-since-prior-version" />Compute new codes since prior version (slow) - get-terminology-history-concepts.sh
+
+Compute the set of new concept codes in a terminology since a prior version date. This
+operation can be slow for large terminologies.
+
+```bash
+$ ./get-terminology-history-concepts.sh 33c1b4dc-bab4-4194-b79b-aafe5e07fd19 20250301 --token $token
+```
+
+See sample payload data from this call in [`samples/get-terminology-history-new-concepts.txt`](samples/get-terminology-history-new-concepts.txt)
+
+[Back to Top](#termhub-in-5-minutes-bash-tutorial)
+
+### <a id="compute-retired-codes-since-prior-version" />Compute retired codes since prior version (slow) - get-terminology-history-concepts.sh
+
+Compute the set of retired concept codes in a terminology since a prior version date. This
+operation can be slow for large terminologies.
+
+```bash
+$ ./get-terminology-history-concepts.sh 33c1b4dc-bab4-4194-b79b-aafe5e07fd19 20250301 --retired --token $token
+```
+
+See sample payload data from this call in [`samples/get-terminology-history-retired-concepts.txt`](samples/get-terminology-history-retired-concepts.txt)
 
 [Back to Top](#termhub-in-5-minutes-bash-tutorial)

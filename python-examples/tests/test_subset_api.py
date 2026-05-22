@@ -20,6 +20,8 @@ from typing import Optional
 
 import pytest
 
+from .auth_token import load_token
+from .sample_output import log_sample
 from termhub.api.subset_api import SubsetApi
 from termhub import ResultListSubset, Subset, ResultListSubsetMember
 
@@ -31,7 +33,7 @@ class TestSubsetApi(unittest.TestCase):
     def setUpClass(cls) -> None:
         cls.api = SubsetApi()
         cls.logger = logging.getLogger(__name__)
-        cls.token = os.getenv("TOKEN")
+        cls.token = load_token()
         cls.project_id = "sandbox"
         cls.project_subset = "SNOMEDCT_US-MODEL"
         cls.subset_uuid = "57d8f6ee-a79c-4dba-b831-8ff6044cdfe6"
@@ -54,6 +56,7 @@ class TestSubsetApi(unittest.TestCase):
                 with open(path, "wb") as fh:
                     fh.write(response)
                 self.logger.info(f"  Wrote exported project subset to {path}")
+                log_sample(self.logger, "Export project subset", f"{path} ({len(response)} bytes)")
             else:
                 self.logger.info("  No data returned from export_project_subset")
         except Exception as e:
@@ -74,6 +77,7 @@ class TestSubsetApi(unittest.TestCase):
                 with open(path, "wb") as fh:
                     fh.write(response)
                 self.logger.info(f"  Wrote exported project subset members to {path}")
+                log_sample(self.logger, "Export project subset members", f"{path} ({len(response)} bytes)")
             else:
                 self.logger.info("  No data returned from export_project_subset_members")
         except Exception as e:
@@ -93,6 +97,7 @@ class TestSubsetApi(unittest.TestCase):
                 with open(path, "wb") as fh:
                     fh.write(response)
                 self.logger.info(f"  Wrote exported subset members to {path}")
+                log_sample(self.logger, "Export subset members", f"{path} ({len(response)} bytes)")
             else:
                 self.logger.info("  No data returned from export_subset_members")
         except Exception as e:
@@ -111,7 +116,7 @@ class TestSubsetApi(unittest.TestCase):
             response: ResultListSubsetMember = self.api.find_project_members(self.project_id, None, query, None, limit, None, None,
                                                     None, _headers=headers)
             assert response is not None
-            self.logger.info(f"  Project subset members: {response}")
+            log_sample(self.logger, "Project subset members", response)
         except Exception as e:
             pytest.fail(f"Find project members failed: {e}")
 
@@ -128,7 +133,7 @@ class TestSubsetApi(unittest.TestCase):
             response: ResultListSubsetMember = self.api.find_project_subset_members(self.project_id, self.project_subset, query, None, limit,
                                                            None, None, None, _headers=headers)
             assert response is not None
-            self.logger.info(f"  Project subset members: {response}")
+            log_sample(self.logger, "Project subset members for subset", response)
         except Exception as e:
             pytest.fail(f"Find project subset members failed: {e}")
 
@@ -144,7 +149,7 @@ class TestSubsetApi(unittest.TestCase):
             self.logger.info(f"  Finding members for subset {self.subset_uuid}...")
             response: ResultListSubsetMember = self.api.find_subset_members(self.subset_uuid, query, None, limit, None, None, _headers=headers)
             assert response is not None
-            self.logger.info(f"  Subset members: {response}")
+            log_sample(self.logger, "Subset members", response)
         except Exception as e:
             pytest.fail(f"Find subset members failed: {e}")
 
@@ -158,7 +163,7 @@ class TestSubsetApi(unittest.TestCase):
             self.logger.info("  Finding subsets...")
             response: ResultListSubset = self.api.find_subsets(None, None, 10, None, None, _headers=headers)
             assert response is not None
-            self.logger.info(f"  Subsets: {response}")
+            log_sample(self.logger, "Subsets", response)
         except Exception as e:
             pytest.fail(f"Find subsets failed: {e}")
 
@@ -172,7 +177,7 @@ class TestSubsetApi(unittest.TestCase):
             self.logger.info(f"  Getting project subsets for {self.project_id}...")
             response = self.api.get_project_subsets(self.project_id, _headers=headers)
             assert response is not None
-            self.logger.info(f"  Project subsets: {response}")
+            log_sample(self.logger, "Project subsets", response)
         except Exception as e:
             pytest.fail(f"Get project subsets failed: {e}")
 
@@ -186,7 +191,7 @@ class TestSubsetApi(unittest.TestCase):
             self.logger.info(f"  Getting subset {self.subset_uuid}...")
             response: Subset = self.api.get_subset(self.subset_uuid, _headers=headers)
             assert response is not None
-            self.logger.info(f"  Subset: {response}")
+            log_sample(self.logger, "Subset", response)
         except Exception as e:
             pytest.fail(f"Get subset failed: {e}")
 

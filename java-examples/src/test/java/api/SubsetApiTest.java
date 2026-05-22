@@ -126,6 +126,7 @@ public class SubsetApiTest {
         ResultListSubsetMember response = api.findProjectMembers(idOrUriLabel, subset, query, offset, limit, sort, ascending, active);
         assertNotNull(response);
         assertNotNull(response.getItems());
+        System.out.println("Response: " + response);
         assertTrue(response.getItems().size() >= 0);
         assertTrue(response.getItems().size() <= 5);
         for (SubsetMember item : response.getItems()) {
@@ -156,6 +157,7 @@ public class SubsetApiTest {
         ResultListSubsetMember response = api.findProjectSubsetMembers(idOrUriLabel, subset, query, offset, limit, sort, ascending, active);
         assertNotNull(response);
         assertNotNull(response.getItems());
+        System.out.println("Response: " + response);
         assertTrue(response.getItems().size() >= 0);
         for (SubsetMember item : response.getItems()) {
             assertNotNull(item);
@@ -203,6 +205,7 @@ public class SubsetApiTest {
         ResultListSubset response = api.findSubsets(query, offset, limit, sort, ascending);
         assertNotNull(response);
         assertNotNull(response.getItems());
+        System.out.println("Response: " + response);
         assertTrue(response.getItems().size() >= 0);
         // TODO: test validations
     }
@@ -219,6 +222,7 @@ public class SubsetApiTest {
         String idOrUriLabel = "sandbox";
         List<Subset> response = api.getProjectSubsets(idOrUriLabel);
         assertNotNull(response);
+        System.out.println("Response: " + response);
         assertTrue(response.size() >= 0);
         // check that each item has "sandbox" as publisher
         for (Subset subset : response) {
@@ -241,6 +245,7 @@ public class SubsetApiTest {
         Subset response = api.getSubset(id);
         assertNotNull(response);
         assertNotNull(response.getId());
+        System.out.println("Response: " + response);
 
         assertTrue(response.getId().toString().equals(id));
         // TODO: test validations
