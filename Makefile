@@ -1,6 +1,10 @@
 VERSION ?= 1.0.0
 BUILD_DIR ?= ./build
+ifeq ($(OS),Windows_NT)
 PYTHON ?= python
+else
+PYTHON ?= python3
+endif
 TRIVY_BUILD_DIR ?= $(BUILD_DIR)/trivy
 TRIVY_FLAGS ?=
 
@@ -89,6 +93,7 @@ scan-prepare-python:
 
 scan-java: scan-prepare-java
 	trivy fs $(TRIVY_FLAGS) --scanners vuln java-examples
+	rm java-examples/gradle.lockfile
 
 scan-python: scan-prepare-python
 	trivy fs $(TRIVY_FLAGS) --scanners vuln $(TRIVY_BUILD_DIR)/python
