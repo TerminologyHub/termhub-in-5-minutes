@@ -124,7 +124,7 @@ resolves Gradle dependencies and updates `java-examples/gradle.lockfile`.
 Use `API_URL`, `PROJECT`, and `PYTHON` to override defaults, for example:
 
 ```bash
-make check API_URL=https://dev.terminologyhub.com PROJECT=sandbox PYTHON=python3
+make check API_URL=https://api.terminologyhub.com PROJECT=sandbox PYTHON=python3
 ```
 
 The curl and bash checks print the `API_URL` they are using. If you see a connection refused
