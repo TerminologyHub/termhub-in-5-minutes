@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Thu, May 14, 2026  3:10:44 PM
+Starting ...Mon Dec  7 15:00:01 PST 2026
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 terminology = SNOMEDCT
@@ -16,15 +16,15 @@ code = 73211009
       },
       "items": [
         {
-          "id": "d72890c7-2bc6-4036-8bf2-3ec785c97428",
-          "confidence": 6.359950065612793,
+          "id": "e6e504e1-fcb1-42b9-9f48-ab8693364cf1",
+          "confidence": 6.552406311035156,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "componentId": "267149027",
           "type": "Is a",
@@ -35,7 +35,7 @@ code = 73211009
             "name": "Diabetes mellitus",
             "code": "73211009",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": true,
             "defined": false
@@ -46,7 +46,7 @@ code = 73211009
             "name": "Disorder of glucose metabolism",
             "code": "126877002",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": false,
             "defined": false
@@ -62,15 +62,15 @@ code = 73211009
           }
         },
         {
-          "id": "8c87cbe4-9491-48b5-9c0a-12aada7d538c",
-          "confidence": 6.359950065612793,
+          "id": "36412a12-b72e-45ca-850b-275d8fa1ed80",
+          "confidence": 6.552406311035156,
           "modified": "2012-01-31T00:00:00.000+00:00",
           "created": "2012-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "componentId": "4601709020",
           "type": "Is a",
@@ -81,7 +81,7 @@ code = 73211009
             "name": "Diabetes mellitus",
             "code": "73211009",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": true,
             "defined": false
@@ -92,7 +92,7 @@ code = 73211009
             "name": "Disorder of endocrine system",
             "code": "362969004",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": false,
             "defined": true
@@ -108,15 +108,15 @@ code = 73211009
           }
         },
         {
-          "id": "dd9c4edc-c246-41b7-81e1-88373739f511",
-          "confidence": 6.359950065612793,
+          "id": "cbac8053-572c-4746-87dc-321f78357cfb",
+          "confidence": 6.552406311035156,
           "modified": "2019-07-31T00:00:00.000+00:00",
           "created": "2019-07-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "componentId": "4601710026",
           "type": "other",
@@ -127,7 +127,7 @@ code = 73211009
             "name": "Diabetes mellitus",
             "code": "73211009",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": true,
             "defined": false
@@ -138,7 +138,7 @@ code = 73211009
             "name": "Structure of endocrine system",
             "code": "113331007",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": false,
             "defined": false
@@ -157,6 +157,6 @@ code = 73211009
     }
 
 -----------------------------------------------------
-Finished ...Thu, May 14, 2026  3:10:45 PM
+Finished ...Mon Dec  7 15:00:02 PST 2026
 -----------------------------------------------------
 

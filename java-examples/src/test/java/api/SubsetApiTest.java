@@ -116,7 +116,7 @@ public class SubsetApiTest {
     @Test
     public void findProjectSubsetMembersTest() throws ApiException {
         String idOrUriLabel = "sandbox";
-        String subset = "57d8f6ee-a79c-4dba-b831-8ff6044cdfe6"; // SNOMEDCT_US-MODEL
+        String subset = "54c57e68-d0f8-417e-8246-d8ec48464a97"; // SNOMEDCT_US-MODEL
         String query = "description";
         Integer offset = null;
         Integer limit = 5;
@@ -147,7 +147,7 @@ public class SubsetApiTest {
     @Test
     public void getSubsetMembersTest() throws ApiException {
         String idOrUriLabel = "sandbox";
-        String subset = "57d8f6ee-a79c-4dba-b831-8ff6044cdfe6"; // SNOMEDCT_US-MODEL
+        String subset = "54c57e68-d0f8-417e-8246-d8ec48464a97"; // SNOMEDCT_US-MODEL
         String query = null;
         Integer offset = null;
         Integer limit = null;
@@ -241,7 +241,7 @@ public class SubsetApiTest {
      */
     @Test
     public void getSubsetTest() throws ApiException {
-        String id = "57d8f6ee-a79c-4dba-b831-8ff6044cdfe6";
+        String id = "54c57e68-d0f8-417e-8246-d8ec48464a97";
         Subset response = api.getSubset(id);
         assertNotNull(response);
         assertNotNull(response.getId());

@@ -6680,49 +6680,49 @@
   {
     "local": false,
     "active": true,
-    "name": "Brown-SÃ©quard syndrome due to trauma",
+    "name": "Brown-Séquard syndrome due to trauma",
     "code": "1351832009"
   },
   {
     "local": false,
     "active": true,
-    "name": "Brown-SÃ©quard syndrome due to prolapse of intervertebral disc",
+    "name": "Brown-Séquard syndrome due to prolapse of intervertebral disc",
     "code": "1351833004"
   },
   {
     "local": false,
     "active": true,
-    "name": "Brown-SÃ©quard syndrome due to multiple sclerosis",
+    "name": "Brown-Séquard syndrome due to multiple sclerosis",
     "code": "1351834005"
   },
   {
     "local": false,
     "active": true,
-    "name": "Brown-SÃ©quard syndrome due to decompression sickness",
+    "name": "Brown-Séquard syndrome due to decompression sickness",
     "code": "1351835006"
   },
   {
     "local": false,
     "active": true,
-    "name": "Brown-SÃ©quard syndrome due to neoplastic disease",
+    "name": "Brown-Séquard syndrome due to neoplastic disease",
     "code": "1351839000"
   },
   {
     "local": false,
     "active": true,
-    "name": "Brown-SÃ©quard syndrome caused by radiation",
+    "name": "Brown-Séquard syndrome caused by radiation",
     "code": "1351840003"
   },
   {
     "local": false,
     "active": true,
-    "name": "Brown-SÃ©quard syndrome due to cervical spondylosis",
+    "name": "Brown-Séquard syndrome due to cervical spondylosis",
     "code": "1351841004"
   },
   {
     "local": false,
     "active": true,
-    "name": "Brown-SÃ©quard syndrome due to ischemia",
+    "name": "Brown-Séquard syndrome due to ischemia",
     "code": "1351842006"
   },
   {
@@ -6878,13 +6878,13 @@
   {
     "local": false,
     "active": true,
-    "name": "Brown-SÃ©quard syndrome due to fracture of vertebra",
+    "name": "Brown-Séquard syndrome due to fracture of vertebra",
     "code": "1351921008"
   },
   {
     "local": false,
     "active": true,
-    "name": "Brown-SÃ©quard syndrome due to gunshot wound",
+    "name": "Brown-Séquard syndrome due to gunshot wound",
     "code": "1351922001"
   },
   {
@@ -29714,7 +29714,7 @@
   {
     "local": false,
     "active": true,
-    "name": "Cyto-ChexÂ® blood collection tube",
+    "name": "Cyto-Chex® blood collection tube",
     "code": "961551000124102"
   },
   {

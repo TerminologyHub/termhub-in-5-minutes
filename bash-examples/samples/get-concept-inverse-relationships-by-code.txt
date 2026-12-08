@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Thu, May 14, 2026  3:10:45 PM
+Starting ...Mon Dec  7 15:00:02 PST 2026
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 terminology = SNOMEDCT
@@ -17,15 +17,15 @@ inverse = true
       },
       "items": [
         {
-          "id": "624caca0-d875-4ff1-9924-bdde8b85851f",
-          "confidence": 6.359950065612793,
+          "id": "46f8f967-edec-47c2-9671-e1939115b14c",
+          "confidence": 6.552406311035156,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "componentId": "97229020",
           "type": "Is a",
@@ -36,7 +36,7 @@ inverse = true
             "name": "Entire endocrine system",
             "code": "278876000",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": true,
             "defined": false
@@ -47,7 +47,7 @@ inverse = true
             "name": "Structure of endocrine system",
             "code": "113331007",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": false,
             "defined": false
@@ -63,15 +63,15 @@ inverse = true
           }
         },
         {
-          "id": "ffa28585-ecd9-4d9e-8109-ffb9f3142466",
-          "confidence": 6.359950065612793,
+          "id": "93b5d190-20d7-4106-a309-c00b5da9dc29",
+          "confidence": 6.552406311035156,
           "modified": "2019-07-31T00:00:00.000+00:00",
           "created": "2019-07-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "componentId": "933154024",
           "type": "other",
@@ -82,7 +82,7 @@ inverse = true
             "name": "Disorder of endocrine system",
             "code": "362969004",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": false,
             "defined": true
@@ -93,7 +93,7 @@ inverse = true
             "name": "Structure of endocrine system",
             "code": "113331007",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": false,
             "defined": false
@@ -109,15 +109,15 @@ inverse = true
           }
         },
         {
-          "id": "dd9c4edc-c246-41b7-81e1-88373739f511",
-          "confidence": 6.359950065612793,
+          "id": "cbac8053-572c-4746-87dc-321f78357cfb",
+          "confidence": 6.552406311035156,
           "modified": "2019-07-31T00:00:00.000+00:00",
           "created": "2019-07-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "componentId": "4601710026",
           "type": "other",
@@ -128,7 +128,7 @@ inverse = true
             "name": "Diabetes mellitus",
             "code": "73211009",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": true,
             "defined": false
@@ -139,7 +139,7 @@ inverse = true
             "name": "Structure of endocrine system",
             "code": "113331007",
             "terminology": "SNOMEDCT",
-            "version": "20240101",
+            "version": "20260901",
             "publisher": "SANDBOX",
             "leaf": false,
             "defined": false
@@ -158,6 +158,6 @@ inverse = true
     }
 
 -----------------------------------------------------
-Finished ...Thu, May 14, 2026  3:10:45 PM
+Finished ...Mon Dec  7 15:00:02 PST 2026
 -----------------------------------------------------
 

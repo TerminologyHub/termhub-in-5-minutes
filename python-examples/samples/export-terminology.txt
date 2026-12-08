@@ -1,2 +1,2 @@
 Export terminology sample output:
-SNOMEDCT.zip (206449 bytes)
+SNOMEDCT.zip (239220 bytes)

@@ -1,7 +1,7 @@
 [
   "Diabetic monitoring",
-  "Diabetes mellitus",
   "DM - Diabetes mellitus",
+  "Diabetes mellitus",
   "Diabetic monitoring (procedure)",
   "Diabetes mellitus, NOS",
   "Diabetes mellitus (disorder)",

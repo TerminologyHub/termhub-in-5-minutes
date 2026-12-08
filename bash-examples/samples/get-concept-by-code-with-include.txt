@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Thu, May 14, 2026  3:10:44 PM
+Starting ...Mon Dec  7 15:00:01 PST 2026
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 terminology = SNOMEDCT
@@ -10,8 +10,8 @@ include = parents
   Get concept for SNOMEDCT 73211009:
 
     {
-      "id": "ff74189a-22bc-4b08-aa5e-78ee43ed16b2",
-      "confidence": 5.673330783843994,
+      "id": "7bd78a40-19c5-440a-9a3c-e62b118ec575",
+      "confidence": 5.779720306396484,
       "modified": "2002-01-31T00:00:00.000+00:00",
       "created": "2002-01-31T00:00:00.000+00:00",
       "modifiedBy": "loader",
@@ -20,7 +20,7 @@ include = parents
       "name": "Diabetes mellitus",
       "code": "73211009",
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "leaf": true,
       "defined": false,
@@ -31,7 +31,7 @@ include = parents
           "name": "Disorder of endocrine system",
           "code": "362969004",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "leaf": false,
           "defined": true
@@ -42,7 +42,7 @@ include = parents
           "name": "Disorder of glucose metabolism",
           "code": "126877002",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "leaf": false,
           "defined": false
@@ -51,6 +51,6 @@ include = parents
     }
 
 -----------------------------------------------------
-Finished ...Thu, May 14, 2026  3:10:44 PM
+Finished ...Mon Dec  7 15:00:01 PST 2026
 -----------------------------------------------------
 

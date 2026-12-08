@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Thu, May 14, 2026  3:10:54 PM
+Starting ...Mon Dec  7 15:00:08 PST 2026
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 project = sandbox
@@ -13,7 +13,7 @@ ascending =
   Find mappings: to.name:diabetes
 
     {
-      "total": 2,
+      "total": 469,
       "parameters": {
         "query": "to.name:diabetes",
         "limit": 5,
@@ -21,32 +21,31 @@ ascending =
       },
       "items": [
         {
-          "id": "8e05c2bd-7f77-4cd1-9edd-1c4185d2e818",
-          "confidence": 25.775371551513672,
-          "modified": "2024-08-23T18:59:26.844+00:00",
-          "created": "2024-08-23T18:59:26.844+00:00",
+          "id": "b884e5e9-2ff6-4aa6-b272-3643a8fb7306",
+          "confidence": 20.33540916442871,
+          "modified": "2026-11-25T12:00:57.551+00:00",
+          "created": "2026-11-25T12:00:57.551+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
-          "terminology": "SNOMEDCT_US",
-          "version": "20240301",
+          "terminology": "RXNORM",
+          "version": "10052026",
           "publisher": "SANDBOX",
-          "componentId": "e32ce76e-74df-504f-9a21-03e528c5e7d7",
           "mapset": {
             "local": false,
             "active": true,
-            "abbreviation": "SNOMEDCT_US-ICD10CM",
-            "version": "20240301",
+            "abbreviation": "RXNORM-ATC",
+            "version": "10052026",
             "publisher": "SANDBOX",
-            "code": "6011000124106"
+            "code": "RXNORM-ATC"
           },
           "from": {
             "local": false,
             "active": true,
-            "name": "Diabetes mellitus",
-            "code": "73211009",
-            "terminology": "SNOMEDCT_US",
-            "version": "20240301",
+            "name": "chlorpropamide / metformin",
+            "code": "1007411",
+            "terminology": "RXNORM",
+            "version": "10052026",
             "publisher": "SANDBOX",
             "leaf": true,
             "defined": false
@@ -54,49 +53,42 @@ ascending =
           "to": {
             "local": false,
             "active": true,
-            "name": "Type 2 diabetes mellitus without complications",
-            "code": "E11.9",
-            "terminology": "ICD10CM",
-            "version": "2023",
-            "publisher": "SANDBOX",
-            "leaf": true
+            "name": "DRUGS USED IN DIABETES",
+            "code": "A10",
+            "terminology": "ATC",
+            "version": "2026",
+            "publisher": "NLM",
+            "leaf": false
           },
-          "group": "1",
-          "priority": "2",
-          "rule": "OTHERWISE TRUE",
-          "advice": [
-            "ALWAYS E11.9",
-            "CONSIDER ADDITIONAL CODE TO IDENTIFY SPECIFIC CONDITION OR DISEASE",
-            "DESCENDANTS NOT EXHAUSTIVELY MAPPED"
-          ]
+          "group": "2",
+          "type": "mapped_to"
         },
         {
-          "id": "f012f377-2d76-408e-a107-66378e26fc46",
-          "confidence": 25.775371551513672,
-          "modified": "2024-08-23T18:59:26.845+00:00",
-          "created": "2024-08-23T18:59:26.845+00:00",
+          "id": "5eca7134-e95a-4752-b4b6-5a56ebc8d554",
+          "confidence": 20.33540916442871,
+          "modified": "2026-11-25T12:00:57.551+00:00",
+          "created": "2026-11-25T12:00:57.551+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
-          "terminology": "SNOMEDCT_US",
-          "version": "20240301",
+          "terminology": "RXNORM",
+          "version": "10052026",
           "publisher": "SANDBOX",
-          "componentId": "48160c75-415b-5ead-8160-f215b8274218",
           "mapset": {
             "local": false,
             "active": true,
-            "abbreviation": "SNOMEDCT_US-ICD10CM",
-            "version": "20240301",
+            "abbreviation": "RXNORM-ATC",
+            "version": "10052026",
             "publisher": "SANDBOX",
-            "code": "6011000124106"
+            "code": "RXNORM-ATC"
           },
           "from": {
             "local": false,
             "active": true,
-            "name": "Diabetes mellitus",
-            "code": "73211009",
-            "terminology": "SNOMEDCT_US",
-            "version": "20240301",
+            "name": "metformin / ropinirole",
+            "code": "1008476",
+            "terminology": "RXNORM",
+            "version": "10052026",
             "publisher": "SANDBOX",
             "leaf": true,
             "defined": false
@@ -104,26 +96,149 @@ ascending =
           "to": {
             "local": false,
             "active": true,
-            "name": "Type 1 diabetes mellitus without complications",
-            "code": "E10.9",
-            "terminology": "ICD10CM",
-            "version": "2023",
-            "publisher": "SANDBOX",
-            "leaf": true
+            "name": "DRUGS USED IN DIABETES",
+            "code": "A10",
+            "terminology": "ATC",
+            "version": "2026",
+            "publisher": "NLM",
+            "leaf": false
           },
-          "group": "1",
-          "priority": "1",
-          "rule": "IFA 445518008 | Age at onset of clinical finding (observable entity) | >= 1.0 year AND IFA 445518008 | Age at onset of clinical finding (observable entity) | < 18.0 years",
-          "advice": [
-            "IF AGE AT ONSET OF CLINICAL FINDING ON OR AFTER 1.0 YEAR AND IF AGE AT ONSET OF CLINICAL FINDING BEFORE 18.0 YEARS CHOOSE E10.9",
-            "DESCENDANTS NOT EXHAUSTIVELY MAPPED",
-            "MAP OF SOURCE CONCEPT IS CONTEXT DEPENDENT"
-          ]
+          "group": "2",
+          "type": "mapped_to"
+        },
+        {
+          "id": "f48c4655-5359-49b1-9db9-97fdaecddfed",
+          "confidence": 20.33540916442871,
+          "modified": "2026-11-25T12:00:57.551+00:00",
+          "created": "2026-11-25T12:00:57.551+00:00",
+          "modifiedBy": "loader",
+          "local": false,
+          "active": true,
+          "terminology": "RXNORM",
+          "version": "10052026",
+          "publisher": "SANDBOX",
+          "mapset": {
+            "local": false,
+            "active": true,
+            "abbreviation": "RXNORM-ATC",
+            "version": "10052026",
+            "publisher": "SANDBOX",
+            "code": "RXNORM-ATC"
+          },
+          "from": {
+            "local": false,
+            "active": true,
+            "name": "metformin / saxagliptin Extended Release Oral Tablet",
+            "code": "1043561",
+            "terminology": "RXNORM",
+            "version": "10052026",
+            "publisher": "SANDBOX",
+            "leaf": true,
+            "defined": false
+          },
+          "to": {
+            "local": false,
+            "active": true,
+            "name": "DRUGS USED IN DIABETES",
+            "code": "A10",
+            "terminology": "ATC",
+            "version": "2026",
+            "publisher": "NLM",
+            "leaf": false
+          },
+          "group": "2",
+          "type": "mapped_to"
+        },
+        {
+          "id": "2c8f1412-72a4-400b-8099-37652c945892",
+          "confidence": 20.33540916442871,
+          "modified": "2026-11-25T12:00:57.551+00:00",
+          "created": "2026-11-25T12:00:57.551+00:00",
+          "modifiedBy": "loader",
+          "local": false,
+          "active": true,
+          "terminology": "RXNORM",
+          "version": "10052026",
+          "publisher": "SANDBOX",
+          "mapset": {
+            "local": false,
+            "active": true,
+            "abbreviation": "RXNORM-ATC",
+            "version": "10052026",
+            "publisher": "SANDBOX",
+            "code": "RXNORM-ATC"
+          },
+          "from": {
+            "local": false,
+            "active": true,
+            "name": "metformin / saxagliptin",
+            "code": "1043562",
+            "terminology": "RXNORM",
+            "version": "10052026",
+            "publisher": "SANDBOX",
+            "leaf": true,
+            "defined": false
+          },
+          "to": {
+            "local": false,
+            "active": true,
+            "name": "DRUGS USED IN DIABETES",
+            "code": "A10",
+            "terminology": "ATC",
+            "version": "2026",
+            "publisher": "NLM",
+            "leaf": false
+          },
+          "group": "2",
+          "type": "mapped_to"
+        },
+        {
+          "id": "67c97432-d401-404e-bd8f-679557d727c0",
+          "confidence": 20.33540916442871,
+          "modified": "2026-11-25T12:00:57.551+00:00",
+          "created": "2026-11-25T12:00:57.551+00:00",
+          "modifiedBy": "loader",
+          "local": false,
+          "active": true,
+          "terminology": "RXNORM",
+          "version": "10052026",
+          "publisher": "SANDBOX",
+          "mapset": {
+            "local": false,
+            "active": true,
+            "abbreviation": "RXNORM-ATC",
+            "version": "10052026",
+            "publisher": "SANDBOX",
+            "code": "RXNORM-ATC"
+          },
+          "from": {
+            "local": false,
+            "active": true,
+            "name": "24 HR metformin hydrochloride 1000 MG / saxagliptin 2.5 MG Extended Release Oral Tablet",
+            "code": "1043563",
+            "terminology": "RXNORM",
+            "version": "10052026",
+            "publisher": "SANDBOX",
+            "leaf": true,
+            "defined": false
+          },
+          "to": {
+            "local": false,
+            "active": true,
+            "name": "DRUGS USED IN DIABETES",
+            "code": "A10",
+            "terminology": "ATC",
+            "version": "2026",
+            "publisher": "NLM",
+            "leaf": false
+          },
+          "group": "2",
+          "type": "mapped_to"
         }
       ]
     }
 
 -----------------------------------------------------
-Finished ...Thu, May 14, 2026  3:10:54 PM
+Finished ...Mon Dec  7 15:00:08 PST 2026
 -----------------------------------------------------
 

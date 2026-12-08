@@ -36,7 +36,7 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/CodeSystem/177f2263-fe04-4f1f-b0e6-9b351ab8baa9",
+							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/CodeSystem/f87d8659-499a-41b1-868f-717e6ff09f95",
 							"host": [
 								"{{baseUrl}}"
 							],
@@ -45,7 +45,7 @@
 								"{{idOrUriLabel}}",
 								"fhir",
 								"CodeSystem",
-								"177f2263-fe04-4f1f-b0e6-9b351ab8baa9"
+								"f87d8659-499a-41b1-868f-717e6ff09f95"
 							]
 						}
 					},
@@ -57,7 +57,7 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/CodeSystem?_id=177f2263-fe04-4f1f-b0e6-9b351ab8baa9",
+							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/CodeSystem?_id=f87d8659-499a-41b1-868f-717e6ff09f95",
 							"host": [
 								"{{baseUrl}}"
 							],
@@ -70,7 +70,7 @@
 							"query": [
 								{
 									"key": "_id",
-									"value": "177f2263-fe04-4f1f-b0e6-9b351ab8baa9"
+									"value": "f87d8659-499a-41b1-868f-717e6ff09f95"
 								}
 							]
 						}
@@ -372,7 +372,7 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/CodeSystem/d1aba666-39bf-48ea-b524-c5a47ab1dcf1/$lookup?code=74291-6",
+							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/CodeSystem/e1eac596-ba5d-4139-941f-0ad8bc79ff4d/$lookup?code=74291-6",
 							"host": [
 								"{{baseUrl}}"
 							],
@@ -381,7 +381,7 @@
 								"{{idOrUriLabel}}",
 								"fhir",
 								"CodeSystem",
-								"d1aba666-39bf-48ea-b524-c5a47ab1dcf1",
+								"e1eac596-ba5d-4139-941f-0ad8bc79ff4d",
 								"$lookup"
 							],
 							"query": [
@@ -476,7 +476,7 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/CodeSystem/d1aba666-39bf-48ea-b524-c5a47ab1dcf1/$validate-code?code=74291-6",
+							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/CodeSystem/e1eac596-ba5d-4139-941f-0ad8bc79ff4d/$validate-code?code=74291-6",
 							"host": [
 								"{{baseUrl}}"
 							],
@@ -485,7 +485,7 @@
 								"{{idOrUriLabel}}",
 								"fhir",
 								"CodeSystem",
-								"d1aba666-39bf-48ea-b524-c5a47ab1dcf1",
+								"e1eac596-ba5d-4139-941f-0ad8bc79ff4d",
 								"$validate-code"
 							],
 							"query": [
@@ -551,7 +551,7 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/ValueSet/177f2263-fe04-4f1f-b0e6-9b351ab8baa9_entire",
+							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/ValueSet/f87d8659-499a-41b1-868f-717e6ff09f95_entire",
 							"host": [
 								"{{baseUrl}}"
 							],
@@ -560,7 +560,7 @@
 								"{{idOrUriLabel}}",
 								"fhir",
 								"ValueSet",
-								"177f2263-fe04-4f1f-b0e6-9b351ab8baa9_entire"
+								"f87d8659-499a-41b1-868f-717e6ff09f95_entire"
 							]
 						},
 						"description": "List all the value sets on the server instance"
@@ -573,7 +573,7 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/ValueSet?_id=177f2263-fe04-4f1f-b0e6-9b351ab8baa9_entire",
+							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/ValueSet?_id=f87d8659-499a-41b1-868f-717e6ff09f95_entire",
 							"host": [
 								"{{baseUrl}}"
 							],
@@ -586,7 +586,7 @@
 							"query": [
 								{
 									"key": "_id",
-									"value": "177f2263-fe04-4f1f-b0e6-9b351ab8baa9_entire"
+									"value": "f87d8659-499a-41b1-868f-717e6ff09f95_entire"
 								}
 							]
 						},
@@ -1073,7 +1073,7 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/ConceptMap/2a545e12-04eb-48ee-b988-c17346b4e05f",
+							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/ConceptMap/74848463-29f6-4cb3-8dc6-045ec93f4564",
 							"host": [
 								"{{baseUrl}}"
 							],
@@ -1082,7 +1082,7 @@
 								"{{idOrUriLabel}}",
 								"fhir",
 								"ConceptMap",
-								"2a545e12-04eb-48ee-b988-c17346b4e05f"
+								"74848463-29f6-4cb3-8dc6-045ec93f4564"
 							]
 						},
 						"description": "List all the value sets on the server instance"
@@ -1095,7 +1095,7 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/ConceptMap?_id=2a545e12-04eb-48ee-b988-c17346b4e05f",
+							"raw": "{{baseUrl}}/r5/{{idOrUriLabel}}/fhir/ConceptMap?_id=74848463-29f6-4cb3-8dc6-045ec93f4564",
 							"host": [
 								"{{baseUrl}}"
 							],
@@ -1108,7 +1108,7 @@
 							"query": [
 								{
 									"key": "_id",
-									"value": "2a545e12-04eb-48ee-b988-c17346b4e05f"
+									"value": "74848463-29f6-4cb3-8dc6-045ec93f4564"
 								}
 							]
 						},
