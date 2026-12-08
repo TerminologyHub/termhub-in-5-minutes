@@ -7,33 +7,8 @@
   },
   "items": [
     {
-      "id": "9854500b-dec0-4ede-9b0b-6cc4f9f1df3d",
-      "confidence": 9.246849060058594,
-      "modified": "2017-07-31T00:00:00.000+00:00",
-      "created": "2017-07-31T00:00:00.000+00:00",
-      "modifiedBy": "loader",
-      "local": false,
-      "active": true,
-      "name": "Diabetes mellitus",
-      "terminology": "SNOMEDCT",
-      "version": "20240101",
-      "publisher": "SANDBOX",
-      "componentId": "121589010",
-      "code": "73211009",
-      "conceptId": "73211009",
-      "localeMap": {
-        "en_GB": true,
-        "en": true
-      },
-      "type": "900000000000013009",
-      "attributes": {
-        "caseSignificanceId": "900000000000448009",
-        "moduleId": "900000000000207008"
-      }
-    },
-    {
-      "id": "107bbc60-0f41-43a1-9951-cb4910058499",
-      "confidence": 9.246849060058594,
+      "id": "e81d7f1e-63e7-42c7-9182-7c13b90a222f",
+      "confidence": 9.45918083190918,
       "modified": "2002-01-31T00:00:00.000+00:00",
       "created": "2002-01-31T00:00:00.000+00:00",
       "modifiedBy": "loader",
@@ -41,7 +16,7 @@
       "active": true,
       "name": "DM - Diabetes mellitus",
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "502372015",
       "code": "73211009",
@@ -57,8 +32,33 @@
       }
     },
     {
-      "id": "1b3d9685-f8f3-49ac-8995-4369e5732835",
-      "confidence": 8.964832305908203,
+      "id": "9bf58547-5f17-4163-9765-c793ad6d41ea",
+      "confidence": 9.45918083190918,
+      "modified": "2017-07-31T00:00:00.000+00:00",
+      "created": "2017-07-31T00:00:00.000+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "name": "Diabetes mellitus",
+      "terminology": "SNOMEDCT",
+      "version": "20260901",
+      "publisher": "SANDBOX",
+      "componentId": "121589010",
+      "code": "73211009",
+      "conceptId": "73211009",
+      "localeMap": {
+        "en_GB": true,
+        "en": true
+      },
+      "type": "900000000000013009",
+      "attributes": {
+        "caseSignificanceId": "900000000000448009",
+        "moduleId": "900000000000207008"
+      }
+    },
+    {
+      "id": "28ad66e0-aaae-4207-8473-9e93376928a0",
+      "confidence": 9.178174018859863,
       "modified": "2002-01-31T00:00:00.000+00:00",
       "created": "2002-01-31T00:00:00.000+00:00",
       "modifiedBy": "loader",
@@ -66,7 +66,7 @@
       "active": false,
       "name": "Diabetes mellitus, NOS",
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "121590018",
       "code": "73211009",
@@ -81,8 +81,8 @@
       }
     },
     {
-      "id": "44afa8c2-22ae-468f-91b7-8b0208e2abcd",
-      "confidence": 8.964832305908203,
+      "id": "e7a287c2-8ee5-49d8-84b0-ec5f98b4d572",
+      "confidence": 9.178174018859863,
       "modified": "2017-07-31T00:00:00.000+00:00",
       "created": "2017-07-31T00:00:00.000+00:00",
       "modifiedBy": "loader",
@@ -90,7 +90,7 @@
       "active": true,
       "name": "Diabetes mellitus (disorder)",
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "813575016",
       "code": "73211009",

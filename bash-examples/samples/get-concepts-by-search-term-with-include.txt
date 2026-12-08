@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Thu, May 14, 2026  3:10:46 PM
+Starting ...Mon Dec  7 15:00:03 PST 2026
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 terminology = SNOMEDCT
@@ -14,7 +14,7 @@ ascending =
   Find concepts: (terminology:SNOMEDCT) AND system
 
     {
-      "total": 133,
+      "total": 148,
       "parameters": {
         "query": "(terminology:SNOMEDCT) AND system",
         "limit": 5,
@@ -22,8 +22,37 @@ ascending =
       },
       "items": [
         {
-          "id": "05616fba-6c78-475e-ac9a-3869b208650a",
-          "confidence": 5.855079650878906,
+          "id": "e97896b2-dbff-4563-8332-c590c92b0d07",
+          "confidence": 5.684782981872559,
+          "modified": "2002-01-31T00:00:00.000+00:00",
+          "created": "2002-01-31T00:00:00.000+00:00",
+          "modifiedBy": "loader",
+          "local": false,
+          "active": true,
+          "name": "Systemic circulatory system structure",
+          "code": "51840005",
+          "terminology": "SNOMEDCT",
+          "version": "20260901",
+          "publisher": "SANDBOX",
+          "leaf": false,
+          "defined": false,
+          "parents": [
+            {
+              "local": false,
+              "active": true,
+              "name": "Cardiovascular system subdivision",
+              "code": "118970008",
+              "terminology": "SNOMEDCT",
+              "version": "20260901",
+              "publisher": "SANDBOX",
+              "leaf": false,
+              "defined": false
+            }
+          ]
+        },
+        {
+          "id": "e42ce9f9-697e-4c34-9481-1d2ad58dc83f",
+          "confidence": 5.561038017272949,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
@@ -32,7 +61,7 @@ ascending =
           "name": "Disorder of cardiovascular system",
           "code": "49601007",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "leaf": true,
           "defined": true,
@@ -43,7 +72,7 @@ ascending =
               "name": "Disorder of body system",
               "code": "362965005",
               "terminology": "SNOMEDCT",
-              "version": "20240101",
+              "version": "20260901",
               "publisher": "SANDBOX",
               "leaf": false,
               "defined": true
@@ -54,7 +83,7 @@ ascending =
               "name": "Cardiovascular finding",
               "code": "106063007",
               "terminology": "SNOMEDCT",
-              "version": "20240101",
+              "version": "20260901",
               "publisher": "SANDBOX",
               "leaf": false,
               "defined": true
@@ -62,8 +91,8 @@ ascending =
           ]
         },
         {
-          "id": "75e22513-97d5-4328-806d-6a839fcef2a2",
-          "confidence": 5.840748310089111,
+          "id": "dfaf3015-a105-4b92-a828-6d1c8ff7cdd4",
+          "confidence": 5.543522357940674,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
@@ -72,7 +101,7 @@ ascending =
           "name": "Structure of cardiovascular system",
           "code": "113257007",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "leaf": false,
           "defined": false,
@@ -83,7 +112,7 @@ ascending =
               "name": "Body system structure",
               "code": "91689009",
               "terminology": "SNOMEDCT",
-              "version": "20240101",
+              "version": "20260901",
               "publisher": "SANDBOX",
               "leaf": false,
               "defined": false
@@ -91,8 +120,8 @@ ascending =
           ]
         },
         {
-          "id": "41a874a8-bea3-450e-af00-2755cdbd1d7b",
-          "confidence": 5.827065944671631,
+          "id": "bc1c8dd7-a13a-4aa4-9a98-b2e12e47f2a6",
+          "confidence": 5.528862476348877,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
@@ -101,7 +130,7 @@ ascending =
           "name": "Entire cardiovascular system",
           "code": "278198007",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "leaf": true,
           "defined": false,
@@ -112,7 +141,7 @@ ascending =
               "name": "Structure of cardiovascular system",
               "code": "113257007",
               "terminology": "SNOMEDCT",
-              "version": "20240101",
+              "version": "20260901",
               "publisher": "SANDBOX",
               "leaf": false,
               "defined": false
@@ -123,7 +152,7 @@ ascending =
               "name": "Entire body system",
               "code": "278195005",
               "terminology": "SNOMEDCT",
-              "version": "20240101",
+              "version": "20260901",
               "publisher": "SANDBOX",
               "leaf": false,
               "defined": false
@@ -131,60 +160,31 @@ ascending =
           ]
         },
         {
-          "id": "6d9a7caa-b2ef-4ed9-b40c-4bb22e6fecd6",
-          "confidence": 5.664218425750732,
+          "id": "cdbc1500-dac9-45d4-a108-d736d8601aff",
+          "confidence": 5.507017135620117,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
-          "name": "Structure of endocrine system",
-          "code": "113331007",
+          "name": "Entire systemic circulatory system",
+          "code": "362004009",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
-          "leaf": false,
+          "leaf": true,
           "defined": false,
           "parents": [
             {
               "local": false,
               "active": true,
-              "name": "Structure of breast and/or endocrine system",
-              "code": "305072005",
+              "name": "Systemic circulatory system structure",
+              "code": "51840005",
               "terminology": "SNOMEDCT",
-              "version": "20240101",
+              "version": "20260901",
               "publisher": "SANDBOX",
               "leaf": false,
               "defined": false
-            }
-          ]
-        },
-        {
-          "id": "5ee611cc-ccdf-4abe-92d4-da625d5a4144",
-          "confidence": 5.627072334289551,
-          "modified": "2002-01-31T00:00:00.000+00:00",
-          "created": "2002-01-31T00:00:00.000+00:00",
-          "modifiedBy": "loader",
-          "local": false,
-          "active": true,
-          "name": "Procedure on body system",
-          "code": "118664000",
-          "terminology": "SNOMEDCT",
-          "version": "20240101",
-          "publisher": "SANDBOX",
-          "leaf": false,
-          "defined": true,
-          "parents": [
-            {
-              "local": false,
-              "active": true,
-              "name": "Procedure by site",
-              "code": "362958002",
-              "terminology": "SNOMEDCT",
-              "version": "20240101",
-              "publisher": "SANDBOX",
-              "leaf": false,
-              "defined": true
             }
           ]
         }
@@ -192,6 +192,6 @@ ascending =
     }
 
 -----------------------------------------------------
-Finished ...Thu, May 14, 2026  3:10:46 PM
+Finished ...Mon Dec  7 15:00:03 PST 2026
 -----------------------------------------------------
 

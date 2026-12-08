@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Wed, May 20, 2026  4:28:38 PM
+Starting ...Mon Dec  7 15:02:30 PST 2026
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 terminology_id = 33c1b4dc-bab4-4194-b79b-aafe5e07fd19
@@ -528,7 +528,7 @@ change_type = retired
       {
         "local": false,
         "active": true,
-        "name": "Inverse Klippel TrÃ©naunay syndrome",
+        "name": "Inverse Klippel Trénaunay syndrome",
         "code": "1285323003"
       },
       {
@@ -6636,6 +6636,6 @@ change_type = retired
     ]
 
 -----------------------------------------------------
-Finished ...Wed, May 20, 2026  4:30:14 PM
+Finished ...Mon Dec  7 15:04:51 PST 2026
 -----------------------------------------------------
 

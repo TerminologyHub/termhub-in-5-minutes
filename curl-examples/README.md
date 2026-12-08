@@ -58,7 +58,6 @@ The following examples can be typed into the command line of any terminal that h
 - [Login](#login)
 - [Get terminologies](#get-terminologies)
 - [Get project terminologies](#get-project-terminologies)
-- [Get specific terminology](#get-terminology)
 - [Export terminology](#export-terminology)
 - [Get concept by code](#get-concept-by-code)
 - [Get concept by code with explicit include parameter](#get-concept-by-code-with-explicit-include-parameter)
@@ -137,21 +136,6 @@ curl -H "Authorization: Bearer $token" "$API_URL/project/sandbox/terminology" | 
 ```
 
 See sample payload data from this call in [`samples/get-terminologies-sandbox.txt`](samples/get-terminologies-sandbox.txt)
-
-[Back to Top](#termhub-in-5-minutes-curl-tutorial)
-
-### Get terminology
-
-Return a specific terminology by its terminologyId. The UUID below is an example
-that may or may not work.  The idea is to take one of the terminology ids returned
-by the previous call and you can then look up terminology info specifically for that
-UUID.
-
-```
-curl -H "Authorization: Bearer $token" "$API_URL/terminology/cea50844-dfc4-4baf-98fe-04a9af7d81cc" | jq
-```
-
-See sample payload data from this call in [`samples/get-terminology-hl7fhir.txt`](samples/get-terminology-hl7fhir.txt)
 
 [Back to Top](#termhub-in-5-minutes-curl-tutorial)
 
@@ -348,7 +332,7 @@ by the previous call and you can then look up mapset info specifically for that
 UUID.
 
 ```
-curl -H "Authorization: Bearer $token" "$API_URL/mapset/2a545e12-04eb-48ee-b988-c17346b4e05f" | jq
+curl -H "Authorization: Bearer $token" "$API_URL/mapset/74848463-29f6-4cb3-8dc6-045ec93f4564" | jq
 ```
 
 See sample payload data from this call in [`samples/get-mapset-snomedct_us-icd10cm.txt`](samples/get-mapset-snomedct_us-icd10cm.txt)
@@ -443,7 +427,7 @@ by the previous call and you can then look up subset info specifically for that
 UUID.
 
 ```
-curl -H "Authorization: Bearer $token" "$API_URL/subset/57d8f6ee-a79c-4dba-b831-8ff6044cdfe6" | jq
+curl -H "Authorization: Bearer $token" "$API_URL/subset/54c57e68-d0f8-417e-8246-d8ec48464a97" | jq
 ```
 
 See sample payload data from this call in [`samples/get-subset.txt`](samples/get-subset.txt)

@@ -53,7 +53,7 @@ class Mapset(BaseModel):
     to_version: Optional[StrictStr] = Field(default=None, description="Terminology version that maps in this set are mapped to, e.g. \"20230901\"", alias="toVersion")
     terminology: Optional[StrictStr] = Field(default=None, description="Terminology abbreviation, e.g. \"SNOMEDCT\"")
     description: Optional[StrictStr] = Field(default=None, description="Description of the mapset")
-    attributes: Optional[Dict[str, StrictStr]] = Field(default=None, description="Key/value pairs associated with this object")
+    attributes: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Key/value pairs associated with this object")
     statistics: Optional[Dict[str, StrictInt]] = None
     __properties: ClassVar[List[str]] = ["id", "confidence", "modified", "created", "modifiedBy", "local", "active", "abbreviation", "name", "version", "publisher", "license", "releaseDate", "uri", "latest", "loaded", "code", "fromPublisher", "fromTerminology", "fromVersion", "toPublisher", "toTerminology", "toVersion", "terminology", "description", "attributes", "statistics"]
 

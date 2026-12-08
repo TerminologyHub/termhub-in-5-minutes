@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Thu, May 14, 2026  3:10:56 PM
+Starting ...Mon Dec  7 15:00:09 PST 2026
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 query = 
@@ -7,47 +7,58 @@ offset = 0
 limit = 10
 sort = 
 ascending = 
-id = 78a5a54a-3613-42e3-9c79-aa2909c659ac
+id = 05c739a1-a282-4aa2-a851-d3f73bc35e37
 
   Performing subsets lookup
     {
-      "id": "78a5a54a-3613-42e3-9c79-aa2909c659ac",
-      "confidence": 1.0,
-      "modified": "2026-01-04T18:08:25.217+00:00",
-      "created": "2026-01-04T18:08:25.217+00:00",
+      "id": "05c739a1-a282-4aa2-a851-d3f73bc35e37",
+      "confidence": 6.116762161254883,
+      "modified": "2026-06-20T09:59:21.130+00:00",
+      "created": "2026-06-20T09:59:21.130+00:00",
       "modifiedBy": "loader",
       "local": false,
       "active": true,
-      "abbreviation": "RXNORM-prescribable",
-      "name": "RxNorm Current Prescribable Content",
-      "version": "01052026",
-      "publisher": "NLM",
-      "license": "UMLS",
-      "releaseDate": "2026-01-05",
+      "abbreviation": "SNOMEDCT_ES-CORE",
+      "name": "SNOMEDCT core concepts",
+      "version": "20260210",
+      "publisher": "SNOMEDCT",
+      "license": "SNOMEDCT-TERMHUB",
+      "releaseDate": "2026-02-10",
       "latest": false,
       "loaded": true,
-      "code": "RXNORM-prescribable",
-      "fromPublisher": "NLM",
-      "fromTerminology": "RXNORM",
-      "fromVersion": "01052026",
-      "terminology": "RXNORM",
-      "description": "Subset of currently prescribable drugs found in RxNorm. It is intended to be an approximation of the prescription drugs currently marketed in the US. The subset also includes many over-the-counter drugs. The subset includes only the active RxNorm normalized names, codes (RxCUIs), attributes, and relationships, as well as the FDA structured product label drugs and ingredients and the small set of CMS data.",
+      "code": "900000000000207008",
+      "fromPublisher": "SNOMEDCT",
+      "fromTerminology": "SNOMEDCT_ES",
+      "fromVersion": "20260210",
+      "terminology": "SNOMEDCT_ES",
+      "description": "SNOMED CT core",
       "attributes": {
-        "fhirUri": "http://www.nlm.nih.gov/research/umls/rxnorm?fhir_vs=RXNORM-prescribable",
-        "fhirVersion": "01052026",
-        "fhir-r4-md5hash": "5c48c52e64014ae35fa19cfdfc9aba68",
-        "fhir-r5-length": "1013864",
-        "fhir-r5-md5hash": "5c48c52e64014ae35fa19cfdfc9aba68",
-        "fhir-r4-length": "1013864",
-        "fhirId": "nlm_rxnorm-prescribable_01052026"
+        "fhirUri": "http://snomed.info/sct?fhir_vs=900000000000207008",
+        "fhirVersion": "20260210",
+        "content-native-md5hash": "7b09e3d177ad7c9f4c7552484be01b07",
+        "fhir-r4-md5hash": "b86827501fcd06eedb75806a0792f72f",
+        "content-native-length": "198",
+        "fhir-r4-length": "140784",
+        "fhirId": "snomedct_900000000000207008_20260210",
+        "fhir-r5-length": "140784",
+        "fhir-r5-md5hash": "c6ce8412452bb0c962417f825ee0c260",
+        "content-native-sha256hash": "19e49eaa4d7e4cb2fb4c4677942654fd4a7d6110f31140aed2b8ecbec285de36",
+        "fhir-r4-sha256hash": "bed88713bd665363f7cbe783fa2430ffd44c2186b9d0b4f70c4109fc97471f51",
+        "fhir-r5-sha256hash": "ff4de1da9cbbc63dad6c4c09b43ab7cc734c1dadc42f227b99fc395f7958b891",
+        "fhir-r4-length-json": "912104",
+        "fhir-r4-sha256hash-json": "fb0dbaacbfc1b9dbe00c120e7165f5b358eef1a35726ae28421ce65c065985de",
+        "fhir-r4-md5hash-json": "1b97c4d61728d0cd9ca332126ede8bbd",
+        "fhir-r5-length-json": "912104",
+        "fhir-r5-md5hash-json": "1b97c4d61728d0cd9ca332126ede8bbd",
+        "fhir-r5-sha256hash-json": "fb0dbaacbfc1b9dbe00c120e7165f5b358eef1a35726ae28421ce65c065985de"
       },
       "statistics": {
-        "members": 81944,
-        "membersActive": 81944
+        "members": 526969,
+        "membersActive": 526969
       }
     }
 
 -----------------------------------------------------
-Finished ...Thu, May 14, 2026  3:10:57 PM
+Finished ...Mon Dec  7 15:00:09 PST 2026
 -----------------------------------------------------
 

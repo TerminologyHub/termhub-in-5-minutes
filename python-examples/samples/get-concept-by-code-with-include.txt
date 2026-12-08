@@ -1,7 +1,7 @@
 Concept with include set to full sample output:
 {
-  "id": "ff74189a-22bc-4b08-aa5e-78ee43ed16b2",
-  "confidence": 5.673330783843994,
+  "id": "7bd78a40-19c5-440a-9a3c-e62b118ec575",
+  "confidence": 5.779720306396484,
   "modified": "2002-01-31 00:00:00+00:00",
   "created": "2002-01-31 00:00:00+00:00",
   "modifiedBy": "loader",
@@ -10,37 +10,13 @@ Concept with include set to full sample output:
   "name": "Diabetes mellitus",
   "code": "73211009",
   "terminology": "SNOMEDCT",
-  "version": "20240101",
+  "version": "20260901",
   "publisher": "SANDBOX",
   "leaf": true,
   "defined": false,
   "terms": [
     {
-      "id": "9854500b-dec0-4ede-9b0b-6cc4f9f1df3d",
-      "modified": "2017-07-31 00:00:00+00:00",
-      "created": "2017-07-31 00:00:00+00:00",
-      "modifiedBy": "loader",
-      "local": false,
-      "active": true,
-      "name": "Diabetes mellitus",
-      "terminology": "SNOMEDCT",
-      "version": "20240101",
-      "publisher": "SANDBOX",
-      "componentId": "121589010",
-      "code": "73211009",
-      "conceptId": "73211009",
-      "localeMap": {
-        "en_GB": true,
-        "en": true
-      },
-      "type": "900000000000013009",
-      "attributes": {
-        "caseSignificanceId": "900000000000448009",
-        "moduleId": "900000000000207008"
-      }
-    },
-    {
-      "id": "1b3d9685-f8f3-49ac-8995-4369e5732835",
+      "id": "28ad66e0-aaae-4207-8473-9e93376928a0",
       "modified": "2002-01-31 00:00:00+00:00",
       "created": "2002-01-31 00:00:00+00:00",
       "modifiedBy": "loader",
@@ -48,7 +24,7 @@ Concept with include set to full sample output:
       "active": false,
       "name": "Diabetes mellitus, NOS",
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "121590018",
       "code": "73211009",
@@ -63,7 +39,7 @@ Concept with include set to full sample output:
       }
     },
     {
-      "id": "107bbc60-0f41-43a1-9951-cb4910058499",
+      "id": "e81d7f1e-63e7-42c7-9182-7c13b90a222f",
       "modified": "2002-01-31 00:00:00+00:00",
       "created": "2002-01-31 00:00:00+00:00",
       "modifiedBy": "loader",
@@ -71,7 +47,7 @@ Concept with include set to full sample output:
       "active": true,
       "name": "DM - Diabetes mellitus",
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "502372015",
       "code": "73211009",
@@ -87,7 +63,31 @@ Concept with include set to full sample output:
       }
     },
     {
-      "id": "44afa8c2-22ae-468f-91b7-8b0208e2abcd",
+      "id": "9bf58547-5f17-4163-9765-c793ad6d41ea",
+      "modified": "2017-07-31 00:00:00+00:00",
+      "created": "2017-07-31 00:00:00+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "name": "Diabetes mellitus",
+      "terminology": "SNOMEDCT",
+      "version": "20260901",
+      "publisher": "SANDBOX",
+      "componentId": "121589010",
+      "code": "73211009",
+      "conceptId": "73211009",
+      "localeMap": {
+        "en_GB": true,
+        "en": true
+      },
+      "type": "900000000000013009",
+      "attributes": {
+        "caseSignificanceId": "900000000000448009",
+        "moduleId": "900000000000207008"
+      }
+    },
+    {
+      "id": "e7a287c2-8ee5-49d8-84b0-ec5f98b4d572",
       "modified": "2017-07-31 00:00:00+00:00",
       "created": "2017-07-31 00:00:00+00:00",
       "modifiedBy": "loader",
@@ -95,7 +95,7 @@ Concept with include set to full sample output:
       "active": true,
       "name": "Diabetes mellitus (disorder)",
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "813575016",
       "code": "73211009",
@@ -131,7 +131,7 @@ Concept with include set to full sample output:
       "name": "Disorder of endocrine system",
       "code": "362969004",
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "leaf": false,
       "defined": true
@@ -142,7 +142,7 @@ Concept with include set to full sample output:
       "name": "Disorder of glucose metabolism",
       "code": "126877002",
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "leaf": false,
       "defined": false
@@ -150,15 +150,15 @@ Concept with include set to full sample output:
   ],
   "relationships": [
     {
-      "id": "d72890c7-2bc6-4036-8bf2-3ec785c97428",
-      "confidence": 5.359277725219727,
+      "id": "e6e504e1-fcb1-42b9-9f48-ab8693364cf1",
+      "confidence": 5.551851749420166,
       "modified": "2002-01-31 00:00:00+00:00",
       "created": "2002-01-31 00:00:00+00:00",
       "modifiedBy": "loader",
       "local": false,
       "active": true,
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "267149027",
       "type": "Is a",
@@ -169,7 +169,7 @@ Concept with include set to full sample output:
         "name": "Diabetes mellitus",
         "code": "73211009",
         "terminology": "SNOMEDCT",
-        "version": "20240101",
+        "version": "20260901",
         "publisher": "SANDBOX",
         "leaf": true,
         "defined": false
@@ -180,7 +180,7 @@ Concept with include set to full sample output:
         "name": "Disorder of glucose metabolism",
         "code": "126877002",
         "terminology": "SNOMEDCT",
-        "version": "20240101",
+        "version": "20260901",
         "publisher": "SANDBOX",
         "leaf": false,
         "defined": false
@@ -196,15 +196,15 @@ Concept with include set to full sample output:
       }
     },
     {
-      "id": "8c87cbe4-9491-48b5-9c0a-12aada7d538c",
-      "confidence": 5.359277725219727,
+      "id": "36412a12-b72e-45ca-850b-275d8fa1ed80",
+      "confidence": 5.551851749420166,
       "modified": "2012-01-31 00:00:00+00:00",
       "created": "2012-01-31 00:00:00+00:00",
       "modifiedBy": "loader",
       "local": false,
       "active": true,
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "4601709020",
       "type": "Is a",
@@ -215,7 +215,7 @@ Concept with include set to full sample output:
         "name": "Diabetes mellitus",
         "code": "73211009",
         "terminology": "SNOMEDCT",
-        "version": "20240101",
+        "version": "20260901",
         "publisher": "SANDBOX",
         "leaf": true,
         "defined": false
@@ -226,7 +226,7 @@ Concept with include set to full sample output:
         "name": "Disorder of endocrine system",
         "code": "362969004",
         "terminology": "SNOMEDCT",
-        "version": "20240101",
+        "version": "20260901",
         "publisher": "SANDBOX",
         "leaf": false,
         "defined": true
@@ -242,15 +242,15 @@ Concept with include set to full sample output:
       }
     },
     {
-      "id": "dd9c4edc-c246-41b7-81e1-88373739f511",
-      "confidence": 5.359277725219727,
+      "id": "cbac8053-572c-4746-87dc-321f78357cfb",
+      "confidence": 5.551851749420166,
       "modified": "2019-07-31 00:00:00+00:00",
       "created": "2019-07-31 00:00:00+00:00",
       "modifiedBy": "loader",
       "local": false,
       "active": true,
       "terminology": "SNOMEDCT",
-      "version": "20240101",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "4601710026",
       "type": "other",
@@ -261,7 +261,7 @@ Concept with include set to full sample output:
         "name": "Diabetes mellitus",
         "code": "73211009",
         "terminology": "SNOMEDCT",
-        "version": "20240101",
+        "version": "20260901",
         "publisher": "SANDBOX",
         "leaf": true,
         "defined": false
@@ -272,7 +272,7 @@ Concept with include set to full sample output:
         "name": "Structure of endocrine system",
         "code": "113331007",
         "terminology": "SNOMEDCT",
-        "version": "20240101",
+        "version": "20260901",
         "publisher": "SANDBOX",
         "leaf": false,
         "defined": false

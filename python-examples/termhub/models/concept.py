@@ -57,7 +57,7 @@ class Concept(BaseModel):
     definitions: Optional[List[Definition]] = Field(default=None, description="Textual definitions associated with the concept")
     axioms: Optional[List[Axiom]] = Field(default=None, description="OwL/RDF axioms that express the logical definition")
     identifiers: Optional[List[IdentifierRef]] = Field(default=None, description="Alternate identifiers associated with the concept")
-    attributes: Optional[Dict[str, StrictStr]] = Field(default=None, description="Attribute key/value pairs associated with the concept")
+    attributes: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Attribute key/value pairs associated with the concept")
     highlights: Optional[Dict[str, StrictStr]] = Field(default=None, description="Used by search calls to provide information for highlighting a view of results")
     semantic_types: Optional[List[StrictStr]] = Field(default=None, description="High level semantic types associated with the concept", alias="semanticTypes")
     labels: Optional[List[StrictStr]] = Field(default=None, description="Labels associated with the concept")

@@ -13,15 +13,15 @@ Response: class ResultListConceptRelationship {
             leaf: null
         }
         items: [class ConceptRelationship {
-            id: 624caca0-d875-4ff1-9924-bdde8b85851f
-            confidence: 6.359950065612793
+            id: 46f8f967-edec-47c2-9671-e1939115b14c
+            confidence: 6.552406311035156
             modified: 2002-01-31T00:00Z
             created: 2002-01-31T00:00Z
             modifiedBy: loader
             local: false
             active: true
             terminology: SNOMEDCT
-            version: 20240101
+            version: 20260901
             publisher: SANDBOX
             componentId: 97229020
             type: Is a
@@ -37,7 +37,7 @@ Response: class ResultListConceptRelationship {
                 name: Entire endocrine system
                 code: 278876000
                 terminology: SNOMEDCT
-                version: 20240101
+                version: 20260901
                 publisher: SANDBOX
                 historical: null
                 leaf: true
@@ -55,7 +55,7 @@ Response: class ResultListConceptRelationship {
                 name: Structure of endocrine system
                 code: 113331007
                 terminology: SNOMEDCT
-                version: 20240101
+                version: 20260901
                 publisher: SANDBOX
                 historical: null
                 leaf: false
@@ -70,15 +70,15 @@ Response: class ResultListConceptRelationship {
             group: 0
             attributes: {modifierId=900000000000451002, characteristicTypeId=900000000000011006, moduleId=900000000000207008}
         }, class ConceptRelationship {
-            id: ffa28585-ecd9-4d9e-8109-ffb9f3142466
-            confidence: 6.359950065612793
+            id: 93b5d190-20d7-4106-a309-c00b5da9dc29
+            confidence: 6.552406311035156
             modified: 2019-07-31T00:00Z
             created: 2019-07-31T00:00Z
             modifiedBy: loader
             local: false
             active: true
             terminology: SNOMEDCT
-            version: 20240101
+            version: 20260901
             publisher: SANDBOX
             componentId: 933154024
             type: other
@@ -94,7 +94,7 @@ Response: class ResultListConceptRelationship {
                 name: Disorder of endocrine system
                 code: 362969004
                 terminology: SNOMEDCT
-                version: 20240101
+                version: 20260901
                 publisher: SANDBOX
                 historical: null
                 leaf: false
@@ -112,7 +112,7 @@ Response: class ResultListConceptRelationship {
                 name: Structure of endocrine system
                 code: 113331007
                 terminology: SNOMEDCT
-                version: 20240101
+                version: 20260901
                 publisher: SANDBOX
                 historical: null
                 leaf: false
@@ -127,15 +127,15 @@ Response: class ResultListConceptRelationship {
             group: 1
             attributes: {modifierId=900000000000451002, characteristicTypeId=900000000000011006, moduleId=900000000000207008}
         }, class ConceptRelationship {
-            id: dd9c4edc-c246-41b7-81e1-88373739f511
-            confidence: 6.359950065612793
+            id: cbac8053-572c-4746-87dc-321f78357cfb
+            confidence: 6.552406311035156
             modified: 2019-07-31T00:00Z
             created: 2019-07-31T00:00Z
             modifiedBy: loader
             local: false
             active: true
             terminology: SNOMEDCT
-            version: 20240101
+            version: 20260901
             publisher: SANDBOX
             componentId: 4601710026
             type: other
@@ -151,7 +151,7 @@ Response: class ResultListConceptRelationship {
                 name: Diabetes mellitus
                 code: 73211009
                 terminology: SNOMEDCT
-                version: 20240101
+                version: 20260901
                 publisher: SANDBOX
                 historical: null
                 leaf: true
@@ -169,7 +169,7 @@ Response: class ResultListConceptRelationship {
                 name: Structure of endocrine system
                 code: 113331007
                 terminology: SNOMEDCT
-                version: 20240101
+                version: 20260901
                 publisher: SANDBOX
                 historical: null
                 leaf: false

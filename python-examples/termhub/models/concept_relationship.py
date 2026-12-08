@@ -50,7 +50,7 @@ class ConceptRelationship(BaseModel):
     asserted: Optional[StrictBool] = Field(default=None, description="Indicates whether or not this relationship is in the direction asserted by the terminology.")
     defining: Optional[StrictBool] = Field(default=None, description="Indicates whether or not this relationship is part of the logical definition of the from concept")
     group: Optional[StrictStr] = Field(default=None, description="Represents a value used to group relationships whose semantics are bound together.")
-    attributes: Optional[Dict[str, StrictStr]] = Field(default=None, description="Key/value pairs associated with this object")
+    attributes: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Key/value pairs associated with this object")
     __properties: ClassVar[List[str]] = ["id", "confidence", "modified", "created", "modifiedBy", "local", "active", "terminology", "version", "publisher", "componentId", "type", "additionalType", "from", "to", "toValue", "hierarchical", "historical", "asserted", "defining", "group", "attributes"]
 
     model_config = ConfigDict(
