@@ -41,7 +41,7 @@ class Definition(BaseModel):
     publisher: Optional[StrictStr] = Field(default=None, description="Terminology publisher, e.g. \"SNOMEDCT\"")
     component_id: Optional[StrictStr] = Field(default=None, description="Identifier for this object in the published source terminology", alias="componentId")
     locale_map: Optional[Dict[str, StrictBool]] = Field(default=None, description="Map of language (optionally with locale) to true/false indicating whether this definition is the preferred definition in that language or not.  An entrywith true indicates that it is preferred in that language. An entry with false indicates that it is valid for that language but not preferred.", alias="localeMap")
-    attributes: Optional[Dict[str, StrictStr]] = Field(default=None, description="Key/value pairs associated with this object")
+    attributes: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Key/value pairs associated with this object")
     __properties: ClassVar[List[str]] = ["id", "confidence", "modified", "created", "modifiedBy", "local", "active", "definition", "terminology", "version", "publisher", "componentId", "localeMap", "attributes"]
 
     model_config = ConfigDict(

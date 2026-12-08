@@ -2,7 +2,7 @@ Concept mappings sample output:
 [
   {
     "id": "0d918cb2-0884-4394-8598-3361bc05a7e4",
-    "confidence": 37.77996063232422,
+    "confidence": 37.73627471923828,
     "modified": "2026-11-25 11:57:14.079000+00:00",
     "created": "2026-11-25 11:57:14.079000+00:00",
     "modifiedBy": "loader",
@@ -52,7 +52,7 @@ Concept mappings sample output:
   },
   {
     "id": "bee2a30a-4f58-41c7-b1e1-d02a161cf3cf",
-    "confidence": 37.77996063232422,
+    "confidence": 37.73627471923828,
     "modified": "2026-11-25 11:57:14.079000+00:00",
     "created": "2026-11-25 11:57:14.079000+00:00",
     "modifiedBy": "loader",

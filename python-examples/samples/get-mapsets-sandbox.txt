@@ -2,7 +2,7 @@ Project mapsets sample output:
 [
   {
     "id": "74848463-29f6-4cb3-8dc6-045ec93f4564",
-    "confidence": 9.324563026428223,
+    "confidence": 9.363883972167969,
     "modified": "2026-11-25 11:54:18.572000+00:00",
     "created": "2026-11-25 11:54:18.572000+00:00",
     "modifiedBy": "loader",
@@ -65,7 +65,7 @@ Project mapsets sample output:
   },
   {
     "id": "d2d59cb6-77cb-41aa-8af5-3173af9dc1d5",
-    "confidence": 8.139373779296875,
+    "confidence": 8.085368156433105,
     "modified": "2026-11-25 11:59:50.096000+00:00",
     "created": "2026-11-25 11:59:50.096000+00:00",
     "modifiedBy": "loader",

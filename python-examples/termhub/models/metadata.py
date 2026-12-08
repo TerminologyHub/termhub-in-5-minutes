@@ -43,7 +43,7 @@ class Metadata(BaseModel):
     code: Optional[StrictStr] = Field(default=None, description="Abbreviated code for a metadata item that has a longer name, e.g. \"PT\" for \"Preferred term\"")
     name: Optional[StrictStr] = Field(default=None, description="Longer name of a metadata item")
     rank: Optional[StrictInt] = Field(default=None, description="Rank of this relative to other similar kinds of metadata (primarily used for term type ranking)")
-    attributes: Optional[Dict[str, StrictStr]] = Field(default=None, description="Attribute key/value pairs associated with the concept")
+    attributes: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Attribute key/value pairs associated with the concept")
     __properties: ClassVar[List[str]] = ["id", "confidence", "modified", "created", "modifiedBy", "local", "active", "terminology", "version", "publisher", "model", "field", "code", "name", "rank", "attributes"]
 
     @field_validator('model')

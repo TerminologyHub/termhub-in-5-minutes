@@ -56,7 +56,7 @@ class Subset(BaseModel):
     description: Optional[StrictStr] = Field(default=None, description="Description of the subset")
     expression: Optional[StrictStr] = Field(default=None, description="Concept query used as part of the subsets computable definition")
     query: Optional[StrictStr] = Field(default=None, description="Concept query used as part of the subsets computable definition")
-    attributes: Optional[Dict[str, StrictStr]] = Field(default=None, description="Key/value pairs associated with this object")
+    attributes: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Key/value pairs associated with this object")
     statistics: Optional[Dict[str, StrictInt]] = None
     disjoint_subsets: Optional[List[StrictStr]] = Field(default=None, description="Codes for matching terminology/publiser/version subsets this one is disjoint with", alias="disjointSubsets")
     __properties: ClassVar[List[str]] = ["id", "confidence", "modified", "created", "modifiedBy", "local", "active", "abbreviation", "name", "version", "publisher", "license", "releaseDate", "uri", "latest", "loaded", "code", "fromPublisher", "fromTerminology", "fromVersion", "fromTerminologies", "terminology", "category", "entityType", "description", "expression", "query", "attributes", "statistics", "disjointSubsets"]

@@ -2,7 +2,7 @@ Project subsets sample output:
 [
   {
     "id": "f063c762-aa29-4c1f-b634-b56cbc09fc8d",
-    "confidence": 11.30083179473877,
+    "confidence": 11.61404037475586,
     "modified": "2026-11-25 11:54:18.590000+00:00",
     "created": "2026-11-25 11:54:18.590000+00:00",
     "modifiedBy": "loader",
@@ -49,7 +49,7 @@ Project subsets sample output:
   },
   {
     "id": "42c52101-2bbf-4217-81e6-6c592c796a58",
-    "confidence": 11.30083179473877,
+    "confidence": 11.61404037475586,
     "modified": "2026-11-25 11:54:18.590000+00:00",
     "created": "2026-11-25 11:54:18.590000+00:00",
     "modifiedBy": "loader",
@@ -96,7 +96,7 @@ Project subsets sample output:
   },
   {
     "id": "976b25f5-bc2b-40b8-aba5-55edd2eb004c",
-    "confidence": 11.30083179473877,
+    "confidence": 11.61404037475586,
     "modified": "2026-11-25 11:54:18.590000+00:00",
     "created": "2026-11-25 11:54:18.590000+00:00",
     "modifiedBy": "loader",
@@ -143,7 +143,7 @@ Project subsets sample output:
   },
   {
     "id": "54c57e68-d0f8-417e-8246-d8ec48464a97",
-    "confidence": 11.30083179473877,
+    "confidence": 11.61404037475586,
     "modified": "2026-11-25 11:54:18.590000+00:00",
     "created": "2026-11-25 11:54:18.590000+00:00",
     "modifiedBy": "loader",
@@ -190,7 +190,7 @@ Project subsets sample output:
   },
   {
     "id": "e988d43a-319c-436d-a8ef-014fc9e7e10c",
-    "confidence": 12.36819076538086,
+    "confidence": 12.583761215209961,
     "modified": "2026-11-25 11:59:50.162000+00:00",
     "created": "2026-11-25 11:59:50.162000+00:00",
     "modifiedBy": "loader",

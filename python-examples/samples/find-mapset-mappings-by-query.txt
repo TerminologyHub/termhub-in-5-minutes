@@ -9,7 +9,7 @@ Project mapset mappings sample output:
   "items": [
     {
       "id": "13bf14bc-8cc3-477f-bde8-f51d5419d616",
-      "confidence": 19.671342849731445,
+      "confidence": 19.67215919494629,
       "modified": "2026-11-25 11:57:14.078000+00:00",
       "created": "2026-11-25 11:57:14.078000+00:00",
       "modifiedBy": "loader",
@@ -57,7 +57,7 @@ Project mapset mappings sample output:
     },
     {
       "id": "dba070e5-0d5e-4ffd-9ad4-3a47f35b2eac",
-      "confidence": 19.671342849731445,
+      "confidence": 19.67215919494629,
       "modified": "2026-11-25 11:57:14.079000+00:00",
       "created": "2026-11-25 11:57:14.079000+00:00",
       "modifiedBy": "loader",
@@ -105,7 +105,7 @@ Project mapset mappings sample output:
     },
     {
       "id": "bee2a30a-4f58-41c7-b1e1-d02a161cf3cf",
-      "confidence": 19.671342849731445,
+      "confidence": 19.67215919494629,
       "modified": "2026-11-25 11:57:14.079000+00:00",
       "created": "2026-11-25 11:57:14.079000+00:00",
       "modifiedBy": "loader",
@@ -155,7 +155,7 @@ Project mapset mappings sample output:
     },
     {
       "id": "0d918cb2-0884-4394-8598-3361bc05a7e4",
-      "confidence": 19.671342849731445,
+      "confidence": 19.67215919494629,
       "modified": "2026-11-25 11:57:14.079000+00:00",
       "created": "2026-11-25 11:57:14.079000+00:00",
       "modifiedBy": "loader",

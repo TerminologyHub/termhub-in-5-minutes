@@ -1,6 +1,6 @@
 Mapsets sample output:
 {
-  "total": 322,
+  "total": 323,
   "parameters": {
     "limit": 10,
     "offset": 0
@@ -8,7 +8,7 @@ Mapsets sample output:
   "items": [
     {
       "id": "c4e421a7-09af-4fcb-a413-b709b5f72fa5",
-      "confidence": 1.0015349388122559,
+      "confidence": 1.0014936923980713,
       "modified": "2024-08-31 17:05:36.463000+00:00",
       "created": "2024-08-31 17:05:36.463000+00:00",
       "modifiedBy": "loader",
@@ -69,7 +69,7 @@ Mapsets sample output:
     },
     {
       "id": "312c741b-0253-4658-a075-475c69833f7e",
-      "confidence": 1.0015349388122559,
+      "confidence": 1.0014936923980713,
       "modified": "2026-08-13 04:31:36.771000+00:00",
       "created": "2026-08-13 04:31:36.771000+00:00",
       "modifiedBy": "loader",
@@ -130,7 +130,7 @@ Mapsets sample output:
     },
     {
       "id": "0eddf08a-d60b-488a-8dc6-b8d9f29c7a4c",
-      "confidence": 1.0015349388122559,
+      "confidence": 1.0014936923980713,
       "modified": "2026-08-25 18:52:32.127000+00:00",
       "created": "2026-08-25 18:52:32.127000+00:00",
       "modifiedBy": "loader",
@@ -191,7 +191,7 @@ Mapsets sample output:
     },
     {
       "id": "18d9520a-3d8d-4e7b-a62c-4146179d08a8",
-      "confidence": 1.0015349388122559,
+      "confidence": 1.0014936923980713,
       "modified": "2026-08-13 04:33:01.731000+00:00",
       "created": "2026-08-13 04:33:01.731000+00:00",
       "modifiedBy": "loader",
@@ -252,7 +252,7 @@ Mapsets sample output:
     },
     {
       "id": "c4179aa2-9614-4152-860e-e258596a5134",
-      "confidence": 1.0015349388122559,
+      "confidence": 1.0014936923980713,
       "modified": "2026-09-19 17:00:41.986000+00:00",
       "created": "2026-09-19 17:00:41.986000+00:00",
       "modifiedBy": "loader",
@@ -313,7 +313,7 @@ Mapsets sample output:
     },
     {
       "id": "f373e985-25ec-482a-a9d5-3bd68f08574f",
-      "confidence": 1.0015349388122559,
+      "confidence": 1.0014936923980713,
       "modified": "2026-03-19 01:21:59.115000+00:00",
       "created": "2026-03-19 01:21:59.115000+00:00",
       "modifiedBy": "loader",
@@ -374,7 +374,7 @@ Mapsets sample output:
     },
     {
       "id": "4c446b2a-92d5-46af-a82b-e7f81961e60c",
-      "confidence": 1.0015349388122559,
+      "confidence": 1.0014936923980713,
       "modified": "2026-03-18 23:43:41.583000+00:00",
       "created": "2026-03-18 23:43:41.583000+00:00",
       "modifiedBy": "loader",
@@ -435,7 +435,7 @@ Mapsets sample output:
     },
     {
       "id": "12fdc413-fa9c-429e-b229-23aed7d3e3e7",
-      "confidence": 1.0015349388122559,
+      "confidence": 1.0014936923980713,
       "modified": "2026-03-19 00:48:56.996000+00:00",
       "created": "2026-03-19 00:48:56.996000+00:00",
       "modifiedBy": "loader",
@@ -496,7 +496,7 @@ Mapsets sample output:
     },
     {
       "id": "bf47edb8-08ab-4105-b983-ed896a806bd0",
-      "confidence": 1.0015349388122559,
+      "confidence": 1.0014936923980713,
       "modified": "2026-04-09 21:43:28.060000+00:00",
       "created": "2026-04-09 21:43:28.060000+00:00",
       "modifiedBy": "loader",
@@ -557,7 +557,7 @@ Mapsets sample output:
     },
     {
       "id": "15bb53ab-aacc-4333-be63-1c283a862133",
-      "confidence": 1.0015349388122559,
+      "confidence": 1.0014936923980713,
       "modified": "2024-10-24 17:00:07.134000+00:00",
       "created": "2024-10-24 17:00:07.134000+00:00",
       "modifiedBy": "loader",
