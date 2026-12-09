@@ -1,5 +1,5 @@
 Response: class ResultListMapset {
-        total: 158
+        total: 323
         parameters: class SearchParameters {
             terminology: null
             query: null
@@ -13,285 +13,285 @@ Response: class ResultListMapset {
             leaf: null
         }
         items: [class Mapset {
-            id: df25a75a-f808-4b10-9cf9-370c159a468d
-            confidence: 1.0031496286392212
-            modified: 2025-10-20T21:36:11.570Z
-            created: 2025-10-20T21:36:11.570Z
+            id: c4e421a7-09af-4fcb-a413-b709b5f72fa5
+            confidence: 1.0015301704406738
+            modified: 2024-08-31T17:05:36.463Z
+            created: 2024-08-31T17:05:36.463Z
             modifiedBy: loader
             local: false
             active: true
-            abbreviation: CMS-HCC-ICD10CM-Model_Category_V24
-            name: Mapset from CMS-HCC v24 to ICD10CM 2025
-            version: 2025
-            publisher: CMS
-            license: TERMHUB
-            releaseDate: 2025-01-01
+            abbreviation: SNOMEDCT_US-ICD10CM
+            name: Mapset from SNOMEDCT_US 20240901 to ICD10CM 2024
+            version: 20240901
+            publisher: NLM
+            license: SNOMEDCT-TERMHUB
+            releaseDate: 2024-09-01
             uri: null
-            latest: true
+            latest: false
             loaded: true
-            code: CMS-HCC-ICD10CM-Model_Category_V24
-            fromPublisher: CMS
-            fromTerminology: CMS-HCC
-            fromVersion: v24
+            code: 6011000124106
+            fromPublisher: NLM
+            fromTerminology: SNOMEDCT_US
+            fromVersion: 20240901
             toPublisher: NLM
             toTerminology: ICD10CM
-            toVersion: 2025
-            terminology: CMS-HCC
-            description: Mapset from CMS-HCC v24 to ICD10CM 2025
-            attributes: {complexity=simple, fhirUri=http://terminology.hl7.org/CodeSystem/cmshcc?fhir_cm=CMS-HCC-ICD10CM-Model_Category_V24, fhirFromTerminologyUri=http://terminology.hl7.org/CodeSystem/cmshcc, fhirToTerminologyUri=http://hl7.org/fhir/sid/icd-10-cm, fhirToTerminologyVersion=2025, fhirVersion=2025, fhirFromTerminologyVersion=v24, cardinality=1-N, fhirId=cms_cms-hcc-icd10cm-model_category_v24_2025}
-            statistics: {mappings=10211, uniqueFromCodes=86, mappingsEmptyTarget=0, mappingsActive=10211, uniqueToCodes=9927}
+            toVersion: 2024
+            terminology: SNOMEDCT_US
+            description: ICD-10-CM complex map reference set
+            attributes: {complexity=complex, fhirFromTerminologyUri=http://snomed.info/sct, origin-version=20240901, fhirToTerminologyUri=http://hl7.org/fhir/sid/icd-10-cm, fhirFromTerminologyVersion=20240901, fhir-r4-md5hash=fb7b4c26118d1d725b1d4aa6c3a01f85, origin-terminology=SNOMEDCT_US, fhir-r5-md5hash=88b71ecb692445b215b312f9c75f71a3, content-native-length=12299460, cardinality=N-N, fhirUri=http://snomed.info/sct?fhir_cm=6011000124106, fhirToTerminologyVersion=2024, fhirVersion=20240901, content-native-md5hash=d01bee1e79f04e62ccf230ef801e0925, fhir-r5-length=11634162, fhir-r4-length=11627087, fhirId=nlm_snomedct_us-icd10cm_20240901, content-native-sha256hash=7dbf78415d7f5eabced1c550738abf27d0da22daf25092dfb21f6ef7e19d0381, fhir-r4-sha256hash=33421d9c4f6c108c51392f4904bac4b30a88d5a855d967587fa4f10a9c294bfb, fhir-r5-sha256hash=9a09a5e9eea4e7f7207f71b47fd47544d566bd40c86dc4f6a0cd204def1a6c56, fhir-r4-length-json=174570403, fhir-r4-sha256hash-json=92f45a1f70f6a86d3601f4fa0aa4f78b09f94cedca21ed16f8571bfccfdd3019, fhir-r4-md5hash-json=cea3d32b7907937c4e24838e8f1c8b5a, fhir-r5-length-json=175111341, fhir-r5-md5hash-json=740449395b91122284a472ef769d9581, fhir-r5-sha256hash-json=ee050e689554fa031999fbf991efb589067107f0f486371aa9f349752a4d91de}
+            statistics: {mappings=270434, uniqueFromCodes=134654, mappingsEmptyTarget=26299, mappingsActive=270434, uniqueToCodes=21443}
         }, class Mapset {
-            id: 9d075c90-cc3c-4549-a834-8326f2ad92aa
-            confidence: 1.0031496286392212
-            modified: 2025-10-20T21:36:11.571Z
-            created: 2025-10-20T21:36:11.571Z
+            id: 312c741b-0253-4658-a075-475c69833f7e
+            confidence: 1.0015301704406738
+            modified: 2026-08-13T04:31:36.771Z
+            created: 2026-08-13T04:31:36.771Z
             modifiedBy: loader
             local: false
             active: true
-            abbreviation: CMS-HCC-ICD10CM-Model_Category_V28
-            name: Mapset from CMS-HCC v28 to ICD10CM 2025
-            version: 2025
-            publisher: CMS
+            abbreviation: CVX-CVX-Groups
+            name: Mapset from CVX 20260409 to CVX Groups 20260409
+            version: 20260409
+            publisher: CDC
             license: TERMHUB
-            releaseDate: 2025-01-01
+            releaseDate: 2026-04-09
+            uri: null
+            latest: false
+            loaded: true
+            code: CVX-CVX-Groups
+            fromPublisher: CDC
+            fromTerminology: CVX
+            fromVersion: 20260409
+            toPublisher: CDC
+            toTerminology: CVX
+            toVersion: 20260409
+            terminology: CVX
+            description: Mapset from CVX 20260409 to CVX Groups 20260409
+            attributes: {complexity=simple, origin-version=20260409, fhir-r4-sha256hash=5cde59a63041aa27ede0ff9da2a3454589b0929de5a53bef0c6be2a25b065e69, content-native-length=123689, content-native-sha256hash=4b7032f285b48bbaa56c8b58e903834a55d0b6752ba1e73a6626365d3bf90b18, fhirVersion=20260409, content-native-md5hash=c4027478479626cd1f4f43fa771462b2, fhir-r5-length=4933, fhir-r4-length=4726, fhirId=cdc_cvx-cvx-groups_20260409, fhirFromTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-length-json=69784, fhirToTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-md5hash-json=7828bdd04126a849c507f7497d0a4315, fhirFromTerminologyVersion=20260409, fhir-r4-length-json=63995, fhir-r4-md5hash=162adf736aac3d3e515659d111ef3f88, origin-terminology=CVX, fhir-r4-sha256hash-json=bb550e1b9d9bde4ef122ea8c1b36ef040479fa20c779e3dcff5b7df096f319f7, fhir-r5-md5hash=62f521b76bf88b449ae2a3faca4c8dae, fhir-r4-md5hash-json=6db872d0566ba682db2ad0d21e6e967d, cardinality=N-1, fhirUri=http://hl7.org/fhir/sid/cvx?fhir_cm=CVX-CVX-Groups-instance, fhirToTerminologyVersion=20260409, fhir-r5-sha256hash=4fae00d9210f218c44b6383d91a56e84f238bc6e7327bd18255ee146896087d5, fhir-r5-sha256hash-json=c56eac115a268c1740e3fc8e4b5f731fa981ae4870adb2ccdfdfc2485949c418}
+            statistics: {mappings=219, uniqueFromCodes=193, mappingsEmptyTarget=0, mappingsActive=219, uniqueToCodes=34}
+        }, class Mapset {
+            id: 0eddf08a-d60b-488a-8dc6-b8d9f29c7a4c
+            confidence: 1.0015301704406738
+            modified: 2026-08-25T18:52:32.127Z
+            created: 2026-08-25T18:52:32.127Z
+            modifiedBy: loader
+            local: false
+            active: true
+            abbreviation: CVX-CVX-Groups
+            name: Mapset from CVX 20260812 to CVX Groups 20260812
+            version: 20260812
+            publisher: CDC
+            license: TERMHUB
+            releaseDate: 2026-08-12
+            uri: null
+            latest: false
+            loaded: true
+            code: CVX-CVX-Groups
+            fromPublisher: CDC
+            fromTerminology: CVX
+            fromVersion: 20260812
+            toPublisher: CDC
+            toTerminology: CVX
+            toVersion: 20260812
+            terminology: CVX
+            description: Mapset from CVX 20260812 to CVX Groups 20260812
+            attributes: {complexity=simple, origin-version=20260812, fhir-r4-sha256hash=bb7e6b1f5451edd5faad1b9d4d67f16e18c8157cea4be686b725eac4fd4f7416, content-native-length=126532, content-native-sha256hash=c50e85824f696b57732263e267d05d0bfc8799d6bbf5269f3ffdf58c09b0cd8f, fhirVersion=20260812, content-native-md5hash=1832b209bec941222af56fb0f6a81dcd, fhir-r5-length=5039, fhir-r4-length=4821, fhirId=cdc_cvx-cvx-groups_20260812, fhirFromTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-length-json=70107, fhirToTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-md5hash-json=070d83ae561cc24a02dc616675767b4d, fhirFromTerminologyVersion=20260812, fhir-r4-length-json=64292, fhir-r4-md5hash=4bbb7ba161782f065f2edbdb2a63e018, origin-terminology=CVX, fhir-r4-sha256hash-json=b55a5494de12c4322097b9b9f9cf354dfcd563353f22b8535b20cf84bc360f62, fhir-r5-md5hash=851e819cee5e9c6e7a11a71f5bc24999, fhir-r4-md5hash-json=2b148fd364d7dc4e29dce80d6a6844c6, cardinality=N-1, fhirUri=http://hl7.org/fhir/sid/cvx?fhir_cm=CVX-CVX-Groups-instance, fhirToTerminologyVersion=20260812, fhir-r5-sha256hash=5849bf5290626e32ff2a5b5108bd3e2cb1120f252b371d6657561be95c230272, fhir-r5-sha256hash-json=2c0c5e5475f556a86ee1f6920adc662287afd0fdb21b32ddb59d7bfca0f43fd8}
+            statistics: {mappings=220, uniqueFromCodes=194, mappingsEmptyTarget=0, mappingsActive=220, uniqueToCodes=34}
+        }, class Mapset {
+            id: 18d9520a-3d8d-4e7b-a62c-4146179d08a8
+            confidence: 1.0015301704406738
+            modified: 2026-08-13T04:33:01.731Z
+            created: 2026-08-13T04:33:01.731Z
+            modifiedBy: loader
+            local: false
+            active: true
+            abbreviation: CVX-CVX-Groups
+            name: Mapset from CVX 20260723 to CVX Groups 20260723
+            version: 20260723
+            publisher: CDC
+            license: TERMHUB
+            releaseDate: 2026-07-23
+            uri: null
+            latest: false
+            loaded: true
+            code: CVX-CVX-Groups
+            fromPublisher: CDC
+            fromTerminology: CVX
+            fromVersion: 20260723
+            toPublisher: CDC
+            toTerminology: CVX
+            toVersion: 20260723
+            terminology: CVX
+            description: Mapset from CVX 20260723 to CVX Groups 20260723
+            attributes: {complexity=simple, origin-version=20260723, fhir-r4-sha256hash=43e06c69629af0ca46defb17370cac3afa9a621cb96fe994da973ebfe1f3ab80, content-native-length=125961, content-native-sha256hash=e18e2dc47e55cbf9f8ea34ca96a7af2d690fe1554c5f6557b194dbe6511abe58, fhirVersion=20260723, content-native-md5hash=664b279c98f7aed6c5c1b62a338439d8, fhir-r5-length=4954, fhir-r4-length=4703, fhirId=cdc_cvx-cvx-groups_20260723, fhirFromTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-length-json=69784, fhirToTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-md5hash-json=a6a4a6c4262958e55ac1d20b34b059e4, fhirFromTerminologyVersion=20260723, fhir-r4-length-json=63995, fhir-r4-md5hash=afcbcf53b1c9bf99d7bf18a54e5b932e, origin-terminology=CVX, fhir-r4-sha256hash-json=c7366627980e0303c41da6aed9dab3ed736287d1a4bf233e7e7f111c165b760a, fhir-r5-md5hash=8c3b3ee3d4280da7ff4aa89e7cfab2f8, fhir-r4-md5hash-json=ffce8bba4c964e7715cbdd808ff786c2, cardinality=N-1, fhirUri=http://hl7.org/fhir/sid/cvx?fhir_cm=CVX-CVX-Groups-instance, fhirToTerminologyVersion=20260723, fhir-r5-sha256hash=b667351c2cce0056ee33d40a1ebd168cbc241dacffa7c7096d8f2b805f2f14a8, fhir-r5-sha256hash-json=1a01902c3b878216f5b179c4a0a9c02ec68f2a7237507d1e4a1640a4e1851f3e}
+            statistics: {mappings=219, uniqueFromCodes=193, mappingsEmptyTarget=0, mappingsActive=219, uniqueToCodes=34}
+        }, class Mapset {
+            id: c4179aa2-9614-4152-860e-e258596a5134
+            confidence: 1.0015301704406738
+            modified: 2026-09-19T17:00:41.986Z
+            created: 2026-09-19T17:00:41.986Z
+            modifiedBy: loader
+            local: false
+            active: true
+            abbreviation: CVX-CVX-Groups
+            name: Mapset from CVX 20260910 to CVX Groups 20260910
+            version: 20260910
+            publisher: CDC
+            license: TERMHUB
+            releaseDate: 2026-09-10
             uri: null
             latest: true
             loaded: true
-            code: CMS-HCC-ICD10CM-Model_Category_V28
-            fromPublisher: CMS
-            fromTerminology: CMS-HCC
-            fromVersion: v28
-            toPublisher: NLM
-            toTerminology: ICD10CM
-            toVersion: 2025
-            terminology: CMS-HCC
-            description: Mapset from CMS-HCC v28 to ICD10CM 2025
-            attributes: {complexity=simple, fhirUri=http://terminology.hl7.org/CodeSystem/cmshcc?fhir_cm=CMS-HCC-ICD10CM-Model_Category_V28, fhirFromTerminologyUri=http://terminology.hl7.org/CodeSystem/cmshcc, fhirToTerminologyUri=http://hl7.org/fhir/sid/icd-10-cm, fhirToTerminologyVersion=2025, fhirVersion=2025, fhirFromTerminologyVersion=v28, cardinality=1-N, fhirId=cms_cms-hcc-icd10cm-model_category_v28_2025}
-            statistics: {mappings=8183, uniqueFromCodes=115, mappingsEmptyTarget=0, mappingsActive=8183, uniqueToCodes=7903}
+            code: CVX-CVX-Groups
+            fromPublisher: CDC
+            fromTerminology: CVX
+            fromVersion: 20260910
+            toPublisher: CDC
+            toTerminology: CVX
+            toVersion: 20260910
+            terminology: CVX
+            description: Mapset from CVX 20260910 to CVX Groups 20260910
+            attributes: {complexity=simple, origin-version=20260910, fhir-r4-sha256hash=c6c5e84d9c02536fd68b3fc2e4da3a300a62e244f161a1c04112a46863bdf1fb, content-native-length=128189, content-native-sha256hash=293dc5d4ff049123b3c3eafb4cb51f2a26ee561701fc58c17263e8d9da1c3860, fhirVersion=20260910, content-native-md5hash=a7f723bb71c32b6b76536232960004c3, fhir-r5-length=4920, fhir-r4-length=4699, fhirId=cdc_cvx-cvx-groups_20260910, fhirFromTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-length-json=70107, fhirToTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-md5hash-json=199ae43f55f7d78a952b54b6420d8859, fhirFromTerminologyVersion=20260910, fhir-r4-length-json=64292, fhir-r4-md5hash=0c2c21582bcf97344a4bf5d89c674ecc, origin-terminology=CVX, fhir-r5-md5hash=72740d499957fe311520418489380aa5, fhir-r4-sha256hash-json=e4a692021007c6112a554da2d49a2d8513bb1d6fd3e6bdbbcaa6b8bc75d857d6, fhir-r4-md5hash-json=8335b3552fc1dc5f69907f1b62b7b13d, cardinality=N-1, fhirUri=http://hl7.org/fhir/sid/cvx?fhir_cm=CVX-CVX-Groups-instance, fhirToTerminologyVersion=20260910, fhir-r5-sha256hash=f8c4a78b0ea81022503ecfdc71c98a2282440ef7c199956cd4cb7695881e24c2, fhir-r5-sha256hash-json=a648fdab20857e3cd10a0564ca6e95ece8122453716bcbcb9b99034f4e5b2d57}
+            statistics: {mappings=220, uniqueFromCodes=194, mappingsEmptyTarget=0, mappingsActive=220, uniqueToCodes=34}
         }, class Mapset {
-            id: 55e61cd6-3625-451a-9d8b-481da2484eeb
-            confidence: 1.0031496286392212
-            modified: 2026-01-04T18:08:25.173Z
-            created: 2026-01-04T18:08:25.173Z
+            id: f373e985-25ec-482a-a9d5-3bd68f08574f
+            confidence: 1.0015301704406738
+            modified: 2026-03-19T01:21:59.115Z
+            created: 2026-03-19T01:21:59.115Z
             modifiedBy: loader
             local: false
             active: true
-            abbreviation: ATC-RXNORM
-            name: Mapset from ATC 2025_02_10_25_09_02 to RXNORM 01052026
-            version: 01052026
-            publisher: NLM
-            license: UMLS
-            releaseDate: 2026-01-05
-            uri: null
-            latest: false
-            loaded: true
-            code: ATC-RXNORM
-            fromPublisher: NLM
-            fromTerminology: ATC
-            fromVersion: 2025_02_10_25_09_02
-            toPublisher: NLM
-            toTerminology: RXNORM
-            toVersion: 01052026
-            terminology: RXNORM
-            description: Mapset from ATC 2025_02_10_25_09_02 to RXNORM 01052026
-            attributes: {complexity=simple, fhirFromTerminologyUri=http://www.whocc.no/atc, origin-version=01052026, fhirToTerminologyUri=http://www.nlm.nih.gov/research/umls/rxnorm, fhirFromTerminologyVersion=2025_02_10_25_09_02, origin-terminology=RXNORM, content-native-length=342, cardinality=N-1, fhirUri=http://www.nlm.nih.gov/research/umls/rxnorm?fhir_cm=ATC-RXNORM, fhirToTerminologyVersion=01052026, fhirVersion=01052026, content-native-md5hash=e6fd03fdfb683301a304ead2a57ac7a0, fhirId=nlm_atc-rxnorm_01052026}
-            statistics: {mappings=459707, uniqueFromCodes=4854, mappingsEmptyTarget=0, mappingsActive=459707, uniqueToCodes=91193}
-        }, class Mapset {
-            id: d299a2b1-f2bf-4f49-b887-7f47605f3ab9
-            confidence: 1.0031496286392212
-            modified: 2025-10-20T21:36:11.570Z
-            created: 2025-10-20T21:36:11.570Z
-            modifiedBy: loader
-            local: false
-            active: true
-            abbreviation: ICD10CM-CMS-HCC-Model_Category_V24
-            name: Mapset from ICD10CM 2025 to CMS-HCC v24
-            version: 2025
-            publisher: CMS
+            abbreviation: CVX-NDC
+            name: Mapset from CVX 20240729 to NDC 20240503
+            version: 20240729
+            publisher: CDC
             license: TERMHUB
-            releaseDate: 2025-01-01
+            releaseDate: 2024-07-29
             uri: null
-            latest: true
+            latest: false
             loaded: true
-            code: ICD10CM-CMS-HCC-Model_Category_V24
-            fromPublisher: NLM
-            fromTerminology: ICD10CM
-            fromVersion: 2025
-            toPublisher: CMS
-            toTerminology: CMS-HCC
-            toVersion: v24
-            terminology: CMS-HCC
-            description: Mapset from ICD10CM 2025 to CMS-HCC v24
-            attributes: {complexity=simple, fhirFromTerminologyUri=http://hl7.org/fhir/sid/icd-10-cm, fhirToTerminologyUri=http://terminology.hl7.org/CodeSystem/cmshcc, fhirFromTerminologyVersion=2025, fhir-r4-md5hash=148ca6906688ed711c4e53bc3648ab0b, fhir-r5-md5hash=a84ff6d1023c4521495c73c6e4890a56, cardinality=N-1, fhirUri=http://terminology.hl7.org/CodeSystem/cmshcc?fhir_cm=ICD10CM-CMS-HCC-Model_Category_V24, fhirToTerminologyVersion=v24, fhirVersion=2025, fhir-r5-length=2770257, fhir-r4-length=2749630, fhirId=cms_icd10cm-cms-hcc-model_category_v24_2025}
-            statistics: {mappings=10211, uniqueFromCodes=9927, mappingsEmptyTarget=0, mappingsActive=10211, uniqueToCodes=86}
+            code: CVX-NDC
+            fromPublisher: CDC
+            fromTerminology: CVX
+            fromVersion: 20240729
+            toPublisher: FDA
+            toTerminology: NDC
+            toVersion: 20240503
+            terminology: CVX
+            description: Mapset from CVX 20240729 to NDC 20240503
+            attributes: {complexity=simple, origin-version=20240729, fhir-r4-sha256hash=864281bf4cea96f4330da9a2fbcc0532c77a16dc792ae92840219c5a995de4a4, content-native-length=109327, content-native-sha256hash=b2da8aaf9afdd4d86cfc96933d78a08b7549bb21fa9f3889f16c124451490941, fhirVersion=20240729, content-native-md5hash=26a27fd7b915c7c50464d586fbfff673, fhir-r5-length=10080, fhir-r4-length=10029, fhirId=cdc_cvx-ndc_20240729, fhirFromTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-length-json=108980, fhirToTerminologyUri=http://hl7.org/fhir/sid/ndc, fhir-r5-md5hash-json=d6c249160503a72719d7572c73bd0f97, fhirFromTerminologyVersion=20240729, fhir-r4-length-json=108558, fhir-r4-md5hash=811b956739e4061680a98a7bf91e4992, origin-terminology=CVX, fhir-r5-md5hash=85754af39e80123f3d4cc535acfbd947, fhir-r4-sha256hash-json=f9a9e5941aa1ed071d58765a649caeb76dec730ec99d88857b473311d35b6516, fhir-r4-md5hash-json=adeeedf7b4506f078abb3b2aa4dac2f3, cardinality=1-N, fhirUri=http://hl7.org/fhir/sid/cvx?fhir_cm=CVX-NDC, fhirToTerminologyVersion=20240503, fhir-r5-sha256hash=0ddf1d540b351dd94fe718c9cdec5a70b6b4888f7d29e211a458b3e7740607aa, fhir-r5-sha256hash-json=4181f768f7e3c7680a894fe1f64765143624b55519b838f1f309b8a2a25b3b56}
+            statistics: {mappings=167, uniqueFromCodes=83, mappingsEmptyTarget=0, mappingsActive=167, uniqueToCodes=167}
         }, class Mapset {
-            id: 12afbb66-3c45-4085-a8de-03cbd83c9355
-            confidence: 1.0031496286392212
-            modified: 2025-10-20T21:36:11.571Z
-            created: 2025-10-20T21:36:11.571Z
+            id: 4c446b2a-92d5-46af-a82b-e7f81961e60c
+            confidence: 1.0015301704406738
+            modified: 2026-03-18T23:43:41.583Z
+            created: 2026-03-18T23:43:41.583Z
             modifiedBy: loader
             local: false
             active: true
-            abbreviation: ICD10CM-CMS-HCC-Model_Category_V28
-            name: Mapset from ICD10CM 2025 to CMS-HCC v28
-            version: 2025
-            publisher: CMS
+            abbreviation: CVX-NDC
+            name: Mapset from CVX 20240515 to NDC 20240503
+            version: 20240515
+            publisher: CDC
             license: TERMHUB
-            releaseDate: 2025-01-01
-            uri: null
-            latest: true
-            loaded: true
-            code: ICD10CM-CMS-HCC-Model_Category_V28
-            fromPublisher: NLM
-            fromTerminology: ICD10CM
-            fromVersion: 2025
-            toPublisher: CMS
-            toTerminology: CMS-HCC
-            toVersion: v28
-            terminology: CMS-HCC
-            description: Mapset from ICD10CM 2025 to CMS-HCC v28
-            attributes: {complexity=simple, fhirFromTerminologyUri=http://hl7.org/fhir/sid/icd-10-cm, fhirToTerminologyUri=http://terminology.hl7.org/CodeSystem/cmshcc, fhirFromTerminologyVersion=2025, fhir-r4-md5hash=c4a08144779c7174a31acc62af1662ec, fhir-r5-md5hash=a8f08a90a4f60377432abc3b52656dce, cardinality=N-1, fhirUri=http://terminology.hl7.org/CodeSystem/cmshcc?fhir_cm=ICD10CM-CMS-HCC-Model_Category_V28, fhirToTerminologyVersion=v28, fhirVersion=2025, fhir-r5-length=2271066, fhir-r4-length=2254495, fhirId=cms_icd10cm-cms-hcc-model_category_v28_2025}
-            statistics: {mappings=8183, uniqueFromCodes=7903, mappingsEmptyTarget=0, mappingsActive=8183, uniqueToCodes=115}
-        }, class Mapset {
-            id: 8ef94ef5-4e4e-48a3-a398-b13a9750b400
-            confidence: 1.0031496286392212
-            modified: 2025-02-02T18:08:08.901Z
-            created: 2025-02-02T18:08:08.901Z
-            modifiedBy: loader
-            local: false
-            active: true
-            abbreviation: ATC-RXNORM
-            name: Mapset from ATC 2024_01_19_24_09_03 to RXNORM 02032025
-            version: 02032025
-            publisher: NLM
-            license: UMLS
-            releaseDate: 2025-02-03
+            releaseDate: 2024-05-15
             uri: null
             latest: false
             loaded: true
-            code: ATC-RXNORM
-            fromPublisher: NLM
-            fromTerminology: ATC
-            fromVersion: 2024_01_19_24_09_03
-            toPublisher: NLM
-            toTerminology: RXNORM
-            toVersion: 02032025
-            terminology: RXNORM
-            description: Mapset from ATC 2024_01_19_24_09_03 to RXNORM 02032025
-            attributes: {complexity=simple, fhirFromTerminologyUri=http://www.whocc.no/atc, origin-version=02032025, fhirToTerminologyUri=http://www.nlm.nih.gov/research/umls/rxnorm, fhirFromTerminologyVersion=2024_01_19_24_09_03, origin-terminology=RXNORM, content-native-length=342, cardinality=N-1, fhirUri=http://www.nlm.nih.gov/research/umls/rxnorm?fhir_cm=ATC-RXNORM, fhirToTerminologyVersion=02032025, fhirVersion=02032025, content-native-md5hash=d912f3080a81462f466d0b50ee0d9c28, fhirId=nlm_atc-rxnorm_02032025}
-            statistics: {mappings=449339, uniqueFromCodes=4799, mappingsEmptyTarget=0, mappingsActive=449339, uniqueToCodes=89427}
+            code: CVX-NDC
+            fromPublisher: CDC
+            fromTerminology: CVX
+            fromVersion: 20240515
+            toPublisher: FDA
+            toTerminology: NDC
+            toVersion: 20240503
+            terminology: CVX
+            description: Mapset from CVX 20240515 to NDC 20240503
+            attributes: {complexity=simple, origin-version=20240515, fhir-r4-sha256hash=d8e7b7c8b8c8db700302c09e32c9727f4e6f14260bcd0dd47b0ea3e0bdc12431, content-native-length=106043, content-native-sha256hash=8d1d630819be9485bf66850319a1c06210096fad71ea009b5d7404d9d338ea4a, fhirVersion=20240515, content-native-md5hash=3ee6ebb0ff1385d6f5d1294004266267, fhir-r5-length=10170, fhir-r4-length=10110, fhirId=cdc_cvx-ndc_20240515, fhirFromTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-length-json=108980, fhirToTerminologyUri=http://hl7.org/fhir/sid/ndc, fhir-r5-md5hash-json=7c26d42c88e01e3fdd776322c5d272b2, fhirFromTerminologyVersion=20240515, fhir-r4-length-json=108558, fhir-r4-md5hash=7246e93729bde5ff4d49ccf386934389, origin-terminology=CVX, fhir-r5-md5hash=471599637f2ab15646c34792bf971071, fhir-r4-sha256hash-json=70eb5e572f16b5267fb9fa259837ab62031916a1d72800ea9250944e86663670, fhir-r4-md5hash-json=8080f36dba427777c2ca9e432aeaed0a, cardinality=1-N, fhirUri=http://hl7.org/fhir/sid/cvx?fhir_cm=CVX-NDC, fhirToTerminologyVersion=20240503, fhir-r5-sha256hash=d8003640bfa663f34f0a149c35bc5f6a84c473b814ebc8a7e57d72aaaba792e2, fhir-r5-sha256hash-json=9e794f825c848d6ac37ca0b44e45cd38aa9d125eeb0e8812aab521ff0d0c0de6}
+            statistics: {mappings=167, uniqueFromCodes=83, mappingsEmptyTarget=0, mappingsActive=167, uniqueToCodes=167}
         }, class Mapset {
-            id: 281cfcda-8ab9-4043-828d-4a3fb43ad641
-            confidence: 1.0031496286392212
-            modified: 2025-05-04T17:08:24.260Z
-            created: 2025-05-04T17:08:24.260Z
+            id: 12fdc413-fa9c-429e-b229-23aed7d3e3e7
+            confidence: 1.0015301704406738
+            modified: 2026-03-19T00:48:56.996Z
+            created: 2026-03-19T00:48:56.996Z
             modifiedBy: loader
             local: false
             active: true
-            abbreviation: ATC-RXNORM
-            name: Mapset from ATC 2024_01_19_24_09_03 to RXNORM 05052025
-            version: 05052025
-            publisher: NLM
-            license: UMLS
-            releaseDate: 2025-05-05
+            abbreviation: CVX-NDC
+            name: Mapset from CVX 20240612 to NDC 20240503
+            version: 20240612
+            publisher: CDC
+            license: TERMHUB
+            releaseDate: 2024-06-12
             uri: null
             latest: false
             loaded: true
-            code: ATC-RXNORM
-            fromPublisher: NLM
-            fromTerminology: ATC
-            fromVersion: 2024_01_19_24_09_03
-            toPublisher: NLM
-            toTerminology: RXNORM
-            toVersion: 05052025
-            terminology: RXNORM
-            description: Mapset from ATC 2024_01_19_24_09_03 to RXNORM 05052025
-            attributes: {complexity=simple, fhirFromTerminologyUri=http://www.whocc.no/atc, origin-version=05052025, fhirToTerminologyUri=http://www.nlm.nih.gov/research/umls/rxnorm, fhirFromTerminologyVersion=2024_01_19_24_09_03, origin-terminology=RXNORM, content-native-length=342, cardinality=N-1, fhirUri=http://www.nlm.nih.gov/research/umls/rxnorm?fhir_cm=ATC-RXNORM, fhirToTerminologyVersion=05052025, fhirVersion=05052025, content-native-md5hash=b6750355db90cd1a474c870823568a4f, fhirId=nlm_atc-rxnorm_05052025}
-            statistics: {mappings=449051, uniqueFromCodes=4806, mappingsEmptyTarget=0, mappingsActive=449051, uniqueToCodes=89253}
+            code: CVX-NDC
+            fromPublisher: CDC
+            fromTerminology: CVX
+            fromVersion: 20240612
+            toPublisher: FDA
+            toTerminology: NDC
+            toVersion: 20240503
+            terminology: CVX
+            description: Mapset from CVX 20240612 to NDC 20240503
+            attributes: {complexity=simple, origin-version=20240612, fhir-r4-sha256hash=e96d4f8a11051ebfa094ceb6eeccd68f9de9ab141123fee5772d965cfef7a1ab, content-native-length=106365, content-native-sha256hash=03aa9004d18a5c2d38c7a3aea04d9e3c8c0c5d11043817c6144b18388959f467, fhirVersion=20240612, content-native-md5hash=6045e1cb153f6b4cdfacaeba5fefc927, fhir-r5-length=10013, fhir-r4-length=9958, fhirId=cdc_cvx-ndc_20240612, fhirFromTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-length-json=108980, fhirToTerminologyUri=http://hl7.org/fhir/sid/ndc, fhir-r5-md5hash-json=1778d3b408085947398d5cdc6058d9a3, fhirFromTerminologyVersion=20240612, fhir-r4-length-json=108558, fhir-r4-md5hash=a6e07911626abfb72d2e313aba4b5c02, origin-terminology=CVX, fhir-r5-md5hash=ae56d4d19768b2279bfbfb45a0d16b0b, fhir-r4-sha256hash-json=e0421e7142b246a827bea08fcd73285aac3997df09ba0b9dae26e72de297aa03, fhir-r4-md5hash-json=68fbc54f83a5f103cfe93fb7e5ec473d, cardinality=1-N, fhirUri=http://hl7.org/fhir/sid/cvx?fhir_cm=CVX-NDC, fhirToTerminologyVersion=20240503, fhir-r5-sha256hash=fcf8145a25a2487edbd7744478c5b5ecba9f2b968656ad30dd32efb7088a1f9e, fhir-r5-sha256hash-json=ac8e8b4ce9f875d4780326cdf1edd7446faa752d38306e471f532c5445232981}
+            statistics: {mappings=167, uniqueFromCodes=83, mappingsEmptyTarget=0, mappingsActive=167, uniqueToCodes=167}
         }, class Mapset {
-            id: dceecdae-6f4a-4d36-92ac-046edba77a96
-            confidence: 1.0031496286392212
-            modified: 2025-06-01T18:18:21.581Z
-            created: 2025-06-01T18:18:21.581Z
+            id: bf47edb8-08ab-4105-b983-ed896a806bd0
+            confidence: 1.0015301704406738
+            modified: 2026-04-09T21:43:28.060Z
+            created: 2026-04-09T21:43:28.060Z
             modifiedBy: loader
             local: false
             active: true
-            abbreviation: ATC-RXNORM
-            name: Mapset from ATC 2025_02_10 to RXNORM 06022025
-            version: 06022025
-            publisher: NLM
-            license: UMLS
-            releaseDate: 2025-06-02
+            abbreviation: CVX-NDC
+            name: Mapset from CVX 20240806 to NDC 20240503
+            version: 20240806
+            publisher: CDC
+            license: TERMHUB
+            releaseDate: 2024-08-06
             uri: null
             latest: false
             loaded: true
-            code: ATC-RXNORM
-            fromPublisher: NLM
-            fromTerminology: ATC
-            fromVersion: 2025_02_10
-            toPublisher: NLM
-            toTerminology: RXNORM
-            toVersion: 06022025
-            terminology: RXNORM
-            description: Mapset from ATC 2025_02_10 to RXNORM 06022025
-            attributes: {complexity=simple, fhirFromTerminologyUri=http://www.whocc.no/atc, origin-version=06022025, fhirToTerminologyUri=http://www.nlm.nih.gov/research/umls/rxnorm, fhirFromTerminologyVersion=2025_02_10, origin-terminology=RXNORM, content-native-length=342, cardinality=N-1, fhirUri=http://www.nlm.nih.gov/research/umls/rxnorm?fhir_cm=ATC-RXNORM, fhirToTerminologyVersion=06022025, fhirVersion=06022025, content-native-md5hash=387be353c4731724c5853f0855485d86, fhirId=nlm_atc-rxnorm_06022025}
-            statistics: {mappings=452020, uniqueFromCodes=4846, mappingsEmptyTarget=0, mappingsActive=452020, uniqueToCodes=89968}
+            code: CVX-NDC
+            fromPublisher: CDC
+            fromTerminology: CVX
+            fromVersion: 20240806
+            toPublisher: FDA
+            toTerminology: NDC
+            toVersion: 20240503
+            terminology: CVX
+            description: Mapset from CVX 20240806 to NDC 20240503
+            attributes: {complexity=simple, origin-version=20240806, fhir-r4-sha256hash=6ab7c7c2f428ed1228d51e62cb63044de400ed981c1a908a06cb41fca323f6c5, content-native-length=109837, content-native-sha256hash=db8337a81365307f35c8e6cc471ee36b083f7ff14569324f4554f7889aa0fdb6, fhirVersion=20240806, content-native-md5hash=2e939a8138cf201b4cc4a2d013b2078e, fhir-r5-length=9963, fhir-r4-length=9919, fhirId=cdc_cvx-ndc_20240806, fhirFromTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-length-json=108980, fhirToTerminologyUri=http://hl7.org/fhir/sid/ndc, fhir-r5-md5hash-json=515ecf4ef619b7c221883b2aae1a2830, fhirFromTerminologyVersion=20240806, fhir-r4-length-json=108558, fhir-r4-md5hash=4dd0881ecf4b1d630869498f6b18a6fc, origin-terminology=CVX, fhir-r5-md5hash=49412e5be31f9ebeabd11c7dda8422dd, fhir-r4-sha256hash-json=e314bd2523bfaa55e08a178f4867d5256d3a03c799591280b75df98a0f2b33c8, fhir-r4-md5hash-json=bab2dd4cad7eb8a8c1df4e74c29ec672, cardinality=1-N, fhirUri=http://hl7.org/fhir/sid/cvx?fhir_cm=CVX-NDC, fhirToTerminologyVersion=20240503, fhir-r5-sha256hash=ebfeeb64ad01c56b93106e14508f91589619b7c5e3aa501c9f3b982eab534e4b, fhir-r5-sha256hash-json=aae31d1158c5dcc7d4ca56533f34369b034da0cf989c23589d161a78f2d045fe}
+            statistics: {mappings=167, uniqueFromCodes=83, mappingsEmptyTarget=0, mappingsActive=167, uniqueToCodes=167}
         }, class Mapset {
-            id: 4ff5de9c-9100-4780-8524-6b6a95da8a4b
-            confidence: 1.0031496286392212
-            modified: 2025-03-03T18:08:14.230Z
-            created: 2025-03-03T18:08:14.230Z
+            id: 15bb53ab-aacc-4333-be63-1c283a862133
+            confidence: 1.0015301704406738
+            modified: 2024-10-24T17:00:07.134Z
+            created: 2024-10-24T17:00:07.134Z
             modifiedBy: loader
             local: false
             active: true
-            abbreviation: ATC-RXNORM
-            name: Mapset from ATC 2024_01_19_24_09_03 to RXNORM 03032025
-            version: 03032025
-            publisher: NLM
-            license: UMLS
-            releaseDate: 2025-03-03
+            abbreviation: CVX-NDC
+            name: Mapset from CVX 20240905 to NDC 20240901
+            version: 20240905
+            publisher: CDC
+            license: TERMHUB
+            releaseDate: 2024-09-05
             uri: null
             latest: false
             loaded: true
-            code: ATC-RXNORM
-            fromPublisher: NLM
-            fromTerminology: ATC
-            fromVersion: 2024_01_19_24_09_03
-            toPublisher: NLM
-            toTerminology: RXNORM
-            toVersion: 03032025
-            terminology: RXNORM
-            description: Mapset from ATC 2024_01_19_24_09_03 to RXNORM 03032025
-            attributes: {complexity=simple, fhirFromTerminologyUri=http://www.whocc.no/atc, origin-version=03032025, fhirToTerminologyUri=http://www.nlm.nih.gov/research/umls/rxnorm, fhirFromTerminologyVersion=2024_01_19_24_09_03, origin-terminology=RXNORM, content-native-length=342, cardinality=N-1, fhirUri=http://www.nlm.nih.gov/research/umls/rxnorm?fhir_cm=ATC-RXNORM, fhirToTerminologyVersion=03032025, fhirVersion=03032025, content-native-md5hash=1061f722e2bcb35eb4b04da60cc136aa, fhirId=nlm_atc-rxnorm_03032025}
-            statistics: {mappings=449101, uniqueFromCodes=4797, mappingsEmptyTarget=0, mappingsActive=449101, uniqueToCodes=89318}
-        }, class Mapset {
-            id: bcece680-8ed0-4206-8c9d-a2946e75bcc8
-            confidence: 1.0031496286392212
-            modified: 2025-04-06T17:08:32.738Z
-            created: 2025-04-06T17:08:32.738Z
-            modifiedBy: loader
-            local: false
-            active: true
-            abbreviation: ATC-RXNORM
-            name: Mapset from ATC 2024_01_19_24_09_03 to RXNORM 04072025
-            version: 04072025
-            publisher: NLM
-            license: UMLS
-            releaseDate: 2025-04-07
-            uri: null
-            latest: false
-            loaded: true
-            code: ATC-RXNORM
-            fromPublisher: NLM
-            fromTerminology: ATC
-            fromVersion: 2024_01_19_24_09_03
-            toPublisher: NLM
-            toTerminology: RXNORM
-            toVersion: 04072025
-            terminology: RXNORM
-            description: Mapset from ATC 2024_01_19_24_09_03 to RXNORM 04072025
-            attributes: {complexity=simple, fhirFromTerminologyUri=http://www.whocc.no/atc, origin-version=04072025, fhirToTerminologyUri=http://www.nlm.nih.gov/research/umls/rxnorm, fhirFromTerminologyVersion=2024_01_19_24_09_03, origin-terminology=RXNORM, content-native-length=342, cardinality=N-1, fhirUri=http://www.nlm.nih.gov/research/umls/rxnorm?fhir_cm=ATC-RXNORM, fhirToTerminologyVersion=04072025, fhirVersion=04072025, content-native-md5hash=071f3fc0393f724fc683b852b3d4c61b, fhirId=nlm_atc-rxnorm_04072025}
-            statistics: {mappings=449079, uniqueFromCodes=4798, mappingsEmptyTarget=0, mappingsActive=449079, uniqueToCodes=89278}
+            code: CVX-NDC
+            fromPublisher: CDC
+            fromTerminology: CVX
+            fromVersion: 20240905
+            toPublisher: FDA
+            toTerminology: NDC
+            toVersion: 20240901
+            terminology: CVX
+            description: Mapset from CVX 20240905 to NDC 20240901
+            attributes: {complexity=simple, origin-version=20240905, fhir-r4-sha256hash=7193f92d3c5a618f941367cd52ba1515011c36bf1ab63cdda1476d84f93fca9c, content-native-length=112981, content-native-sha256hash=f5d87f8d9db1382bca2371c94dfd84999c70fa684dfc541eeb712c528a248c1b, fhirVersion=20240905, content-native-md5hash=6dff9c56064af5ab8ba0948e0429a0f1, fhir-r5-length=10040, fhir-r4-length=9996, fhirId=cdc_cvx-ndc_20240905, fhirFromTerminologyUri=http://hl7.org/fhir/sid/cvx, fhir-r5-length-json=107444, fhirToTerminologyUri=http://hl7.org/fhir/sid/ndc, fhir-r5-md5hash-json=a4aaf5e0d010667c780076fd7a0c011f, fhirFromTerminologyVersion=20240905, fhir-r4-length-json=107028, fhir-r4-md5hash=bb86160aecfc2e9e9a8b858062191146, origin-terminology=CVX, fhir-r5-md5hash=77f97082fa2963a4cd8871b5aed28542, fhir-r4-sha256hash-json=544abb0019607adc42edb367e5a7d5c4d6841d180680ba1054c238b1251f48de, fhir-r4-md5hash-json=65a18b55fd2242a149906b93245195c5, cardinality=1-N, fhirUri=http://hl7.org/fhir/sid/cvx?fhir_cm=CVX-NDC, fhirToTerminologyVersion=20240901, fhir-r5-sha256hash=a61896fbb4a489541b6dc10be29c21deab2e2ec5e5cb60410a097655a0974e4d, fhir-r5-sha256hash-json=6d2472b915dcbd7611697209b3ec07309754be236257dd9babeea291a3e7d84b}
+            statistics: {mappings=164, uniqueFromCodes=84, mappingsEmptyTarget=0, mappingsActive=164, uniqueToCodes=164}
         }]
     }
 

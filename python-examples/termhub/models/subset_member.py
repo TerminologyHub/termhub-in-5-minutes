@@ -44,7 +44,7 @@ class SubsetMember(BaseModel):
     subset: Optional[SubsetRef] = None
     code_active: Optional[StrictBool] = Field(default=None, description="Indicates whether the member code is active or not", alias="codeActive")
     code_exists: Optional[StrictBool] = Field(default=None, description="Indicates whether the member code exists or not", alias="codeExists")
-    attributes: Optional[Dict[str, StrictStr]] = Field(default=None, description="Key/value pairs associated with this object")
+    attributes: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Key/value pairs associated with this object")
     __properties: ClassVar[List[str]] = ["id", "confidence", "modified", "created", "modifiedBy", "local", "active", "terminology", "version", "publisher", "name", "code", "subset", "codeActive", "codeExists", "attributes"]
 
     model_config = ConfigDict(

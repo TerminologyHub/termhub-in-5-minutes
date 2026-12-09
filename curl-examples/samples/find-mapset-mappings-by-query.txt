@@ -1,5 +1,5 @@
 {
-  "total": 2,
+  "total": 4,
   "parameters": {
     "query": "to.name:diabetes",
     "limit": 5,
@@ -7,22 +7,118 @@
   },
   "items": [
     {
-      "id": "8e05c2bd-7f77-4cd1-9edd-1c4185d2e818",
-      "confidence": 25.775371551513672,
-      "modified": "2024-08-23T18:59:26.844+00:00",
-      "created": "2024-08-23T18:59:26.844+00:00",
+      "id": "13bf14bc-8cc3-477f-bde8-f51d5419d616",
+      "confidence": 19.643543243408203,
+      "modified": "2026-11-25T11:57:14.078+00:00",
+      "created": "2026-11-25T11:57:14.078+00:00",
       "modifiedBy": "loader",
       "local": false,
       "active": true,
       "terminology": "SNOMEDCT_US",
-      "version": "20240301",
+      "version": "20260901",
+      "publisher": "SANDBOX",
+      "componentId": "1c2f45de-dddd-5a09-8093-9753abb625f2",
+      "mapset": {
+        "local": false,
+        "active": true,
+        "abbreviation": "SNOMEDCT_US-ICD10CM",
+        "version": "20260901",
+        "publisher": "SANDBOX",
+        "code": "6011000124106"
+      },
+      "from": {
+        "local": false,
+        "active": true,
+        "name": "Presymptomatic type 1 diabetes mellitus",
+        "code": "1290118005",
+        "terminology": "SNOMEDCT_US",
+        "version": "20260901",
+        "publisher": "SANDBOX",
+        "leaf": false,
+        "defined": false
+      },
+      "to": {
+        "local": false,
+        "active": true,
+        "name": "Type 1 diabetes mellitus without complications",
+        "code": "E10.9",
+        "terminology": "ICD10CM",
+        "version": "2026",
+        "publisher": "SANDBOX",
+        "leaf": true
+      },
+      "group": "1",
+      "priority": "1",
+      "rule": "TRUE",
+      "advice": [
+        "ALWAYS E10.9"
+      ]
+    },
+    {
+      "id": "dba070e5-0d5e-4ffd-9ad4-3a47f35b2eac",
+      "confidence": 19.643543243408203,
+      "modified": "2026-11-25T11:57:14.079+00:00",
+      "created": "2026-11-25T11:57:14.079+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "terminology": "SNOMEDCT_US",
+      "version": "20260901",
+      "publisher": "SANDBOX",
+      "componentId": "9ce11b1d-6108-5721-baf2-1ad8563006de",
+      "mapset": {
+        "local": false,
+        "active": true,
+        "abbreviation": "SNOMEDCT_US-ICD10CM",
+        "version": "20260901",
+        "publisher": "SANDBOX",
+        "code": "6011000124106"
+      },
+      "from": {
+        "local": false,
+        "active": true,
+        "name": "Diabetes mellitus type 1 stage 1",
+        "code": "721111000124107",
+        "terminology": "SNOMEDCT_US",
+        "version": "20260901",
+        "publisher": "SANDBOX",
+        "leaf": true,
+        "defined": false
+      },
+      "to": {
+        "local": false,
+        "active": true,
+        "name": "Type 1 diabetes mellitus without complications",
+        "code": "E10.9",
+        "terminology": "ICD10CM",
+        "version": "2026",
+        "publisher": "SANDBOX",
+        "leaf": true
+      },
+      "group": "1",
+      "priority": "1",
+      "rule": "TRUE",
+      "advice": [
+        "ALWAYS E10.9"
+      ]
+    },
+    {
+      "id": "bee2a30a-4f58-41c7-b1e1-d02a161cf3cf",
+      "confidence": 19.643543243408203,
+      "modified": "2026-11-25T11:57:14.079+00:00",
+      "created": "2026-11-25T11:57:14.079+00:00",
+      "modifiedBy": "loader",
+      "local": false,
+      "active": true,
+      "terminology": "SNOMEDCT_US",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "e32ce76e-74df-504f-9a21-03e528c5e7d7",
       "mapset": {
         "local": false,
         "active": true,
         "abbreviation": "SNOMEDCT_US-ICD10CM",
-        "version": "20240301",
+        "version": "20260901",
         "publisher": "SANDBOX",
         "code": "6011000124106"
       },
@@ -32,7 +128,7 @@
         "name": "Diabetes mellitus",
         "code": "73211009",
         "terminology": "SNOMEDCT_US",
-        "version": "20240301",
+        "version": "20260901",
         "publisher": "SANDBOX",
         "leaf": true,
         "defined": false
@@ -43,7 +139,7 @@
         "name": "Type 2 diabetes mellitus without complications",
         "code": "E11.9",
         "terminology": "ICD10CM",
-        "version": "2023",
+        "version": "2026",
         "publisher": "SANDBOX",
         "leaf": true
       },
@@ -57,22 +153,22 @@
       ]
     },
     {
-      "id": "f012f377-2d76-408e-a107-66378e26fc46",
-      "confidence": 25.775371551513672,
-      "modified": "2024-08-23T18:59:26.845+00:00",
-      "created": "2024-08-23T18:59:26.845+00:00",
+      "id": "0d918cb2-0884-4394-8598-3361bc05a7e4",
+      "confidence": 19.643543243408203,
+      "modified": "2026-11-25T11:57:14.079+00:00",
+      "created": "2026-11-25T11:57:14.079+00:00",
       "modifiedBy": "loader",
       "local": false,
       "active": true,
       "terminology": "SNOMEDCT_US",
-      "version": "20240301",
+      "version": "20260901",
       "publisher": "SANDBOX",
       "componentId": "48160c75-415b-5ead-8160-f215b8274218",
       "mapset": {
         "local": false,
         "active": true,
         "abbreviation": "SNOMEDCT_US-ICD10CM",
-        "version": "20240301",
+        "version": "20260901",
         "publisher": "SANDBOX",
         "code": "6011000124106"
       },
@@ -82,7 +178,7 @@
         "name": "Diabetes mellitus",
         "code": "73211009",
         "terminology": "SNOMEDCT_US",
-        "version": "20240301",
+        "version": "20260901",
         "publisher": "SANDBOX",
         "leaf": true,
         "defined": false
@@ -93,7 +189,7 @@
         "name": "Type 1 diabetes mellitus without complications",
         "code": "E10.9",
         "terminology": "ICD10CM",
-        "version": "2023",
+        "version": "2026",
         "publisher": "SANDBOX",
         "leaf": true
       },

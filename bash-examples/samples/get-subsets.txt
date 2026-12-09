@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Thu, May 14, 2026  3:10:55 PM
+Starting ...Mon Dec  7 15:00:09 PST 2026
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 query = 
@@ -10,88 +10,110 @@ ascending =
 
   Performing subsets lookup
     {
-      "total": 83,
+      "total": 704,
       "parameters": {
         "limit": 2,
         "offset": 0
       },
       "items": [
         {
-          "id": "78a5a54a-3613-42e3-9c79-aa2909c659ac",
-          "confidence": 1.0051679611206055,
-          "modified": "2026-01-04T18:08:25.217+00:00",
-          "created": "2026-01-04T18:08:25.217+00:00",
+          "id": "05c739a1-a282-4aa2-a851-d3f73bc35e37",
+          "confidence": 1.0006879568099976,
+          "modified": "2026-06-20T09:59:21.130+00:00",
+          "created": "2026-06-20T09:59:21.130+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
-          "abbreviation": "RXNORM-prescribable",
-          "name": "RxNorm Current Prescribable Content",
-          "version": "01052026",
-          "publisher": "NLM",
-          "license": "UMLS",
-          "releaseDate": "2026-01-05",
+          "abbreviation": "SNOMEDCT_ES-CORE",
+          "name": "SNOMEDCT core concepts",
+          "version": "20260210",
+          "publisher": "SNOMEDCT",
+          "license": "SNOMEDCT-TERMHUB",
+          "releaseDate": "2026-02-10",
           "latest": false,
           "loaded": true,
-          "code": "RXNORM-prescribable",
-          "fromPublisher": "NLM",
-          "fromTerminology": "RXNORM",
-          "fromVersion": "01052026",
-          "terminology": "RXNORM",
-          "description": "Subset of currently prescribable drugs found in RxNorm. It is intended to be an approximation of the prescription drugs currently marketed in the US. The subset also includes many over-the-counter drugs. The subset includes only the active RxNorm normalized names, codes (RxCUIs), attributes, and relationships, as well as the FDA structured product label drugs and ingredients and the small set of CMS data.",
+          "code": "900000000000207008",
+          "fromPublisher": "SNOMEDCT",
+          "fromTerminology": "SNOMEDCT_ES",
+          "fromVersion": "20260210",
+          "terminology": "SNOMEDCT_ES",
+          "description": "SNOMED CT core",
           "attributes": {
-            "fhirUri": "http://www.nlm.nih.gov/research/umls/rxnorm?fhir_vs=RXNORM-prescribable",
-            "fhirVersion": "01052026",
-            "fhir-r4-md5hash": "5c48c52e64014ae35fa19cfdfc9aba68",
-            "fhir-r5-length": "1013864",
-            "fhir-r5-md5hash": "5c48c52e64014ae35fa19cfdfc9aba68",
-            "fhir-r4-length": "1013864",
-            "fhirId": "nlm_rxnorm-prescribable_01052026"
+            "fhirUri": "http://snomed.info/sct?fhir_vs=900000000000207008",
+            "fhirVersion": "20260210",
+            "content-native-md5hash": "7b09e3d177ad7c9f4c7552484be01b07",
+            "fhir-r4-md5hash": "b86827501fcd06eedb75806a0792f72f",
+            "content-native-length": "198",
+            "fhir-r4-length": "140784",
+            "fhirId": "snomedct_900000000000207008_20260210",
+            "fhir-r5-length": "140784",
+            "fhir-r5-md5hash": "c6ce8412452bb0c962417f825ee0c260",
+            "content-native-sha256hash": "19e49eaa4d7e4cb2fb4c4677942654fd4a7d6110f31140aed2b8ecbec285de36",
+            "fhir-r4-sha256hash": "bed88713bd665363f7cbe783fa2430ffd44c2186b9d0b4f70c4109fc97471f51",
+            "fhir-r5-sha256hash": "ff4de1da9cbbc63dad6c4c09b43ab7cc734c1dadc42f227b99fc395f7958b891",
+            "fhir-r4-length-json": "912104",
+            "fhir-r4-sha256hash-json": "fb0dbaacbfc1b9dbe00c120e7165f5b358eef1a35726ae28421ce65c065985de",
+            "fhir-r4-md5hash-json": "1b97c4d61728d0cd9ca332126ede8bbd",
+            "fhir-r5-length-json": "912104",
+            "fhir-r5-md5hash-json": "1b97c4d61728d0cd9ca332126ede8bbd",
+            "fhir-r5-sha256hash-json": "fb0dbaacbfc1b9dbe00c120e7165f5b358eef1a35726ae28421ce65c065985de"
           },
           "statistics": {
-            "members": 81944,
-            "membersActive": 81944
+            "members": 526969,
+            "membersActive": 526969
           }
         },
         {
-          "id": "24d0df25-1063-41b5-a597-de14d9d01cfb",
-          "confidence": 1.0051679611206055,
-          "modified": "2025-11-30T19:40:30.774+00:00",
-          "created": "2025-11-30T19:40:30.774+00:00",
+          "id": "06bcbf9c-0000-4a21-a475-1eb33ec21c84",
+          "confidence": 1.0006879568099976,
+          "modified": "2026-06-19T00:33:00.439+00:00",
+          "created": "2026-06-19T00:33:00.439+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
-          "abbreviation": "RXNORM-prescribable",
-          "name": "RxNorm Current Prescribable Content",
-          "version": "12012025",
-          "publisher": "NLM",
-          "license": "UMLS",
-          "releaseDate": "2025-12-01",
+          "abbreviation": "SNOMEDCT_ES-EXTENSION",
+          "name": "SNOMEDCT_US extension concepts",
+          "version": "20260510",
+          "publisher": "SNOMEDCT",
+          "license": "SNOMEDCT-TERMHUB",
+          "releaseDate": "2026-05-10",
           "latest": false,
           "loaded": true,
-          "code": "RXNORM-prescribable",
-          "fromPublisher": "NLM",
-          "fromTerminology": "RXNORM",
-          "fromVersion": "12012025",
-          "terminology": "RXNORM",
-          "description": "Subset of currently prescribable drugs found in RxNorm. It is intended to be an approximation of the prescription drugs currently marketed in the US. The subset also includes many over-the-counter drugs. The subset includes only the active RxNorm normalized names, codes (RxCUIs), attributes, and relationships, as well as the FDA structured product label drugs and ingredients and the small set of CMS data.",
+          "code": "450829007",
+          "fromPublisher": "SNOMEDCT",
+          "fromTerminology": "SNOMEDCT_ES",
+          "fromVersion": "20260510",
+          "terminology": "SNOMEDCT_ES",
+          "description": "Latin American Spanish extension module",
           "attributes": {
-            "fhirUri": "http://www.nlm.nih.gov/research/umls/rxnorm?fhir_vs=RXNORM-prescribable",
-            "fhirVersion": "12012025",
-            "fhir-r4-md5hash": "9ef3a71f4197531a944647de8848c16a",
-            "fhir-r5-length": "1013942",
-            "fhir-r5-md5hash": "9ef3a71f4197531a944647de8848c16a",
-            "fhir-r4-length": "1013942",
-            "fhirId": "nlm_rxnorm-prescribable_12012025"
+            "fhirUri": "http://snomed.info/sct?fhir_vs=450829007",
+            "content-native-sha256hash": "7e2e9a5978901720e006151884f89f9bb36c348d9611e0c1a47fe2f4bef250f1",
+            "fhir-r4-sha256hash": "59c053d4afbdfe3c9dade8c09692d06527e921e1ae78006f2c1f3de769c02ad4",
+            "fhirVersion": "20260510",
+            "fhir-r5-sha256hash": "8be6193461c67092f924f249eaf4b44ee1f814e0173f31ef21cc88e7c81171e5",
+            "content-native-md5hash": "0bd17c7c95d834869398a0d92fe72e97",
+            "fhir-r4-md5hash": "beb50155a7af7690f2bb4f48c4388662",
+            "fhir-r5-length": "649",
+            "fhir-r5-md5hash": "18cee33d1987a9e20c80c239df6a9dbd",
+            "content-native-length": "198",
+            "fhir-r4-length": "649",
+            "fhirId": "snomedct_450829007_20260510",
+            "fhir-r4-length-json": "803",
+            "fhir-r4-sha256hash-json": "ce7b6f1fd54bfd4acb48410aabbfeb55c2128ab522f9c6689a0a3672fd7a4a5a",
+            "fhir-r4-md5hash-json": "1a1e46fb40e066cc19ce32410edb90eb",
+            "fhir-r5-length-json": "803",
+            "fhir-r5-md5hash-json": "1a1e46fb40e066cc19ce32410edb90eb",
+            "fhir-r5-sha256hash-json": "ce7b6f1fd54bfd4acb48410aabbfeb55c2128ab522f9c6689a0a3672fd7a4a5a"
           },
           "statistics": {
-            "members": 81734,
-            "membersActive": 81734
+            "members": 2,
+            "membersActive": 2
           }
         }
       ]
     }
 
 -----------------------------------------------------
-Finished ...Thu, May 14, 2026  3:10:56 PM
+Finished ...Mon Dec  7 15:00:09 PST 2026
 -----------------------------------------------------
 

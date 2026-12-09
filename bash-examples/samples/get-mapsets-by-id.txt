@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Thu, May 21, 2026 12:54:16 PM
+Starting ...Mon Dec  7 15:00:04 PST 2026
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 query = 
@@ -7,55 +7,72 @@ offset = 0
 limit = 10
 sort = 
 ascending = 
-id = df25a75a-f808-4b10-9cf9-370c159a468d
+id = c4e421a7-09af-4fcb-a413-b709b5f72fa5
 
   Performing mapsets lookup
     {
-      "id": "df25a75a-f808-4b10-9cf9-370c159a468d",
+      "id": "c4e421a7-09af-4fcb-a413-b709b5f72fa5",
       "confidence": 1.0,
-      "modified": "2025-10-20T21:36:11.570+00:00",
-      "created": "2025-10-20T21:36:11.570+00:00",
+      "modified": "2024-08-31T17:05:36.463+00:00",
+      "created": "2024-08-31T17:05:36.463+00:00",
       "modifiedBy": "loader",
       "local": false,
       "active": true,
-      "abbreviation": "CMS-HCC-ICD10CM-Model_Category_V24",
-      "name": "Mapset from CMS-HCC v24 to ICD10CM 2025",
-      "version": "2025",
-      "publisher": "CMS",
-      "license": "TERMHUB",
-      "releaseDate": "2025-01-01",
-      "latest": true,
+      "abbreviation": "SNOMEDCT_US-ICD10CM",
+      "name": "Mapset from SNOMEDCT_US 20240901 to ICD10CM 2024",
+      "version": "20240901",
+      "publisher": "NLM",
+      "license": "SNOMEDCT-TERMHUB",
+      "releaseDate": "2024-09-01",
+      "latest": false,
       "loaded": true,
-      "code": "CMS-HCC-ICD10CM-Model_Category_V24",
-      "fromPublisher": "CMS",
-      "fromTerminology": "CMS-HCC",
-      "fromVersion": "v24",
+      "code": "6011000124106",
+      "fromPublisher": "NLM",
+      "fromTerminology": "SNOMEDCT_US",
+      "fromVersion": "20240901",
       "toPublisher": "NLM",
       "toTerminology": "ICD10CM",
-      "toVersion": "2025",
-      "terminology": "CMS-HCC",
-      "description": "Mapset from CMS-HCC v24 to ICD10CM 2025",
+      "toVersion": "2024",
+      "terminology": "SNOMEDCT_US",
+      "description": "ICD-10-CM complex map reference set",
       "attributes": {
-        "complexity": "simple",
-        "fhirUri": "http://terminology.hl7.org/CodeSystem/cmshcc?fhir_cm=CMS-HCC-ICD10CM-Model_Category_V24",
-        "fhirFromTerminologyUri": "http://terminology.hl7.org/CodeSystem/cmshcc",
+        "complexity": "complex",
+        "fhirFromTerminologyUri": "http://snomed.info/sct",
+        "origin-version": "20240901",
         "fhirToTerminologyUri": "http://hl7.org/fhir/sid/icd-10-cm",
-        "fhirToTerminologyVersion": "2025",
-        "fhirVersion": "2025",
-        "fhirFromTerminologyVersion": "v24",
-        "cardinality": "1-N",
-        "fhirId": "cms_cms-hcc-icd10cm-model_category_v24_2025"
+        "fhirFromTerminologyVersion": "20240901",
+        "fhir-r4-md5hash": "fb7b4c26118d1d725b1d4aa6c3a01f85",
+        "origin-terminology": "SNOMEDCT_US",
+        "fhir-r5-md5hash": "88b71ecb692445b215b312f9c75f71a3",
+        "content-native-length": "12299460",
+        "cardinality": "N-N",
+        "fhirUri": "http://snomed.info/sct?fhir_cm=6011000124106",
+        "fhirToTerminologyVersion": "2024",
+        "fhirVersion": "20240901",
+        "content-native-md5hash": "d01bee1e79f04e62ccf230ef801e0925",
+        "fhir-r5-length": "11634162",
+        "fhir-r4-length": "11627087",
+        "fhirId": "nlm_snomedct_us-icd10cm_20240901",
+        "content-native-sha256hash": "7dbf78415d7f5eabced1c550738abf27d0da22daf25092dfb21f6ef7e19d0381",
+        "fhir-r4-sha256hash": "33421d9c4f6c108c51392f4904bac4b30a88d5a855d967587fa4f10a9c294bfb",
+        "fhir-r5-sha256hash": "9a09a5e9eea4e7f7207f71b47fd47544d566bd40c86dc4f6a0cd204def1a6c56",
+        "fhir-r4-length-json": "174570403",
+        "fhir-r4-sha256hash-json": "92f45a1f70f6a86d3601f4fa0aa4f78b09f94cedca21ed16f8571bfccfdd3019",
+        "fhir-r4-md5hash-json": "cea3d32b7907937c4e24838e8f1c8b5a",
+        "fhir-r5-length-json": "175111341",
+        "fhir-r5-md5hash-json": "740449395b91122284a472ef769d9581",
+        "fhir-r5-sha256hash-json": "ee050e689554fa031999fbf991efb589067107f0f486371aa9f349752a4d91de"
       },
       "statistics": {
-        "mappings": 10211,
-        "uniqueFromCodes": 86,
-        "mappingsEmptyTarget": 0,
-        "mappingsActive": 10211,
-        "uniqueToCodes": 9927
+        "mappings": 270434,
+        "uniqueFromCodes": 134654,
+        "mappingsEmptyTarget": 26299,
+        "mappingsActive": 270434,
+        "uniqueToCodes": 21443
       }
     }
 
 -----------------------------------------------------
-Finished ...Thu, May 21, 2026 12:54:16 PM
+Finished ...Mon Dec  7 15:00:04 PST 2026
 -----------------------------------------------------
 

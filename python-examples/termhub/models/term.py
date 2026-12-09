@@ -45,7 +45,7 @@ class Term(BaseModel):
     descriptor_id: Optional[StrictStr] = Field(default=None, description="Descriptor id of the concept containing this term (only relevant for termionlogies that define descriptor codes)", alias="descriptorId")
     locale_map: Optional[Dict[str, StrictBool]] = Field(default=None, description="Map of language (optionally with locale) to true/false indicating whether this term is the preferred term in that language or not.  An entrywith true indicates that it is preferred in that language. An entry with false indicates that it is valid for that language but not preferred.", alias="localeMap")
     type: Optional[StrictStr] = Field(default=None, description="Term type, e.g. \"PT\" or \"900000000000013009\"")
-    attributes: Optional[Dict[str, StrictStr]] = Field(default=None, description="Key/value pairs associated with this object")
+    attributes: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Key/value pairs associated with this object")
     __properties: ClassVar[List[str]] = ["id", "confidence", "modified", "created", "modifiedBy", "local", "active", "name", "terminology", "version", "publisher", "componentId", "code", "conceptId", "descriptorId", "localeMap", "type", "attributes"]
 
     model_config = ConfigDict(

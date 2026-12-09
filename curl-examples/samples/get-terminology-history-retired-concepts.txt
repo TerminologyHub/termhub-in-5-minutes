@@ -518,7 +518,7 @@
   {
     "local": false,
     "active": true,
-    "name": "Inverse Klippel TrÃ©naunay syndrome",
+    "name": "Inverse Klippel Trénaunay syndrome",
     "code": "1285323003"
   },
   {

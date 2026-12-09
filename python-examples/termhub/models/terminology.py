@@ -45,7 +45,7 @@ class Terminology(BaseModel):
     latest: Optional[StrictBool] = Field(default=None, description="Indicates whether this is the latest version of the terminology")
     loaded: Optional[StrictBool] = Field(default=None, description="Indicates whether this is the version of the terminology is loaded")
     family: Optional[StrictStr] = Field(default=None, description="Family of related terminologies this one belongs to")
-    attributes: Optional[Dict[str, StrictStr]] = Field(default=None, description="Key/value pairs associated with this object")
+    attributes: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Key/value pairs associated with this object")
     roots: Optional[List[StrictStr]] = Field(default=None, description="Root codes in the hierarchy")
     concept_ct: Optional[StrictInt] = Field(default=None, description="Count of number of concepts in the terminology", alias="conceptCt")
     relationship_ct: Optional[StrictInt] = Field(default=None, description="Count of number of concept relationships in the terminology", alias="relationshipCt")

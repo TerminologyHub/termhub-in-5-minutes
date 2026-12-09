@@ -1,27 +1,27 @@
 Response: class Terminology {
-        id: b9c18dcd-8e75-44c4-ba27-d1aa1737e38b
+        id: 5a5ec7c1-d4ce-47fd-99f3-269831c5ef72
         confidence: 1.0
-        modified: 2024-05-13T18:29:48.953Z
-        created: 2024-05-13T18:29:48.953Z
+        modified: 2024-11-03T19:24:25.847Z
+        created: 2024-11-03T19:24:25.847Z
         modifiedBy: loader
         local: false
         active: true
-        abbreviation: RXNORM
-        name: Mini version of RXNORM for testing purposes
-        version: 04012024
-        publisher: SANDBOX
-        license: TERMHUB
-        releaseDate: 2024-04-01
+        abbreviation: UMLS
+        name: Unified Medical Language System
+        version: 2024AB
+        publisher: NLM
+        license: UMLS
+        releaseDate: 2024-11-04
         uri: null
-        latest: true
+        latest: false
         loaded: true
-        family: RXNORM
-        attributes: {fhirUri=http://www.nlm.nih.gov/research/umls/rxnorm, autocomplete=true, fhirVersion=04012024, fhir-r4-md5hash=eef004d2d75943b96b9856fd81a9602c, fhir-r5-length=1303689, fhir-r5-md5hash=5e460d1a9a3b83795f5ac2ef13fa0a8c, fhir-r4-length=1303689, ecl=true, fhirId=rxnorm_04012024, fhirCompositional=false}
+        family: UMLS
+        attributes: {copyright=National Library of Medicine, metathesaurus=true, autocomplete=true, unidirectionalRels=true, content-native-length=1287954956, has-relationship-directionality=true, ecl=true, diagram=false, fhirUri=http://terminology.hl7.org/CodeSystem/umls, fhirVersion=2024AB, content-native-md5hash=ecd20e7cddad49a4f815c71979e08cb7, label-research=true, fhirId=umls_2024AB, fhirCompositional=false, fhir-r4-md5hash=6c5830fb4a023a1b115853c46aca8e6c, fhir-r4-length=182, fhir-r5-length=182, fhir-r5-md5hash=15e23a135ae82fbc3ba11837cba2634b, content-native-sha256hash=e0a5b635f2127dff3812a787dde809b629f33c1d3fb6eb50bbf26979a94231b4, fhir-r4-sha256hash=805f4bffa904379c8b0b4661338a75af5b3ec1da90ebc3403ad102dfd2bee301, fhir-r5-sha256hash=b1274b552de7bada72e6e15c7c0a5607af7fcdec7927c2a1a1e74b1a1af19db8}
         roots: []
         conceptCt: null
         relationshipCt: null
         treePositionCt: null
-        statistics: {parentsInactive=0, parentsActive=0, treePositions=0, termsInactive=403, childrenInactive=0, relationships=7428, concepts=816, terms=1975, conceptsInactive=198, termsActive=1572, definitions=0, conceptsActive=618, childrenActive=0}
+        statistics: {termsInactive=1232590, childrenInactive=0, relationships=29063926, concepts=3426421, terms=10378057, parentsInactive=0, termsActive=9145467, parentsActive=0, definitions=329009, conceptsActive=3426421, childrenActive=0}
     }
 
 TerminologyApiTest > getTerminologyTest()

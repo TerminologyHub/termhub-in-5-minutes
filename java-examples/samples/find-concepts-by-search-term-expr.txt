@@ -1,6 +1,6 @@
 Concept: class Concept {
-        id: ff74189a-22bc-4b08-aa5e-78ee43ed16b2
-        confidence: 15.993428230285645
+        id: 7bd78a40-19c5-440a-9a3c-e62b118ec575
+        confidence: 16.40610694885254
         modified: 2002-01-31T00:00Z
         created: 2002-01-31T00:00Z
         modifiedBy: loader
@@ -9,7 +9,7 @@ Concept: class Concept {
         name: Diabetes mellitus
         code: 73211009
         terminology: SNOMEDCT
-        version: 20240101
+        version: 20260901
         publisher: SANDBOX
         historical: null
         leaf: true
@@ -170,8 +170,8 @@ Concept: class Concept {
         treePositions: []
     }
     Concept: class Concept {
-        id: 7d287509-979f-4507-8ef0-cf4910515810
-        confidence: 11.380547523498535
+        id: 21eced2e-f48b-4770-9cd0-eaa1f99d65b0
+        confidence: 11.781766891479492
         modified: 2002-01-31T00:00Z
         created: 2002-01-31T00:00Z
         modifiedBy: loader
@@ -180,7 +180,7 @@ Concept: class Concept {
         name: Disorder of glucose metabolism
         code: 126877002
         terminology: SNOMEDCT
-        version: 20240101
+        version: 20260901
         publisher: SANDBOX
         historical: null
         leaf: false
@@ -290,8 +290,8 @@ Concept: class Concept {
         treePositions: []
     }
     Concept: class Concept {
-        id: a0912f56-6cb7-4daa-98b7-047263b27c4e
-        confidence: 11.380547523498535
+        id: 65a2c040-d61b-473b-a7d7-a68fdd8ab245
+        confidence: 11.781766891479492
         modified: 2002-01-31T00:00Z
         created: 2002-01-31T00:00Z
         modifiedBy: loader
@@ -300,7 +300,7 @@ Concept: class Concept {
         name: Disorder of endocrine system
         code: 362969004
         terminology: SNOMEDCT
-        version: 20240101
+        version: 20260901
         publisher: SANDBOX
         historical: null
         leaf: false
@@ -393,8 +393,8 @@ Concept: class Concept {
         treePositions: []
     }
     Concept: class Concept {
-        id: 46b69fd9-85d6-4d66-8a39-7ba9ccb21e39
-        confidence: 10.345874786376953
+        id: 695ea0d5-4d03-43cd-badb-d1e7fdac890a
+        confidence: 10.773778915405273
         modified: 2002-01-31T00:00Z
         created: 2002-01-31T00:00Z
         modifiedBy: loader
@@ -403,7 +403,7 @@ Concept: class Concept {
         name: Disorder of carbohydrate metabolism
         code: 20957000
         terminology: SNOMEDCT
-        version: 20240101
+        version: 20260901
         publisher: SANDBOX
         historical: null
         leaf: false
@@ -496,94 +496,8 @@ Concept: class Concept {
         treePositions: []
     }
     Concept: class Concept {
-        id: 8569d332-4a0f-422b-80b0-a7e175a6a268
-        confidence: 10.031586647033691
-        modified: 2002-01-31T00:00Z
-        created: 2002-01-31T00:00Z
-        modifiedBy: loader
-        local: false
-        active: true
-        name: Metabolic disease
-        code: 75934005
-        terminology: SNOMEDCT
-        version: 20240101
-        publisher: SANDBOX
-        historical: null
-        leaf: false
-        defined: false
-        level: null
-        terms: []
-        indexTerms: []
-        definitions: []
-        axioms: []
-        identifiers: []
-        attributes: {}
-        highlights: {}
-        semanticTypes: []
-        labels: []
-        children: []
-        parents: []
-        descendants: []
-        ancestors: [class ConceptRef {
-            id: null
-            confidence: null
-            modified: null
-            created: null
-            modifiedBy: null
-            local: false
-            active: true
-            name: Disease
-            code: 64572001
-            terminology: null
-            version: null
-            publisher: null
-            historical: null
-            leaf: false
-            defined: false
-            level: 1
-        }, class ConceptRef {
-            id: null
-            confidence: null
-            modified: null
-            created: null
-            modifiedBy: null
-            local: false
-            active: true
-            name: Clinical finding
-            code: 404684003
-            terminology: null
-            version: null
-            publisher: null
-            historical: null
-            leaf: false
-            defined: false
-            level: 2
-        }, class ConceptRef {
-            id: null
-            confidence: null
-            modified: null
-            created: null
-            modifiedBy: null
-            local: false
-            active: true
-            name: SNOMED CT Concept
-            code: 138875005
-            terminology: null
-            version: null
-            publisher: null
-            historical: null
-            leaf: false
-            defined: false
-            level: 3
-        }]
-        subsets: []
-        relationships: []
-        inverseRelationships: []
-        treePositions: []
-    }
-    Concept: class Concept {
-        id: 8222f160-9f01-45f8-9a8b-6be8b69439a4
-        confidence: 9.43838882446289
+        id: dc60f32c-e1b2-4e7c-a249-0b55fd23dc9d
+        confidence: 10.479427337646484
         modified: 2002-01-31T00:00Z
         created: 2002-01-31T00:00Z
         modifiedBy: loader
@@ -592,7 +506,7 @@ Concept: class Concept {
         name: Disorder of body system
         code: 362965005
         terminology: SNOMEDCT
-        version: 20240101
+        version: 20260901
         publisher: SANDBOX
         historical: null
         leaf: false
@@ -668,8 +582,94 @@ Concept: class Concept {
         treePositions: []
     }
     Concept: class Concept {
-        id: 15497b03-229e-489b-b6b8-bd9877663691
-        confidence: 8.608920097351074
+        id: 11a397b6-8bcd-4a20-b160-1f3bbaade93e
+        confidence: 10.479427337646484
+        modified: 2002-01-31T00:00Z
+        created: 2002-01-31T00:00Z
+        modifiedBy: loader
+        local: false
+        active: true
+        name: Metabolic disease
+        code: 75934005
+        terminology: SNOMEDCT
+        version: 20260901
+        publisher: SANDBOX
+        historical: null
+        leaf: false
+        defined: false
+        level: null
+        terms: []
+        indexTerms: []
+        definitions: []
+        axioms: []
+        identifiers: []
+        attributes: {}
+        highlights: {}
+        semanticTypes: []
+        labels: []
+        children: []
+        parents: []
+        descendants: []
+        ancestors: [class ConceptRef {
+            id: null
+            confidence: null
+            modified: null
+            created: null
+            modifiedBy: null
+            local: false
+            active: true
+            name: Disease
+            code: 64572001
+            terminology: null
+            version: null
+            publisher: null
+            historical: null
+            leaf: false
+            defined: false
+            level: 1
+        }, class ConceptRef {
+            id: null
+            confidence: null
+            modified: null
+            created: null
+            modifiedBy: null
+            local: false
+            active: true
+            name: Clinical finding
+            code: 404684003
+            terminology: null
+            version: null
+            publisher: null
+            historical: null
+            leaf: false
+            defined: false
+            level: 2
+        }, class ConceptRef {
+            id: null
+            confidence: null
+            modified: null
+            created: null
+            modifiedBy: null
+            local: false
+            active: true
+            name: SNOMED CT Concept
+            code: 138875005
+            terminology: null
+            version: null
+            publisher: null
+            historical: null
+            leaf: false
+            defined: false
+            level: 3
+        }]
+        subsets: []
+        relationships: []
+        inverseRelationships: []
+        treePositions: []
+    }
+    Concept: class Concept {
+        id: 0aa0edab-9294-4c32-8ddc-3a7fcbf16923
+        confidence: 9.007702827453613
         modified: 2002-01-31T00:00Z
         created: 2002-01-31T00:00Z
         modifiedBy: loader
@@ -678,7 +678,7 @@ Concept: class Concept {
         name: Disease
         code: 64572001
         terminology: SNOMEDCT
-        version: 20240101
+        version: 20260901
         publisher: SANDBOX
         historical: null
         leaf: false

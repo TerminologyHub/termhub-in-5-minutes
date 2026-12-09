@@ -49,7 +49,7 @@ class Mapping(BaseModel):
     rule: Optional[StrictStr] = Field(default=None, description="Machine-readable rule for when the map should be applied")
     advice: Optional[List[StrictStr]] = Field(default=None, description="Human-readable advice for how to use the map")
     type: Optional[StrictStr] = Field(default=None, description="Type of mapping between the \"from\" and \"to\" concepts. Often this is something like \"equivalent\", \"broader\", or \"narrower\"")
-    attributes: Optional[Dict[str, StrictStr]] = Field(default=None, description="Key/value pairs associated with this object")
+    attributes: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Key/value pairs associated with this object")
     __properties: ClassVar[List[str]] = ["id", "confidence", "modified", "created", "modifiedBy", "local", "active", "terminology", "version", "publisher", "componentId", "mapset", "from", "to", "group", "priority", "rule", "advice", "type", "attributes"]
 
     model_config = ConfigDict(

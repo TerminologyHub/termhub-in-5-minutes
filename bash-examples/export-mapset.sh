@@ -10,7 +10,7 @@ esac; shift; done
 if [ ${#arr[@]} -ne 2 ] || [ -z $token ]; then
   echo "Usage: $0 [--token token] <projectId> <mapset>"
   echo "e.g. $0 --token \$token sandbox SNOMEDCT_US-ICD10CM"
-  echo "e.g. $0 --token \$token sandbox 2a545e12-04eb-48ee-b988-c17346b4e05f"
+  echo "e.g. $0 --token \$token sandbox 74848463-29f6-4cb3-8dc6-045ec93f4564"
 
   exit 1
 fi

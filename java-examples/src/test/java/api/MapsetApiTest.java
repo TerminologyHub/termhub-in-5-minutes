@@ -157,7 +157,7 @@ public class MapsetApiTest {
      */
     @Test
     public void findMapsetMappingsTest() throws ApiException {
-        String mapset = "2a545e12-04eb-48ee-b988-c17346b4e05f";
+        String mapset = "74848463-29f6-4cb3-8dc6-045ec93f4564";
         String query = "to.name:diabetes";
         Integer offset = null;
         Integer limit = 5;
@@ -224,7 +224,7 @@ public class MapsetApiTest {
      */
     @Test
     public void getMapsetTest() throws ApiException {
-        String id = "2a545e12-04eb-48ee-b988-c17346b4e05f";
+        String id = "74848463-29f6-4cb3-8dc6-045ec93f4564";
         Mapset response = api.getMapset(id);
         
         assertNotNull(response);

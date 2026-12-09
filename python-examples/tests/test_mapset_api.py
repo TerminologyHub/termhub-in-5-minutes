@@ -36,7 +36,7 @@ class TestMapsetApi(unittest.TestCase):
         cls.token = load_token()
         cls.project_id = "sandbox"
         cls.project_mapset = "SNOMEDCT_US-ICD10CM"
-        cls.mapset_uuid = "2a545e12-04eb-48ee-b988-c17346b4e05f"
+        cls.mapset_uuid = "74848463-29f6-4cb3-8dc6-045ec93f4564"
 
     def tearDown(self) -> None:
         pass

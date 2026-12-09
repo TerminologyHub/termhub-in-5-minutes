@@ -36,7 +36,7 @@ class TestSubsetApi(unittest.TestCase):
         cls.token = load_token()
         cls.project_id = "sandbox"
         cls.project_subset = "SNOMEDCT_US-MODEL"
-        cls.subset_uuid = "57d8f6ee-a79c-4dba-b831-8ff6044cdfe6"
+        cls.subset_uuid = "54c57e68-d0f8-417e-8246-d8ec48464a97"
 
     def tearDown(self) -> None:
         pass

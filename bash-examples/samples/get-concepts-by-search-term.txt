@@ -1,5 +1,5 @@
 -----------------------------------------------------
-Starting ...Thu, May 14, 2026  3:10:46 PM
+Starting ...Mon Dec  7 15:00:02 PST 2026
 -----------------------------------------------------
 url = https://api.terminologyhub.com
 terminology = SNOMEDCT
@@ -22,8 +22,8 @@ ascending =
       },
       "items": [
         {
-          "id": "ff74189a-22bc-4b08-aa5e-78ee43ed16b2",
-          "confidence": 22.559518814086914,
+          "id": "7bd78a40-19c5-440a-9a3c-e62b118ec575",
+          "confidence": 23.012502670288086,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
@@ -32,14 +32,14 @@ ascending =
           "name": "Diabetes mellitus",
           "code": "73211009",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "leaf": true,
           "defined": false
         },
         {
-          "id": "7d287509-979f-4507-8ef0-cf4910515810",
-          "confidence": 13.333757400512695,
+          "id": "21eced2e-f48b-4770-9cd0-eaa1f99d65b0",
+          "confidence": 13.76382064819336,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
@@ -48,14 +48,14 @@ ascending =
           "name": "Disorder of glucose metabolism",
           "code": "126877002",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "leaf": false,
           "defined": false
         },
         {
-          "id": "a0912f56-6cb7-4daa-98b7-047263b27c4e",
-          "confidence": 13.333757400512695,
+          "id": "65a2c040-d61b-473b-a7d7-a68fdd8ab245",
+          "confidence": 13.76382064819336,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
@@ -64,14 +64,14 @@ ascending =
           "name": "Disorder of endocrine system",
           "code": "362969004",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "leaf": false,
           "defined": true
         },
         {
-          "id": "46b69fd9-85d6-4d66-8a39-7ba9ccb21e39",
-          "confidence": 11.264411926269531,
+          "id": "695ea0d5-4d03-43cd-badb-d1e7fdac890a",
+          "confidence": 11.747844696044922,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
@@ -80,31 +80,31 @@ ascending =
           "name": "Disorder of carbohydrate metabolism",
           "code": "20957000",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "leaf": false,
           "defined": false
         },
         {
-          "id": "8569d332-4a0f-422b-80b0-a7e175a6a268",
-          "confidence": 10.635835647583008,
+          "id": "dc60f32c-e1b2-4e7c-a249-0b55fd23dc9d",
+          "confidence": 11.159141540527344,
           "modified": "2002-01-31T00:00:00.000+00:00",
           "created": "2002-01-31T00:00:00.000+00:00",
           "modifiedBy": "loader",
           "local": false,
           "active": true,
-          "name": "Metabolic disease",
-          "code": "75934005",
+          "name": "Disorder of body system",
+          "code": "362965005",
           "terminology": "SNOMEDCT",
-          "version": "20240101",
+          "version": "20260901",
           "publisher": "SANDBOX",
           "leaf": false,
-          "defined": false
+          "defined": true
         }
       ]
     }
 
 -----------------------------------------------------
-Finished ...Thu, May 14, 2026  3:10:46 PM
+Finished ...Mon Dec  7 15:00:03 PST 2026
 -----------------------------------------------------
 
